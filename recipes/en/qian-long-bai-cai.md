@@ -93,11 +93,11 @@ Get out **3 containers**: 1 small bowl, 1 large bowl and 1 plate.
 
 **The principle**: Torn edges are uneven, so there is more surface for the dressing to cling to.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 **The principle**: Raw leaves are crisp because their cells are full of water. That water should stay inside. The outside has to be dry, or the dressing slides off and gets diluted.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -122,7 +122,7 @@ Get out **3 containers**: 1 small bowl, 1 large bowl and 1 plate.
 
 **The principle**: Sesame paste is fine sesame bits in oil. With a little water the bits absorb it and clump, so it thickens. With more water the oil breaks into small drops in the water, and it turns smooth. Adding it all at once makes lumps.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@ Start with two thirds. The rest keeps in the fridge for noodles or cucumber.
 
 **The principle**: Leaves have a lot of surface and the dressing is thick, so a few turns are enough. It only sits on the outside, so there is no need to wait for it to soak in.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -219,7 +219,7 @@ Start with two thirds. The rest keeps in the fridge for noodles or cucumber.
 
 **The principle**: The dressing is rich in sugar and salt, which slowly pull water out of the leaves. With time they go limp and the dressing turns thin.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>

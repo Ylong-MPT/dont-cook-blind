@@ -94,7 +94,7 @@ Get out **4 containers**, plus 4 small glasses.
 
 **The principle**: Gelatin is the same glue as in meat and skin, dried and ground. In hot milk the outside of the powder turns sticky at once and seals dry powder inside, which makes lumps. In cold water every grain absorbs some.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -263,7 +263,7 @@ Use 6 g of gelatin and leave it overnight. Dip the glass in hot water for 5 seco
 
 **The principle**: As it cools, threads of gelatin link up into a net that holds the water. In your mouth, body heat melts the net again, so it melts on the tongue.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>

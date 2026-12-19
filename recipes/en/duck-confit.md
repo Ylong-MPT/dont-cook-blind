@@ -108,7 +108,7 @@ Get out **3 containers**.
 
 **The principle**: Salt moves slowly, about 2 cm overnight, and the thickest part of a leg is about 4 cm, so it needs a night. Fine salt seems saltier because a spoonful weighs more and dissolves faster. By weight there is no difference.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -131,7 +131,7 @@ Get out **3 containers**.
 
 **The principle**: There is more salt outside than inside, and in fresh water it moves out into the water. Herbs left on the skin burn when you crisp it.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -228,7 +228,7 @@ Traditionally no. If you want one, choose something sour, such as orange or cher
 
 **The principle**: Duck legs are full of sinew, which has to turn into gelatin before the meat is tender, and that takes hours. Hotter meat shrinks more, squeezes out more water and turns dry. The fat only carries heat, surrounds every part and keeps the surface from drying. It doesn't go into the meat.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -269,11 +269,11 @@ Traditionally no. If you want one, choose something sour, such as orange or cher
 
 **The principle**: There is still fat locked in the skin. Gentle heat lets it run out and leaves the skin thin and crisp.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: The water in the skin has to go first. Only then can the heat crisp and brown it. Too hot, and the outside blackens with water still inside.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>

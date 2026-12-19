@@ -123,11 +123,11 @@
 
 **原理**：盐往肉里走得很慢，一晚上大约 2 cm。撒完就烤，咸味主要在外面，所以切片以后可以再撒一点。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 **原理**：冰箱的冷风把表面吹干，后面煎的时候，热就不会浪费在烧水上。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -149,7 +149,7 @@
 
 **原理**：撒盐几分钟以后，水会被拉到表面，正好是最湿的时候。马上下锅，水还没出来；等得够久，水又回去一部分，表面也干了。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -262,11 +262,11 @@
 
 **原理**：肉厚，热走到中间要很久。烤箱只有 135 °C，热来得慢，有时间走到中间，里外差不多一样熟。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 **原理**：拿出来以后，热还往里走，后面还要再煎一次，所以离目标还差一些就要停。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -288,11 +288,11 @@
 
 **原理**：表面已经烤干了，热不用再去烧水，一分多钟就能过 150 °C，变棕、变香。时间短，里面还是粉的。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：侧面那条肥边，油还关在里面。立起来贴着锅煎，油流出来，边才会脆。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -314,7 +314,7 @@
 
 **原理**：肉一下去，锅温就降，所以锅要先够热，一次不要放太满。先不动，表面才干得了、变得了色。这层壳是为了香味，不是为了“锁住肉汁”，它锁不住。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -334,7 +334,7 @@
 
 **原理**：一面在受热的时候，另一面在散热。勤翻，每一面都不会热太久，里面熟得更均匀，也快一点。用数学模型算，多翻最多能省约 29% 的时间。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -355,7 +355,7 @@
 
 **原理**：黄油里约六分之一是水，水没走完，温度就停在 100 °C 多一点，所以会起泡。水走了，里面的奶固体变成棕色，就有坚果味；再热就焦了，所以要先关小火。蒜和香草的香味溶在油里，淋上去，挂在表面，不会进到肉里面。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -377,7 +377,7 @@
 
 **原理**：离了火，外面的热还往里走，中间会再升几度，所以要提前拿出来。逆着纹切，肉的纤维变短，咬起来就嫩。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -109,11 +109,11 @@
 
 **原理**：饭一放凉，淀粉的链子又慢慢靠拢，饭粒变硬，表面也没那么黏，炒的时候不容易碎，也容易分开。
 
-[原理卡：放凉的淀粉](../principles/cooled-starch.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：冰的饭要先吃掉很多热，锅马上凉下来，要炒很久才热透。炒得越久，碎得越多。先回温，锅里的热就够用了。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -135,7 +135,7 @@
 
 **原理**：让胡萝卜变硬的是果胶，要在很热的地方待一会儿才松开。饭在锅里只有几分钟，又是小火，来不及，所以先煮好。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -157,7 +157,7 @@
 
 **原理**：蛋清将近九成是水，蛋黄只有一半左右。蛋清混进去，饭就湿了，颜色也淡了。水没有走完以前，饭粒会粘在一起，炒不松。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -205,7 +205,7 @@
 
 **原理**：盛出来以后，里面的热还会让它再变紧一点，最后回锅又要热一次，所以刚凝固就停。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@
 
 **原理**：葱的香味已经溶在油里，跟着油包住每一粒饭，所以看不见葱，也有葱香。葱花直接下锅，又细又干，饭还没炒好它就黑了。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@
 
 **原理**：刚下锅时，外面的蛋黄是湿的，饭会粘在一起。表面的水慢慢变成汽走掉，外面干了，饭粒就分开了。火太大，表面一下就焦，里面还是凉的。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -275,7 +275,7 @@
 
 **原理**：配菜都已经熟了，只要热一下。这时候放，颜色还亮，蛋白也不会变老。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

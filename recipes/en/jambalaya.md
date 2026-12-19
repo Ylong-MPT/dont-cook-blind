@@ -116,7 +116,7 @@ Get out **7 containers**.
 
 **The principle**: Minced garlic is small and dry. Half an hour in the pot with the vegetables would burn it.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -137,7 +137,7 @@ Get out **7 containers**.
 
 **The principle**: A slanted slice is wider, so more of it touches the pot, with more brown color and flavor.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -157,7 +157,7 @@ Get out **7 containers**.
 
 **The principle**: Grains rub against each other and carry a layer of starch dust. Left on, it turns to paste in the stock and glues the rice together.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -177,7 +177,7 @@ Get out **7 containers**.
 
 **The principle**: Cold stock has to heat up first. Meanwhile the rice sits in lukewarm water and goes mushy outside.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -252,11 +252,11 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: Heat makes the fat run out of the sausage, and only then do its edges brown and crisp.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: The color of the paprika and the smoky aroma dissolve in that fat. Everything fried in it later picks them up.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -277,7 +277,7 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: All at once would cool the pot, the meat would leak water and boil. One at a time, each browns. The fine bits of pork will spread between the grains of rice.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -299,11 +299,11 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: The vegetables are mostly water. As it leaves, the sugar and flavor concentrate and they shrink to about a third.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: While they give off water, the temperature stays near 100 °C and nothing browns. Once it is gone the heat climbs and they turn deep brown, which is what colors the rice.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -322,7 +322,7 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: In oil, ground spices give their flavor within moments and burn within moments too.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -343,11 +343,11 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: The brown layer on the bottom is meat juice and sugar left after the water went. It dissolves in water, so stock and a scrape bring it back.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Salt gets into the rice along with the water. The rice takes in all the stock, so season it now; salt added later stays on the outside.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -368,13 +368,9 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **From experience**: Listen: a faint bubbling is right. If it starts to crackle, the bottom is dry, so turn off the heat.
 
-**The principle**: The starch in rice is dry and packed tight too. Water works in from the outside and takes time, so keep the lid on and go slowly.
+**The principle**: The starch in rice is dry and packed tight too. Water works in from the outside and takes time, so keep the lid on and go slowly. Starch swells and softens only with enough water and above 60–70 °C. Lifting the lid lets heat and steam out. Stirring breaks the grains, the starch leaks, and it turns to paste.
 
-[Principle: glass noodles](../../principles/en/glass-noodles.md)
-
-**The principle**: Starch swells and softens only with enough water and above 60–70 °C. Lifting the lid lets heat and steam out. Stirring breaks the grains, the starch leaks, and it turns to paste.
-
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -395,7 +391,7 @@ Yes, that is the other style, called Creole. With tomatoes, use that much less s
 
 **The principle**: Moisture is still moving from wet places to dry ones. Slightly cooler grains are also firmer and break less. The vinegar in the hot sauce makes it taste less fatty.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

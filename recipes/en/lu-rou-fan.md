@@ -162,7 +162,7 @@ Get out **6 containers**: 3 large bowls and 3 small bowls.
 
 **The principle**: Thin pieces heat through fast, and at 1 cm they are tender in under an hour. In minced pork the fat melts away and leaves only bits of lean.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -183,7 +183,7 @@ Get out **6 containers**: 3 large bowls and 3 small bowls.
 
 **The principle**: The sauce can only move in slowly from the surface, and each cut adds more surface.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -281,11 +281,11 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: The aroma of the shallots goes into the oil. That oil then fries the pork, so the whole pot smells of it.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The oil stays hot after you take it off, and the shallots keep darkening. So lift them out a shade lighter than you want.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -305,11 +305,11 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: The fat in the pork comes out only after the water has gone. Getting some of it out keeps the dish from being greasy.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: The pan's heat first goes into drying the surface. Only then does it pass 100 °C and brown. Keep stirring and no side ever gets dry.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -332,11 +332,11 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: The rock sugar melts and turns light brown, adding a little color and caramel aroma. Stop at light brown, since darker is bitter.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The aroma of five-spice dissolves in the pork fat, but the powder is fine and burns in seconds. So the wine follows right away.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -374,7 +374,7 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: Collagen in the skin and meat turns to gelatin slowly above 80 °C. That makes the meat tender and the liquid sticky. Clay conducts heat slowly but stores a lot, so small changes in the flame hardly matter.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -393,7 +393,7 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: Spices give up their aroma first and more bitter, astringent flavors later. The eggs are already cooked, so more heat only squeezes out water. They go in just for color and taste.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -415,7 +415,7 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: As water leaves, the gelatin from the skin gets concentrated and the sauce turns sticky by itself, without starch. It gets saltier too, so taste at the end.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>

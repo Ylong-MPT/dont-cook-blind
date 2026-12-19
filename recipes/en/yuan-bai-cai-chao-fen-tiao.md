@@ -118,7 +118,7 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 plate.
 
 **The principle**: Dried noodles are tightly packed starch, and water can only work its way in from outside. If you rush it, the outside is mush while the middle is hard.
 
-[Principle: glass noodles](../../principles/en/glass-noodles.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -139,7 +139,7 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 plate.
 
 **The principle**: In stacked leaves the middle heats slowly, so the outside goes limp while the inside is raw. Water drops take the heat of the pan, and the cabbage boils.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -161,11 +161,11 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 plate.
 
 **The principle**: In thin slices of pork belly the fat is close to the surface, so the water leaves and the fat runs out quickly.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: With even, thin slices, heat reaches the middle of each at the same time, and the lean part is done before it dries out.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -186,7 +186,7 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 plate.
 
 **The principle**: Once drained, there is no water to dilute the soy sauce, so it soaks in and the color turns bright. Hot starch is sticky, and the oil keeps the noodles apart.
 
-[Principle: glass noodles](../../principles/en/glass-noodles.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -261,7 +261,7 @@ Leave it out. It only adds a little savoriness and heat.
 
 **The principle**: Fat flows out only after some of the water has left. If the heat is too high, the outside burns while the fat is still inside.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -280,7 +280,7 @@ Leave it out. It only adds a little savoriness and heat.
 
 **The principle**: The aroma goes into the fat, and the fat carries it to the cabbage. Garlic is small and contains sugar, so it burns fast. Don't wait until it is brown.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -306,15 +306,15 @@ Leave it out. It only adds a little savoriness and heat.
 
 **The principle**: The cabbage stays crisp if it is done before the water in its cells runs out. The soy sauce is salty and draws water, so it goes in near the end.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Cold cabbage cools the pan, so use the highest heat now to make up for it. Half the cabbage takes up half the heat, and on the highest setting the pan then gets too hot.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: Diced scallion holds little water. In a dry pan it is soon gone, and then it burns. Once the cabbage has dropped there is steam in the pan, so the scallion cooks through and is less likely to burn.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -337,11 +337,11 @@ Leave it out. It only adds a little savoriness and heat.
 
 **The principle**: The noodles have soaked up enough water and are soft, so they only need heating through. They take in a bit more, which mops up the juice from the cabbage.
 
-[Principle: glass noodles](../../principles/en/glass-noodles.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: The cabbage keeps softening and the noodles get stickier after they leave the pan, so serve as soon as everything is mixed.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

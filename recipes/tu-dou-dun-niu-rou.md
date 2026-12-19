@@ -116,11 +116,11 @@
 
 **原理**：土豆淀粉多，受热会自己散开；胡萝卜淀粉很少，靠果胶松开，软得慢。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：胡萝卜切小一点，热先走到中间，慢的那个就赶上来了，两样一起熟。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -160,7 +160,7 @@
 
 **原理**：肉炖完会缩小，切小了就散。带筋的肉有胶原，炖久了变成胶，所以吃着软、不塞牙；纯瘦肉没有胶，只会越炖越干。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -230,7 +230,7 @@
 
 **原理**：冷水起步，血水聚成大块浮沫，容易去掉，后面就不用再撇。肉收缩是因为受热，不是因为受冷，所以冷水不会让它炖不烂。温水洗的好处是油不会凝在肉上。
 
-[原理卡：冷水焯肉](../principles/cold-blanch.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@
 
 **原理**：牛腱的筋是很结实的胶原，要高温、长时间才会变成胶。高压锅里水比 100 °C 更热，所以几十分钟就够。盖着盖，水几乎不会少，所以一开始就不能多放。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@
 
 **原理**：土豆从热的开始，后面时间就好控制。现在放而不是一开始放，是因为土豆十几分钟就熟，肉却要一小时。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@
 
 **原理**：水变成汽走掉，盐、肉味和胶留下来，汤就浓了。敞开盖，水走得更快。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：土豆十几分钟就软，肉却要一小时，所以土豆现在才进来，最后正好一起好。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -324,7 +324,7 @@
 
 **原理**：咖喱块里有面粉或淀粉，一加热就变稠。早放，汤一稠就容易粘底，也不好散热。最后放，几分钟就够。骨髓和胶已经在汤里，所以这个汤最好吃。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>

@@ -123,11 +123,11 @@
 
 **原理**：表面的水要先烧干，温度才能过 100 °C，才会变棕，所以先擦干。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：菲力留着厚度，热走到中间慢，外面才有时间变棕。拍扁了，中间马上就熟过头。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -201,7 +201,7 @@
 
 **原理**：小火让它出水、变软，甜味出来。它在锅里还要待很久，所以现在不用上色。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -222,7 +222,7 @@
 
 **原理**：水和酒精走了，颜色、酸和甜味留下，这是酱的底味。锅边那层很薄，最先干，也最先焦。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -241,11 +241,11 @@
 
 **原理**：果香很容易飞走，煮得越久剩得越少，所以留一半红酒晚一点放。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：这一半只收到一半：水和酒精少了，酸和颜色留下，果香也还剩一些。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@
 
 **原理**：高汤里的明胶把水缠住，酱就变稠，不用放淀粉。没有明胶的高汤，怎么收都不太挂，靠最后的黄油。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -287,11 +287,11 @@
 
 **原理**：肉厚，热走到中间要时间。用中等的火，勤翻面，外面不焦，里面也熟得匀。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 **原理**：肉是凉的，一下锅就吸热，所以锅要先热够，表面才干得快、上得了色。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -310,7 +310,7 @@
 
 **原理**：外面的热还往里走，中间会再升几度，里外的温度变得更接近。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -91,7 +91,7 @@ Get out **4 containers**.
 
 **The principle**: Thin pieces have more surface touching the oil and soup and give up their flavor in minutes. Minced ginger is faster still, but you would drink the bits.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -112,7 +112,7 @@ Get out **4 containers**.
 
 **The principle**: Heat reaches the middle of small pieces sooner, so they cook in minutes and stay tender. If sizes vary, the small ones are tough before the large ones are done.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -188,7 +188,7 @@ Leave it out. Nothing needs to replace it.
 
 **The principle**: The aroma and heat of ginger dissolve better in oil. Frying first carries them through the whole soup.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -208,7 +208,7 @@ Leave it out. Nothing needs to replace it.
 
 **The principle**: It still has to cook in the soup. If it were done now, it would be tough later.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -230,11 +230,11 @@ Leave it out. Nothing needs to replace it.
 
 **The principle**: The chicken pieces are small, so heat reaches the middle in minutes. Stop when they are done, since more cooking only dries them out.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 **The principle**: A hard boil breaks the chicken fat into tiny drops spread through the soup, which makes it look white.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -256,7 +256,7 @@ Leave it out. Nothing needs to replace it.
 
 **The principle**: Cilantro aroma escapes easily, and long cooking turns it yellow. Added last, the heat of the soup is enough.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

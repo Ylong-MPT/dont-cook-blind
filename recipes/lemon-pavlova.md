@@ -131,11 +131,11 @@
 
 **原理**：杏仁里的水走光了才脆。放凉以后收好，最后再撒，不然会从奶油里吸水。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 **原理**：离开烤箱，热烤盘还在烤它，颜色会继续变深，所以早一点拿，马上倒出来。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -246,7 +246,7 @@
 
 **原理**：蛋里的蛋白受热，连成网，酱就稠了。太热，网缩紧，就变成蛋花。糖和柠檬汁会让它慢一点凝固，一直搅，就没有哪一处太热。黄油化成小油滴，散在里面，所以又滑又亮。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -324,7 +324,7 @@
 
 **原理**：奶油里的小油滴在冷的时候会互相粘住，把空气围在里面。再打下去，油滴全粘在一起，就成了黄油。所以奶油要冷，也不能打太久。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -344,7 +344,7 @@
 
 **原理**：底很甜，所以柠檬酱要很酸，要直接碰到底。蛋白霜的壳全是糖，很爱吸水，放上酱和奶油就开始变软，所以最后才组装。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

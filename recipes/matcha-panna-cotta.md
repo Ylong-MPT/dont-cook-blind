@@ -94,7 +94,7 @@
 
 **原理**：吉利丁就是肉皮里的那种胶，晒干磨成了粉。直接倒进热牛奶，外面一下子变黏，把干粉包在里面，就成了疙瘩。先用冷水泡，每一粒都吸到水。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -263,7 +263,7 @@
 
 **原理**：凉下来以后，吉利丁的细丝互相搭在一起，织成一张网，把水留在里面。吃到嘴里，体温又把网化开，所以入口就化。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>

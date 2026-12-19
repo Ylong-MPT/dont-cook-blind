@@ -116,7 +116,7 @@ Get out **6 containers**: 1 steaming bowl, 1 large bowl, 2 small bowls and 2 sma
 
 **The principle**: Flavor mostly stays on the surface. Torn faces are uneven, so they have more surface, and the pits hold sauce.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -138,7 +138,7 @@ Get out **6 containers**: 1 steaming bowl, 1 large bowl, 2 small bowls and 2 sma
 
 **The principle**: Tofu is a net of protein. Long heat tightens it and squeezes out water, so it gets firm, and steam inside leaves holes. At 100 °C tofu has many holes after 15 minutes and has lost about a quarter of its weight after an hour. If you are short of time, 1 hour already helps.
 
-[Principle: tofu firms as it cooks](../../principles/en/tofu-firm.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -234,7 +234,7 @@ No. Two hours of steaming makes it tough, and it breaks in the pan.
 
 **The principle**: Stone is heavy and stores a lot of heat, which keeps the food bubbling. Heat it slowly, because stone passes heat on slowly, and a bowl that is hot on one side and cold on the other cracks.
 
-[Principle: the hot stone bowl](../../principles/en/stone-pot.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -258,7 +258,7 @@ No. Two hours of steaming makes it tough, and it breaks in the pan.
 
 **The principle**: Most of these aromas dissolve in fat, so let the oil draw them out before adding stock. The paste contains sugar and bits of bean that stick, so keep the heat low.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -298,7 +298,7 @@ No. Two hours of steaming makes it tough, and it breaks in the pan.
 
 **The principle**: The steamed tofu has holes, and the bubbling sauce works its way into them. It is firm enough not to break when you shake the pan. Sweetness makes bitterness less noticeable; that is common knowledge.
 
-[Principle: tofu firms as it cooks](../../principles/en/tofu-firm.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -321,7 +321,7 @@ No. Two hours of steaming makes it tough, and it breaks in the pan.
 
 **The principle**: Gelatin from the stock and bits of soybean paste thicken the sauce as water leaves. It keeps reducing in the hot bowl, so leave a little extra.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -342,11 +342,11 @@ No. Two hours of steaming makes it tough, and it breaks in the pan.
 
 **The principle**: The stone pot is heavy and holds a lot of heat. The tofu keeps bubbling for minutes, which cooks the onion underneath.
 
-[Principle: the hot stone bowl](../../principles/en/stone-pot.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: The aroma of sesame oil flies off quickly and most of what goes in early is lost. So save a few drops for the end.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

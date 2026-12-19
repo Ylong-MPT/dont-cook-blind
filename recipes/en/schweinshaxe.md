@@ -123,7 +123,7 @@ Get out **3 containers**: 1 plate and 2 small bowls.
 
 **The principle**: Under the skin lies a thick layer of fat. Once melted it needs a way out; trapped underneath, it keeps the skin wet and soft.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -145,7 +145,7 @@ Get out **3 containers**: 1 plate and 2 small bowls.
 
 **The principle**: Salt moves slowly, only a centimeter or two overnight, so the gravy has to season the thick parts. The aroma is inside the seeds and comes out when you crush them.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -166,7 +166,7 @@ Get out **3 containers**: 1 plate and 2 small bowls.
 
 **The principle**: Later, a little water inside the skin turns to steam and blows the bubbles. So the outside must be dry, or the heat goes into boiling water. And the skin must be held flat, because it shrinks when heated and wrinkled parts can't puff.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@ Use 250 °C for 5–10 minutes longer and go by the color.
 
 **The principle**: Knuckle is full of connective tissue. Cooked only means safe. For tender meat the collagen has to turn to gelatin slowly, so the target is 85 °C, not 70 °C. The collagen in the skin softens too, which lets it blister later.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@ Use 250 °C for 5–10 minutes longer and go by the color.
 
 **The principle**: The skin is soft by now with a little water left inside. A sudden high heat turns that to steam and blows small bubbles. Once the water is gone they set crisp. If it isn't hot enough, the skin only hardens.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 **The principle**: The fat under the skin keeps running out now. With it gone, the skin is thin enough to bubble.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -341,11 +341,11 @@ Use 250 °C for 5–10 minutes longer and go by the color.
 
 **The principle**: After more than two hours in the oven the dark beer has lost water. Its bitterness and malt are stronger, so it needs a little sugar.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Starch has to boil and take up water before it thickens and turns clear. Too thick, add water; too thin, cook a little longer.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>

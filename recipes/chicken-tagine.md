@@ -132,7 +132,7 @@
 
 **原理**：柠檬的香味油在外皮里。腌了几个星期，盐走进去，皮的硬壁松开了，所以整条都能吃。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -153,7 +153,7 @@
 
 **原理**：表面的水没走完，温度停在 100 °C 附近，肉只会发白、不会变棕。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@
 
 **原理**：高温让蛋白质和糖反应，生成棕色和香味。锅底棕色的那层也是这个，后面会化进汤里。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -251,11 +251,11 @@
 
 **原理**：盐把洋葱细胞里的水拉出来，锅里有水，洋葱软得快，也不会焦。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：水再慢慢走掉，洋葱的甜味留下来变浓，汤也靠它变稠。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -277,7 +277,7 @@
 
 **原理**：孜然、姜黄、红椒的香味和颜色喜欢油，先在油里过一下，才带得到整锅里。粉很细，几十秒就会焦，汤一倒就停住了。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -297,7 +297,7 @@
 
 **原理**：鸡腿里有筋，慢慢炖，胶原松开变成明胶，肉就滑，汤也有一点黏。盐和酸也趁这个时间走进肉里。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -320,11 +320,11 @@
 
 **原理**：汤越收，水越少，盐越浓。柠檬和橄榄本来就咸，所以先收好，再决定要不要盐。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：香菜的香味很容易飞走，关火以后再放。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

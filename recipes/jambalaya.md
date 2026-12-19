@@ -116,7 +116,7 @@
 
 **原理**：蒜末又小又干，和蔬菜一起炒半个小时，早就焦苦了。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -137,7 +137,7 @@
 
 **原理**：斜着切，切面更宽，贴着锅的地方更多，棕色和香味也更多。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -157,7 +157,7 @@
 
 **原理**：米互相摩擦，外面有一层淀粉粉。不洗掉，它在汤里变成糊，把米粘在一起。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -177,7 +177,7 @@
 
 **原理**：冷汤要先把自己烧热，米就在温水里泡着，外面先烂。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -252,11 +252,11 @@
 
 **原理**：香肠里的肥肉受热流出来，香肠边上才会变棕、变脆。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：红椒的颜色和烟熏的香味都溶在这层油里，后面用它来炒菜，全锅都有。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -277,7 +277,7 @@
 
 **原理**：一次全放进去，锅就凉了，肉出水，变成煮。分开煎，每样都有棕色。猪肉末很碎，后面会散在米粒中间。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -299,11 +299,11 @@
 
 **原理**：蔬菜大半是水。水走掉，糖和味道就浓了，体积只剩三分之一左右。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：前面一直出水，温度停在 100 °C 附近，颜色不会变。水走完，温度才往上走，蔬菜变成深棕色，饭的颜色就靠它。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -322,7 +322,7 @@
 
 **原理**：香料粉在油里一会儿就出味道，也一会儿就焦。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -343,11 +343,11 @@
 
 **原理**：锅底棕色的那层，是水走光以后留下的肉汁和糖。它能溶在水里，高汤一冲、一刮就回到汤里。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：盐要跟着水走进米里。米会把整锅汤吸进去，所以现在就要把汤调好，后面再撒盐，只在外面。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -368,13 +368,9 @@
 
 **经验**：听声音：一直有很轻的咕嘟声；变成噼啪声，就是底下干了，马上关火。
 
-**原理**：米里的淀粉也是干的、挤得很紧，水从外面一点点走进去，要时间，所以盖着盖慢慢焖。
+**原理**：米里的淀粉也是干的、挤得很紧，水从外面一点点走进去，要时间，所以盖着盖慢慢焖。淀粉喝够水，又热到 60–70 °C 以上，才会胀开、变软。开盖，热和水汽跑了；搅动，米粒破了，淀粉出来，就成了糊。
 
-[原理卡：粉条](../principles/glass-noodles.md)
-
-**原理**：淀粉喝够水，又热到 60–70 °C 以上，才会胀开、变软。开盖，热和水汽跑了；搅动，米粒破了，淀粉出来，就成了糊。
-
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -395,7 +391,7 @@
 
 **原理**：锅里的水汽还在走，从湿的地方到干的地方。米粒凉一点，也硬一点，拨的时候不容易破。辣椒酱的酸，吃着就没那么油。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

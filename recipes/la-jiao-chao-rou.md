@@ -131,7 +131,7 @@
 
 **原理**：大小接近，才能一起起虎皮。表面的水要先蒸干才能煸焦，所以洗完要擦干。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -152,7 +152,7 @@
 
 **原理**：调料汁里有水，水会把锅的热抢走，所以只兑一小碟。先兑好，一次倒进去，锅凉一下就能热回来，肉也不用在锅里等。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -174,7 +174,7 @@
 
 **原理**：煸出油要一两分钟甚至更久，薄肉片几秒就熟了。太薄的话，油还没出来，瘦肉已经干透。肥肉多一点，煸出来的油也能护住瘦肉。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -198,11 +198,11 @@
 
 **原理**：肥肉要慢慢煸，瘦肉几秒就熟。分开切，才能各用各的火候。
 
-[原理卡：肥瘦分开](../principles/split-fat-lean.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 **原理**：瘦肉单独炒，没有肥肉护着，所以抓一层淀粉。淀粉受热变成软胶，替瘦肉挡一下热。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -273,7 +273,7 @@
 
 **原理**：辣椒大部分是水。受热以后细胞撑不住，水跑出来，辣椒就变软。没有油、没有汤，水直接蒸发掉，表面才能升温变焦。先把水赶走，回锅时就不会把整锅菜变成汤。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -296,7 +296,7 @@
 
 **原理**：肥肉里的油装在细胞里，受热以后才会流出来。肥肉里也有水，水蒸干以前，温度上不去；蒸干以后，边缘才会变黄、变香。所以先听到噼啪声，后闻到焦香。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -319,11 +319,11 @@
 
 **原理**：瘦肉越热，挤出的水越多，越柴，所以不能陪着肥肉一起煸。一变色就盛出来。
 
-[原理卡：肥瘦分开](../principles/split-fat-lean.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 **原理**：2 mm 的薄片，几秒钟热就到中心了。盛出来以后余热还在，回锅那一下正好熟透。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -346,11 +346,11 @@
 
 **原理**：豆豉、辣椒、蒜的香味喜欢油。锅里正好有刚煸出来的猪油，先用它把香味带出来。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：调料汁里有水。水一多，热都拿去烧水，锅温停在 100 °C 附近，煸出来的干香就变软了。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -371,7 +371,7 @@
 
 **原理**：辣椒已经熟了，再炒只会继续变软、出水，所以翻匀就停。辣味和豆豉香大多在油里，油留在锅里，味道也留在锅里了。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -392,11 +392,11 @@
 
 **原理**：肥肉已经煸够了，不怕再热；瘦肉怕，所以到最后才回来。
 
-[原理卡：肥瘦分开](../principles/split-fat-lean.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 **原理**：瘦肉只差最后一点，和辣椒一起回锅，正好同时到终点。薄片没法用温度计测，所以看有没有粉色。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -123,11 +123,11 @@ Get out **4 containers**.
 
 **The principle**: Surface water has to boil off before the temperature can pass 100 °C and brown the meat. So dry it first.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: Keep the fillet thick. Heat takes longer to reach the middle, which gives the outside time to brown. Flattened, it overcooks at once.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -201,7 +201,7 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: Low heat draws out water, softens them and brings out sweetness. They stay in the pan for a long time, so they don't need color now.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -222,7 +222,7 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: Water and alcohol leave while color, acid and sweetness stay, and this is the base of the sauce. The thin film on the sides dries first and burns first.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -241,11 +241,11 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: The fruity aroma flies off easily, and the longer it boils the less is left. So half of the wine goes in later.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: This half is reduced only by half. Water and alcohol go down, sourness and color stay, and some of the fruitiness survives.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: Gelatin in the stock holds water, so the sauce thickens without starch. Stock without gelatin never coats well, and then it depends on the butter at the end.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -287,11 +287,11 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: The meat is thick, so heat needs time to reach the middle. Medium heat and frequent turning keep the outside from burning and cook the inside evenly.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 **The principle**: The cold meat soaks up heat as it goes in. The pan has to be hot enough first, or the surface won't dry and brown.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -310,7 +310,7 @@ Start it in a 135 °C oven and then sear it, as in the oven version of herb butt
 
 **The principle**: Heat from the outside keeps moving in. The center rises a few degrees, and inside and outside get closer.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

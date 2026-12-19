@@ -221,7 +221,7 @@
 
 **原理**：蛋黄里的蛋白受热，慢慢连成一张网，把奶油兜住。太热，网缩紧，把水挤出来，就变成一粒一粒的。拿出来以后里面还会再熟一点，所以要早一点停。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -260,7 +260,7 @@
 
 **原理**：糖化了以后，离开火也还是很热，颜色继续变深，再深就苦。糖铺厚了，上面焦了，下面还没化。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -279,7 +279,7 @@
 
 **原理**：糖热的时候是软的，凉了就像玻璃。它很爱吸水，下面是湿的布丁，所以放久了会变黏、变软。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

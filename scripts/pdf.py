@@ -11,7 +11,7 @@ import shutil
 import subprocess
 import tempfile
 
-from build import LANG, ROOT, convert, link_back, read, split_ref, uses_of, with_risks, with_uses
+from build import human, LANG, ROOT, convert, link_back, read, split_ref, uses_of, with_risks, with_uses
 
 WORDS = {
     'zh': {'book': '全部菜谱', 'toc': '目录', 'slogan': '先懂原理，再动手做饭', 'gear': '按你家的炉子和锅，看对应的几行。',
@@ -60,6 +60,7 @@ def static(md, lang):
 
 def card(slug, lang, uses=None):
     title, rest = read(os.path.join(ROOT, 'principles', LANG[lang]['dir'], slug + '.md')).split('\n', 1)
+    rest = human(rest, lang)
     html = static(with_uses(rest, uses, lang), lang)
     last = html.rfind('<div class="box">')  # 最后一块是依据
     html = html[:last] + '<div class="box src">' + html[last + len('<div class="box">'):]

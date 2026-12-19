@@ -116,7 +116,7 @@
 
 **原理**：粗细差一倍，热走到中间的时间差约四倍。粗细不匀，细的已经软了、断了，粗的中间还是生的。全都切到 2–3 mm，热很快能到中间，又留得出放调料的时间。
 
-[原理卡：片薄、切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -139,11 +139,11 @@
 
 **原理**：刀切开的地方会流出淀粉。它碰到水和热，就变成一层软胶。上浆要的是这层胶，这里不要：它会把土豆丝粘在一起，也粘在锅上，所以先冲掉。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：带着水下锅，热先去烧水，锅温掉下来，土豆丝就是在煮，不是在炒。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -185,7 +185,7 @@
 
 **原理**：水在这里只是帮忙搬运：它带着酱流到每一根土豆丝上，然后在热锅里变成汽走掉，酱的咸、甜和香味留下来，薄薄挂一层。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -275,11 +275,11 @@
 
 **原理**：蒜和辣椒的香味分子喜欢油，先溶到油里，油再把它们带到每一根土豆丝上。蒜块厚，要慢一点；辣椒又薄又干，几秒就够，所以后放。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：蒜和辣椒里的水已经炸干了，没有水压着，温度再往上走就只会变黑、变苦。后面还要大火炒两分钟，所以先盛出来。香味已经在油里了。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -302,11 +302,11 @@
 
 **原理**：盐要自己慢慢往里走。土豆丝只有两三毫米粗，路很短，早放这一分多钟，盐就能进去一截；出锅才撒，就只咸在外面。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 **原理**：生土豆发白，是因为里面的淀粉颗粒一粒一粒挡着光。到 60–70 °C，它们吸了土豆自己的水，胀开，光就透得过去。所以变透明，就是淀粉熟了。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -329,15 +329,15 @@
 
 **原理**：撑住土豆丝的有两样：淀粉一分钟就熟，把细胞粘在一起的果胶要久得多才松开。脆，就是淀粉熟了、果胶还没松。醋的酸会让果胶更不容易松开，所以淀粉熟了再放醋，正好把脆留住。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：醋香是很轻的分子，碰到热的锅边就飞起来，所以这时候最香。后面还要炒半分钟，香会跑掉一些，酸留下来。后面几样先备好，就是为了少跑一点。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：黄酱和酱油里的水变成汽走掉，咸、甜和酱香走不掉，越来越浓，最后贴在土豆丝上，盘底才没有汤。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -359,11 +359,11 @@
 
 **原理**：芹菜脆，是因为细胞里装满了水。只热几秒，大部分细胞还没破，水还在里面。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：关了火，锅和土豆丝还是烫的，里面还在继续变软。所以要趁还脆的时候就离开锅。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -112,11 +112,11 @@
 
 **原理**：斜着片，白菜帮的切面比直切宽很多，热进得快，汁也挂得多。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 **原理**：白菜要在细胞里的水流出来以前炒好。叶子上有水，锅里的热先去烧水，就来不及了。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -155,7 +155,7 @@
 
 **原理**：淀粉先在冷的汁里化开，颗粒分开了，下锅才不会结块。蒜的冲味要靠一种酶才会生成，酸会让它停下来，所以泡醋的蒜没那么冲。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -232,7 +232,7 @@
 
 **原理**：辣椒的香味先溶到油里，再由油带到每一片菜上。辣椒薄、干，几秒就会煳，所以菜一定要在手边。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -254,21 +254,17 @@
 
 **经验**：帮片得很薄、火很大时，可以帮叶一起下，炒 30 秒。家里的炉子火小，分开下更稳。
 
-**原理**：白菜大部分是水，到约 60 °C 细胞就破，水往外流。火大、炒得快，水还没流完就出锅。先放盐，水会更早出来。
+**原理**：白菜大部分是水，到约 60 °C 细胞就破，水往外流。火大、炒得快，水还没流完就出锅。先放盐，水会更早出来。帮子厚，叶子薄。先下帮，后下叶，才会一起好。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
-
-**原理**：帮子厚，叶子薄。先下帮，后下叶，才会一起好。
-
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：冷的白菜一下锅，锅就凉了。一次放太多，热不够分，水蒸不掉，就变成煮。反过来，只炒一半，吃掉热的菜少了一半，锅给的热还是那么多，温度就一直往上冲。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：葱姜丝又细又干，水几十秒就走完，然后温度马上往上冲，就焦了。叶子水多，和叶子一起下，旁边一直有水汽，就不容易焦。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -290,7 +286,7 @@
 
 **原理**：淀粉要热到 60–70 °C 以上才会变稠。一次全倒，锅会变凉，淀粉还没熟，汁就稀稀地沉到锅底。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -309,11 +305,11 @@
 
 **原理**：前面放的醋，香已经飞走了，只留下酸。最后这一点，才是闻得到的醋香。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：白菜离开锅，里面还是热的，会继续变软，所以脆的时候就盛出来。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

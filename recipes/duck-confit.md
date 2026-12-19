@@ -108,7 +108,7 @@
 
 **原理**：盐走得很慢，一晚上大约 2 cm，鸭腿最厚的地方也就 4 cm 左右，所以要过夜。细盐显得更咸，是因为同一勺的细盐更重，也化得更快。称重量，就没有区别。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -131,7 +131,7 @@
 
 **原理**：外面的盐比里面多，泡在清水里，盐会往水里走。香草留在上面，后面煎皮的时候先焦。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -228,7 +228,7 @@
 
 **原理**：鸭腿筋多，筋变成胶，肉才会软，这要几个小时。温度再高，肉会缩得更厉害，挤出更多的水，就柴。油在这里只是传热，把每个地方都裹住，不让表面变干；它进不到肉里。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -269,11 +269,11 @@
 
 **原理**：皮里还关着油。慢慢热，油流出来，剩下的皮才又薄又脆。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：皮里的水先走完，热才用来升温，皮才会变硬、变黄。火太大，外面黑了，里面的水还没走。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>

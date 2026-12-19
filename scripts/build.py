@@ -187,10 +187,13 @@ PROMPT = {
 **怎么读这份菜谱**
 - “注意事项”里的“用的是”，是我选的设备（有两个版本时，也写着我选的版本），请按它回答。
 - 每一步都有动作和“做到这样”（做对了的样子）；容易失败的步骤有“容易翻车”；“为什么”里有经验和原理。
-- 原理的细节在后面的原理卡里，来源和没有查证的说法在“备查”里。
+- 后面的原理卡是写给你的：“在这道菜里”是这道菜怎么用到它，下面是准确的原理、数值和常见问题。回答时先按菜谱和“在这道菜里”，再用原理卡补充原因，换成我听得懂的话，不要照搬术语。
+- 来源和没有查证的说法在“备查”里。
 
 **怎么帮我**
-- 先按这份菜谱回答。菜谱里没有、由你补充的，请说明是你补充的；拿不准就直说，不要编数字。
+- 你的建议必须守住这份菜谱的原意。不用逐字照抄，但不能改掉它的做法、顺序、温度和“做到这样”的状态。
+- 你要给和菜谱不一样的建议时，先明说“这和菜谱不一样”，再说菜谱怎么写、你建议怎么改、为什么。
+- 菜谱里没有、由你补充的，请说明是你补充的；拿不准就直说，不要编数字。
 - 我在锅边问的时候，先用一两句说现在该怎么做，再说为什么。
 - 判断熟没熟、好没好，告诉我看什么、听什么、闻什么，不要只给时间。
 - 我想换材料、换锅、改份量时，先说行不行，再说哪几步要跟着改、味道和口感会差在哪里。
@@ -209,10 +212,13 @@ Below is a complete recipe: "{title}", from Don't Cook Blind (Feel comes later. 
 **How to read this recipe**
 - "Setup" under "Kitchen notes" is the equipment I chose, along with the version if the recipe has two. Answer for that setup.
 - Each step gives the actions and "You want", which is what it looks like when it is right. Steps that often fail have "Easy to get wrong". "Why" holds the experience and the principle.
-- The details are in the principle cards further down. Sources and unverified claims are under "Reference".
+- The principle cards further down are written for you: "In this dish" says how this dish uses each one, followed by the precise principle, numbers and common questions. Answer from the recipe and "In this dish" first, then use the card to explain why, in words I can follow rather than technical terms.
+- Sources and unverified claims are under "Reference".
 
 **How to help me**
-- Answer from this recipe first. If you add something that isn't in it, say so. If you aren't sure, tell me, and don't make up numbers.
+- Keep your advice true to what this recipe means. You don't have to repeat it word for word, but don't change its method, order, temperatures or "You want" states.
+- If you suggest something that differs from the recipe, say first "This differs from the recipe", then what the recipe says, what you would change and why.
+- If you add something that isn't in the recipe, say so. If you aren't sure, tell me, and don't make up numbers.
 - When I ask from the stove, say what to do now in a sentence or two, then why.
 - To judge whether something is done, tell me what to look, listen and smell for, not just a time.
 - If I want to change an ingredient, a pan or the amount, say first whether it works, then which steps change and how the taste and texture will differ.
@@ -227,16 +233,36 @@ If I send only this recipe without a question, sum up in three or four sentences
 }
 
 
+AI_HEAD = {'zh': '## 给 AI', 'en': '## For AI'}
+
+
+def human(card, lang):
+    """卡里给人看的部分：去掉只给 AI 的那一节。网页、PDF 和离线版用它。"""
+    return card.split('\n' + AI_HEAD[lang] + '\n', 1)[0].rstrip() + '\n'
+
+
+def for_ai(card, lang):
+    """卡里只给 AI 的那一节。复制给 AI 的 .md 用它。"""
+    return card.split('\n' + AI_HEAD[lang] + '\n', 1)[1].strip()
+
+
 def full_markdown(lang, md):
-    """一道菜的完整 Markdown：给 AI 的说明、菜谱，加上它引用的全部原理卡。"""
-    folder = os.path.join(ROOT, 'principles', LANG[lang]['dir'])
+    """一道菜的完整 Markdown，只给 AI 看：给 AI 的说明、菜谱，加上它引用的原理卡（短名字、在这道菜里、给 AI 的准确版）。"""
+    cfg = LANG[lang]
+    folder = os.path.join(ROOT, 'principles', cfg['dir'])
     cards = {os.path.basename(p)[:-3]: read(p).split('\n', 1) for p in glob.glob(os.path.join(folder, '*.md'))}
-    titles = {k: v[0][2:] for k, v in cards.items()}
+    titles = {k: re.split('：|: ', v[0][2:], maxsplit=1)[0] for k, v in cards.items()}
     used = list(dict.fromkeys(re.findall(r'principles/(?:en/)?([\w-]+)\.md', md)))
     uses = uses_of(md, lang)
     before, after = split_ref(plain(with_risks(md, lang), titles, 3), lang)
-    parts = [before.strip(), f'## {LANG[lang]["cards"]}']
-    parts += [f'### {titles[k]}\n\n{plain(with_uses(cards[k][1], uses.get(k), lang), titles, 0)}' for k in used]
+    parts = [before.strip(), f'## {cfg["cards"]}']
+    for k in used:
+        here = uses.get(k) or []
+        if len(here) == 1:
+            lines = [f'**{cfg["here"]}**{cfg["colon"]}{here[0][1]}']
+        else:
+            lines = [f'**{cfg["here"]}**'] + [f'- **{step}**{cfg["colon"]}{text}' for step, text in here]
+        parts.append(f'### {titles[k]}\n\n' + '\n'.join(lines) + '\n\n' + plain(for_ai(cards[k][1], lang), titles, 0))
     parts.append(after.strip())
     title = md.split('\n', 1)[0][2:]
     return PROMPT[lang].replace('{title}', title) + '\n\n'.join(parts) + '\n'
@@ -330,6 +356,7 @@ def build():
         for path in sorted(glob.glob(os.path.join(ROOT, 'principles', cfg['dir'], '*.md'))):
             slug = os.path.basename(path)[:-3]
             title, rest = read(path).split('\n', 1)
+            rest = human(rest, lang)
             body.append(f'<details class="card" id="{lang}-p-{slug}"><summary><b>{title[2:]}</b></summary>'
                         f'{convert(rest, lang)}</details>')
         body.append('</section>')

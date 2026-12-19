@@ -131,7 +131,7 @@ For the whole-slice version, get out **8 containers**: 1 large bowl, 1 small bow
 
 **The principle**: similar sizes blister at the same time. Surface water has to boil off before anything can char, so dry the peppers after washing.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -152,7 +152,7 @@ For the whole-slice version, get out **8 containers**: 1 large bowl, 1 small bow
 
 **The principle**: The seasoning contains water, which steals heat from the pan, so mix only a small dish. Poured in at once, the pan dips and recovers, and the pork doesn't sit waiting.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -174,7 +174,7 @@ For the whole-slice version, get out **8 containers**: 1 large bowl, 1 small bow
 
 **The principle**: rendering takes a minute or two, often longer, but a thin slice cooks in seconds. If it is too thin, the lean dries out before the fat has run. More fat also means more oil in the pan to protect the lean.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -198,11 +198,11 @@ For the whole-slice version, get out **8 containers**: 1 large bowl, 1 small bow
 
 **The principle**: Fat needs slow rendering, while lean meat cooks in seconds. Cut them apart and each gets its own timing.
 
-[Principle: split fat and lean](../../principles/en/split-fat-lean.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 **The principle**: On its own, the lean meat has no fat to protect it, so it gets a little starch. Heat turns that into a soft gel that shields the meat.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -273,7 +273,7 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: peppers are mostly water. Heat breaks down their cells, the water escapes and they soften. With no oil or sauce in the pan, the water boils off and the skin can get hot enough to char. Water driven out now won't turn the dish into soup later.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -296,7 +296,7 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: the fat sits inside cells and runs out only when heated. Those cells also hold water, and the temperature can't climb until it boils off. Only then do the edges brown and smell good. That is why you hear crackling first and smell the toasty aroma later.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -319,11 +319,11 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: The hotter lean meat gets, the more water it squeezes out and the drier it is. So it can't stay in with the fat. Take it out once it changes color.
 
-[Principle: split fat and lean](../../principles/en/split-fat-lean.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 **The principle**: In a 2 mm slice, heat reaches the center in seconds. It keeps cooking after you take it out, and finishes when it goes back in.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -346,11 +346,11 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: The aroma of fermented black beans, chili and garlic dissolves in oil. The pan already holds fresh pork fat, so let that carry it.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The seasoning contains water. Too much of it uses up the heat, the pan stays near 100 °C, and the crisp, dry edges go soft.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -371,7 +371,7 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: the peppers are already cooked. More time only makes them softer and wetter, so stop once everything is mixed. Much of the heat and black bean aroma is in the fat. Leave it in the pan and you leave the flavor there too.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -392,11 +392,11 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: The fat has had its time and can take more heat. The lean meat can't, so it comes back last.
 
-[Principle: split fat and lean](../../principles/en/split-fat-lean.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 **The principle**: The lean meat is nearly done, so it and the peppers finish together. Slices this thin can't be measured with a thermometer, so check that no pink is left.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

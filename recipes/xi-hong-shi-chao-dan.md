@@ -109,7 +109,7 @@
 
 **原理**：皮下面的细胞先受热变软，皮就松了。马上冲凉，热就停在表面，里面不会煮软。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -130,7 +130,7 @@
 
 **原理**：番茄的鲜味多在籽周围的软瓤里，谷氨酸是果肉的 3 倍多。全挤掉，汁少了，鲜味也少了。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -226,7 +226,7 @@
 
 **原理**：蛋液大半是水，碰到热油马上变成汽，把蛋撑起来，蛋白同时凝固，留下很多小孔。后来番茄汁就钻进这些孔里。油不够热，蛋就是平的、实的。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 </details>
 </details>
@@ -249,11 +249,11 @@
 
 **原理**：番茄的汁装在细胞里，热了细胞破掉，汁才流出来。压几块，是帮它快一点。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：番茄的红色喜欢油，不喜欢水。先在油里炒，油变红，整盘颜色才亮。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@
 
 **原理**：盐和糖会把番茄里剩下的水也拉出来。汁还会收浓，所以盐不能一次放足。蛋没有放盐，等一下会把味道冲淡，所以这时要稍微咸一点。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -296,11 +296,11 @@
 
 **原理**：蛋里留下的小孔像海绵，番茄汁就钻进这些孔里。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 **原理**：蛋已经熟了，再加热会继续收紧，把汁又挤出来。汁吸进去就离火，余热还在。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

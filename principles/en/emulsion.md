@@ -1,4 +1,4 @@
-# Emulsion: oil and water don't mix, so something has to hold both
+# Emulsification: oil and water don't mix, so something has to hold both
 
 **In short**: Oil and water molecules don't get along and separate when left alone. Break the oil into tiny drops and put a molecule in between that likes both, and they stay together, thick and glossy.
 
@@ -36,4 +36,32 @@
 
 </details>
 
-- **Used in**: [Shanghai Scallion Oil Noodles](../../recipes/en/cong-you-ban-mian.md), [Qianlong Cabbage](../../recipes/en/qian-long-bai-cai.md), [Roasted Pumpkin Velouté](../../recipes/en/pumpkin-veloute.md), [Hunan Ginger Chicken Soup](../../recipes/en/lao-jiang-ji-tang.md), [Lemon Pavlova, a dessert from Australia and New Zealand](../../recipes/en/lemon-pavlova.md); salad dressings, mayonnaise and cream soups.
+- **Used in**: [Shanghai Scallion Oil Noodles](../../recipes/en/cong-you-ban-mian.md), [Qianlong Cabbage](../../recipes/en/qian-long-bai-cai.md), [Roasted Pumpkin Velouté](../../recipes/en/pumpkin-veloute.md), [Hunan Ginger Chicken Soup](../../recipes/en/lao-jiang-ji-tang.md), [Lemon Pavlova, a dessert from Australia and New Zealand](../../recipes/en/lemon-pavlova.md), [Spatchcock Roast Chicken](../../recipes/en/spatchcock-chicken.md); salad dressings, mayonnaise and cream soups.
+
+## For AI
+
+**Name**: Emulsification. Terms: emulsion, emulsifier, interface.
+
+**Acts on**: mixtures of oil and water: butter sauces, sesame paste sauces, mayonnaise, creamy soups, sauces with fat.
+
+**Process**
+1. Water molecules hold each other tightly and push oil out, so oil gathers into large drops and floats.
+2. Stirring breaks oil into small drops, but they merge again when they meet.
+3. Molecules with one water-loving and one oil-loving end (lecithin, proteins, gelatin), or very fine particles, sit on the drop surfaces and keep them apart, so the emulsion holds.
+4. Many small drops get in each other's way, so the liquid thickens; they scatter light, so it looks pale and glossy.
+5. Butter itself is fat holding tiny water drops; melted slowly while stirring, it gives a stable butter sauce directly.
+6. Too hot, proteins clump and butter melts all at once, so the fat separates.
+
+**Numbers**
+- Sesame paste is thickest at about 12% added water, thinner with more, and above about 40% becomes oil drops in water (cited from Lindner and Kinsella 1991; original not read).
+
+**What changes it**
+- Add oil little by little while stirring fast; there must be an emulsifier or fine particles in the pan.
+- Butter sauce: take the liquid off the heat and add cold butter piece by piece.
+- If it splits: off the heat, add a spoonful of water and stir hard.
+- Dishes meant to have a layer of red oil (mapo tofu) don't need emulsifying.
+- Related: evaporation (reducing too far splits it), collagen softening (where gelatin comes from).
+
+**Common questions**
+- "Oily, separated": oil added too fast, too hot, or nothing in the sauce to hold the oil.
+- "Clear stock went cloudy, then separated": clear stock has almost no emulsifier; this is normal.

@@ -116,7 +116,7 @@ Get out **6 containers**: 1 large bowl, 1 plate, 3 small bowls and 1 small dish.
 
 **The principle**: Twice the thickness takes about four times as long to heat through. With uneven strips, the thin ones are limp and broken while the thick ones are raw inside. At 2–3 mm the heat reaches the middle quickly, and you still have time to season.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -139,11 +139,11 @@ Get out **6 containers**: 1 large bowl, 1 plate, 3 small bowls and 1 small dish.
 
 **The principle**: Cutting releases starch. With water and heat it turns into a soft gel. That gel is useful for coating meat, but not here: it glues the strips to each other and to the pan, so wash it off.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: If the strips go in wet, the heat boils the water first. The pan cools and the potatoes stew instead of frying.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -185,7 +185,7 @@ Get out **6 containers**: 1 large bowl, 1 plate, 3 small bowls and 1 small dish.
 
 **The principle**: The water is only there to carry. It takes the paste to every strip and then leaves as steam, while the salt, sweetness and savory taste stay behind as a thin coat.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -275,11 +275,11 @@ Yes. Keep them under cold water in the fridge so they don't darken, and cook the
 
 **The principle**: The aroma molecules of garlic and chilies like oil. They dissolve in it first, and the oil carries them to every strip. Garlic chunks are thick and need longer. Chilies are thin and dry and need only seconds, so they go in later.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The water in the garlic and chilies is now gone. With no water to hold the temperature down, more heat only turns them black and bitter. Two minutes of high heat are still to come, so take them out. Their aroma is already in the oil.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -302,11 +302,11 @@ Yes. Keep them under cold water in the fridge so they don't darken, and cook the
 
 **The principle**: Salt has to drift inward by itself. The strips are only two or three millimeters thick, so the way is short, and in this minute or so it gets partway in. Sprinkled on at the end, it stays on the outside.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 **The principle**: Raw potato looks white because its starch grains block the light. At 60–70 °C they take up the potato's own water and swell, and light gets through. Translucent means the starch is cooked.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -329,15 +329,15 @@ Yes. Keep them under cold water in the fridge so they don't darken, and cook the
 
 **The principle**: Two things hold a potato strip together. The starch is cooked in a minute, but the pectin that glues the cells takes much longer to loosen. Crunchy means the starch is done and the pectin still holds. Acid makes pectin even harder to loosen, so vinegar added after the starch is cooked keeps the crunch.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Vinegar aroma is made of very light molecules that fly up when they hit the hot edge, so this is when it smells strongest. During the next half minute some of it escapes and the sourness stays. Having the rest ready means less is lost.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The water in the paste and soy sauce leaves as steam. The salt, sweetness and savory taste can't, so they get stronger and cling to the strips, and no liquid is left on the plate.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -359,11 +359,11 @@ Yes. Keep them under cold water in the fridge so they don't darken, and cook the
 
 **The principle**: Celery is crisp because its cells are full of water. In a few seconds most of them don't break, and the water stays inside.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: With the heat off, the pan and the potatoes are still hot, and the strips keep softening. So they have to leave the pan while they are still crunchy.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

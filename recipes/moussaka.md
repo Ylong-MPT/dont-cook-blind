@@ -123,7 +123,7 @@
 
 **原理**：盐在外面，细胞里的水就往外走，茄子里海绵一样的空隙也塌掉一些。现在的茄子大多不苦；有人把提前腌的和没腌的放在一起烤，吃不出哪个更苦。腌过也还是会吸油，真正省油的是“刷一层油再烤”，不是腌。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -143,7 +143,7 @@
 
 **原理**：面粉里的淀粉约 60 °C 开始吸水变稠。牛奶是温的，整锅温度变化小，变稠就均匀。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -232,7 +232,7 @@
 
 **原理**：茄子像海绵，里面有很多空气，泡在油里，油就进去占位。只刷一层，油就那么多，它想吸也没有。上火从上面直接烤，表面的水先干，才会变黄、变香。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -253,11 +253,11 @@
 
 **原理**：羊肉末的油从细胞里流出来，会有不少。先把多的油倒掉，再放香料，不然香味跟着油一起倒掉。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：肉末出的水先要烧干，才会变棕。盐会让肉更快出水，所以等到最后才放。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -278,11 +278,11 @@
 
 **原理**：把水赶走，味道留下来变浓。后面有白酱盖着，水出不去，肉酱现在多稀，烤完就多稀。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：肉桂这些香料的香味溶在肉剩下的油里，再跟着油走到整锅。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@
 
 **原理**：油先把面粉的颗粒裹住、分开，牛奶进来，每一颗才能自己吸水。一下全倒，外面的面粉先变成胶，把干粉包在里面，就是结块。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -367,7 +367,7 @@
 
 **原理**：刚出来的时候，白酱里的淀粉是很稀的胶。凉下来一点，它才变硬、把水抓住。中间的热还在往里走，等的时候也在继续熟。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -194,11 +194,11 @@ Dice beef shoulder into 1 cm pieces, cover with stock and simmer for 1.5–2 hou
 
 **The principle**: Mince gives off a lot of water. While it is there, all the heat goes into it and the temperature stays at 100 °C. It browns only once dry.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: The water leaves and the flavor of the meat and tomato paste stays, which gives the filling its depth.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -220,7 +220,7 @@ Dice beef shoulder into 1 cm pieces, cover with stock and simmer for 1.5–2 hou
 
 **The principle**: The starch in the flour swells and holds the liquid only when it is hot and has taken up enough water. After 5 minutes the raw flour taste is gone too.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -281,7 +281,7 @@ Dice beef shoulder into 1 cm pieces, cover with stock and simmer for 1.5–2 hou
 
 **The principle**: Water in the dough turns to steam and pushes the thin layers apart. Butter between them keeps them from sticking together again. The slits let steam out of the filling so the lids don't burst.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 </details>
 </details>
@@ -301,7 +301,7 @@ Dice beef shoulder into 1 cm pieces, cover with stock and simmer for 1.5–2 hou
 
 **The principle**: The base is crisp because it baked dry. Left in the hot tin, steam is trapped and goes back into the pastry. So after 5 minutes take the pies out.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

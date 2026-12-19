@@ -128,7 +128,7 @@ Get out **8 containers**: 1 large bowl, 1 small bowl, 3 small dishes, 1 heatproo
 
 **The principle**: the finer you cut, the faster things burn. Dice coated in sauce gives off its aroma without scorching.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -151,7 +151,7 @@ Get out **8 containers**: 1 large bowl, 1 small bowl, 3 small dishes, 1 heatproo
 
 **The principle**: double the thickness, and heat takes about four times as long to reach the center. If sizes vary, the small pieces overcook before the big ones are done.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -173,11 +173,11 @@ Get out **8 containers**: 1 large bowl, 1 small bowl, 3 small dishes, 1 heatproo
 
 **The principle**: Salt moves into meat slowly. In the two minutes in the pan it gets only about 1 mm in, so it goes on early.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 **The principle**: Heat turns the starch on the chicken into a soft gel. The hot pan meets the gel first, so the juice stays in. The oil on top keeps the pieces apart.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@ Get out **8 containers**: 1 large bowl, 1 small bowl, 3 small dishes, 1 heatproo
 
 **The principle**: Starch doesn't thicken in cold water, it only sinks. So the sauce can be mixed ahead and stirred again before it goes in. In the hot pan it thickens in seconds, too fast to add seasonings one by one.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -222,7 +222,7 @@ Get out **8 containers**: 1 large bowl, 1 small bowl, 3 small dishes, 1 heatproo
 
 **The principle**: crispness comes from driving water out of the center, which is slow. Browning happens only at the surface, which is fast. Heating slowly lets both finish together. The peanuts keep browning after they come out, so stop a little early.
 
-[Principle: start nuts in cold oil](../../principles/en/cold-oil-nuts.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@ That is normal, because every hob and pan is different. Go by the signals: deep 
 
 **The principle**: the heat and red color of chili dissolve in oil, not in water, so oil has to carry them through the dish. But if the oil is too hot, they break down and the chilies turn bitter.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -329,15 +329,15 @@ That is normal, because every hob and pan is different. Go by the signals: deep 
 
 **The principle**: Cold chicken soaks up a lot of heat. Piled up, it cools the pan and leaks water, and frying turns into boiling. So keep it in one layer.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: There is still over a minute of heat to come, and the chicken keeps cooking and losing water. Plan backward from serving, and move on while it is half done.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 **The principle**: Ground chili needs oil to release its color and heat, but it is so fine that it burns in seconds in hot oil. Once the chicken has cooled the pan, it is safe.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -363,15 +363,15 @@ That is normal, because every hob and pan is different. Go by the signals: deep 
 
 **The principle**: The sauce thickens only above 60–70 °C. Pour it all in and the pan cools sharply, leaving the chicken in thin soup. In three parts, the pan recovers quickly each time.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: How much water leaves each minute depends mostly on the size of the pan and the heat. Half the meat doesn't halve that loss, so the smaller the portion, the sooner the sauce dries up, and what is left can't coat every piece.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: While the sauce goes in, heat is still moving to the center, so the chicken finishes in the sauce. Cut open the biggest piece to check, since it is the slowest.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -392,11 +392,11 @@ That is normal, because every hob and pan is different. Go by the signals: deep 
 
 **The principle**: When vinegar hits the hot edge, its aroma flies up at once while most of the sourness stays. So the vinegar in the sauce gives sourness, and this last splash gives aroma. Serve right away.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The peanuts are dry and the sauce is wet, so water moves into the peanuts. That is why they go in last.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

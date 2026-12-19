@@ -122,7 +122,7 @@ Get out **7 containers**: 1 plate, 2 small bowls, 3 small dishes and 1 deep plat
 
 **The principle**: Low heat drives off water and makes the husks brittle enough to grind. Too hot, and the aroma leaves and bitterness comes out. Once ground, the aroma escapes faster, so make it fresh.
 
-[Principle: toast the peppercorns](../../principles/en/toast-pepper.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -144,7 +144,7 @@ Get out **7 containers**: 1 plate, 2 small bowls, 3 small dishes and 1 deep plat
 
 **The principle**: The smaller the piece, the faster heat reaches the center, and the faster it burns. At the same size they all cook at the same pace.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -166,7 +166,7 @@ Get out **7 containers**: 1 plate, 2 small bowls, 3 small dishes and 1 deep plat
 
 **The principle**: Tofu gets firmer as it cooks, and salt holds some of that back. Water with 0.5–1% salt limits the firming without causing holes. Kept in hot water, the tofu doesn't cool the pan later or need long cooking there.
 
-[Principle: tofu firms as it cooks](../../principles/en/tofu-firm.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -242,7 +242,7 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **The principle**: While there is water in the meat, the bubbles are large and the temperature stays near 100 °C. Only when the water is gone does the beef brown, and only then will the bean paste fry instead of boil.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -266,7 +266,7 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **The principle**: The red color and the heat of chilies dissolve in oil, not water, so they must be fried before the stock goes in. Too hot, and the oil turns dark and bitter. Chili flakes are the finest and burn first, so they go in last.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -307,7 +307,7 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **The principle**: Flavor enters tofu slowly and only reaches the surface in a few minutes. This dish relies on a thick sauce around the tofu, so long cooking doesn't help. It only makes the tofu tough and full of holes.
 
-[Principle: tofu firms as it cooks](../../principles/en/tofu-firm.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -330,7 +330,7 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **The principle**: Starch thickens only above 60–70 °C. Tofu keeps leaking water, so a sauce thickened once turns thin again. In stages you can see whether it is enough. Off the heat the sauce cools, the starch stays undercooked, and it tastes thin and floury.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -350,11 +350,11 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **The principle**: Once toasted and ground, Sichuan pepper has already let its aroma out. Cook it further and the aroma is gone, leaving only bitterness and tingle.
 
-[Principle: toast the peppercorns](../../principles/en/toast-pepper.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: Sprinkled on hot tofu, the steam carries the aroma of the pepper and garlic greens to your nose. So they go on after the heat is off.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

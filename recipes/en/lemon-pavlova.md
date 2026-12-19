@@ -131,11 +131,11 @@ Get out **5 containers**.
 
 **The principle**: Almonds are crisp only once their water is gone. Let them cool, put them away, and add them last, or they take up water from the cream.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 **The principle**: Out of the oven, the hot tray keeps toasting them and they go on darkening. Take them out early and tip them off at once.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -246,7 +246,7 @@ The base 1–2 days, in an airtight box, not in the fridge. The curd 3 days, in 
 
 **The principle**: Egg protein links into a net when heated, and the curd thickens. Too hot, the net tightens into bits of egg. Sugar and lemon juice slow this down, and whisking keeps any spot from overheating. The butter melts into small drops spread through it, so it is smooth and glossy.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -324,7 +324,7 @@ The base 1–2 days, in an airtight box, not in the fridge. The curd 3 days, in 
 
 **The principle**: When cold, the small fat drops in cream stick to each other and trap air between them. Keep beating and they all stick together into butter. So the cream must be cold, and you stop early.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -344,7 +344,7 @@ The base 1–2 days, in an airtight box, not in the fridge. The curd 3 days, in 
 
 **The principle**: The base is very sweet, so the curd is very sour and goes directly on it. The shell is nearly all sugar and absorbs water easily. It starts to soften under curd and cream, so this comes last.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

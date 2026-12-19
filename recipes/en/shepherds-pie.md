@@ -138,7 +138,7 @@ Get out **5 containers**: 2 large bowls, 1 medium bowl and 2 small bowls.
 
 **The principle**: Small pieces soften in minutes and match the size of the meat, so every spoonful has everything.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -228,11 +228,11 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: The minced lamb has to dry out against the hot pan before it browns. Keep stirring and no side ever dries. The gaps let the steam out.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: The lamb's own fat runs out too, and the mince fries in it until the edges crisp. Pour some off if there is a lot.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -252,11 +252,11 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: The red color of tomato paste dissolves in oil. Frying it deepens the color and softens the sourness.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: Flour coated in oil stays as separate grains. When the stock goes in, each can take up water on its own and nothing clumps.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -275,7 +275,7 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: What sticks to the pot dissolves in water, so the wine lifts it. Alcohol leaves more easily than water, so the harsh smell goes first while acidity and fruit get stronger.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: Water leaves, the flavor stays, and the starch in the flour holds what is left. The filling turns thick.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Peas are small and done in minutes, and there is still baking to come. Added last, they stay green.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -359,7 +359,7 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: A ridge meets hot air on several sides. More surface dries faster and browns first. On a flat top, only one layer gets crisp.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -379,7 +379,7 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: The filling starts cold, and heat needs longer to reach the center than to brown the top. While it rests, heat keeps moving in and the sauce thickens, so it doesn't fall apart on the spoon.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

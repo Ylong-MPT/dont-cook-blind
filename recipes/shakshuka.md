@@ -110,7 +110,7 @@
 
 **原理**：番茄皮里有蜡和纤维，短时间煮不烂。切成丁，有的面能先贴到热锅，水蒸干的地方会变香；打成泥，水全出来了，一下锅就是在煮。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -130,7 +130,7 @@
 
 **原理**：三样变软要的时间不一样，所以分开下锅。蒜粒小、糖多，最容易焦，等洋葱出了水再放，锅就没那么干。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -213,7 +213,7 @@
 
 **原理**：盐和热让洋葱细胞里的水出来，盖子把蒸汽留在锅里，所以洋葱是焖软的，不会焦。水走掉一部分，洋葱塌下去，油就重新露出来。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -233,7 +233,7 @@
 
 **原理**：大蒜被切开才会产生辣味，切得越碎，味道越冲。油里还有洋葱的水，温度上不去，蒜就不会焦、不会苦。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -253,11 +253,11 @@
 
 **原理**：盐和热把番茄的细胞弄破，汁流出来，温度就停在 100 °C 附近，变成焖。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：番茄刚下锅，汁还没出来，热能把边上的水烧干，那里会变香。所以先铺开，不要马上搅。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -280,11 +280,11 @@
 
 **原理**：水少了，酱才稠，蛋能停在坑里，不会沉下去、散开。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：孜然的香味喜欢油，酱里有黄油和橄榄油，热一热就出来了。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@
 
 **原理**：蛋白约 60 °C 开始凝固，蛋黄要 65–70 °C 才变稠。蛋白厚厚一堆，热走得慢，等它熟了，蛋黄早就硬了。搅开以后，蛋白变薄、又贴着热的酱，熟得就快，能赶在蛋黄变硬以前。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -328,7 +328,7 @@
 
 **原理**：盖着盖，蒸汽从上面加热，酱从下面加热，蛋白两面一起熟。蛋黄上面也有薄薄一层蛋白，焖久了就变成白膜。锅离开火还有余热，蛋会继续熟，所以要停在“还差一点点”。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

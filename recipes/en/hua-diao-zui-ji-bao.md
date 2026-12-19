@@ -103,7 +103,7 @@ Get out **3 containers**.
 
 **The principle**: In so short a time the salt gets only a millimeter or two into the surface, so the chicken doesn't turn salty. The blood on the cut faces dissolves into the water and is poured away with it.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -124,7 +124,7 @@ Get out **3 containers**.
 
 **The principle**: Twice the thickness takes about four times as long for heat to reach the middle. This dish gets no more heat once it is turned off, so one extra-thick piece is still raw at the bone when the others are done.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -146,7 +146,7 @@ Get out **3 containers**.
 
 **The principle**: In the hot broth the starch turns into a soft, wet gel around each piece. While the pot rests, the heat meets that gel first, so the meat toughens less and feels silky. On a wet surface the starch can't hold and falls into the broth straight away.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -167,7 +167,7 @@ Get out **3 containers**.
 
 **The principle**: Flavor leaves only through the surface. Thick slices have less surface than shreds and give it up more slowly, which is why the broth simmers for 5 minutes first. In return they don't break up, and the broth stays free of bits.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -242,7 +242,7 @@ Cook noodles in it. Boil the noodles in plain water, rinse them in cold water, t
 
 **The principle**: These 5 minutes also heat the pot right through. The thicker and heavier the pot, the more heat it stores, and that stored heat in the pot and broth is what cooks the chicken once the heat is off.
 
-[Principle: the hot stone bowl](../../principles/en/stone-pot.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -266,7 +266,7 @@ Cook noodles in it. Boil the noodles in plain water, rinse them in cold water, t
 
 **The principle**: The chicken is cool and takes heat from the broth first, so the bubbling stops. When it bubbles again, the broth is back up to temperature and the outside of the chicken is hot, and only then is it time for the next step.
 
-[Principle: the pan's heat budget](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -289,7 +289,7 @@ Cook noodles in it. Boil the noodles in plain water, rinse them in cold water, t
 
 **The principle**: Wine aroma is small, light molecules, and more of them fly off the hotter the broth is and the longer it boils. Poured in last and covered at once, the aroma stays in the pot. The wine is cool and drops the broth by more than ten degrees, so wait for the bubbles to return before turning off the heat, or there won't be enough heat left to cook the chicken.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -315,11 +315,11 @@ Cook noodles in it. Boil the noodles in plain water, rinse them in cold water, t
 
 **The principle**: With the heat off, the pot and broth still hold a lot of heat and give it up slowly. The heavier the pot, the longer it lasts, so clay and cast iron pots can finish the chicken, while a thin pot needs a little more heat.
 
-[Principle: the hot stone bowl](../../principles/en/stone-pot.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: Heat needs time to travel from the outside of each piece to the bone. Once the broth stops boiling, the outside is no longer being tightened by fierce heat, while the inside keeps warming up slowly, so the meat ends up done and still tender.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

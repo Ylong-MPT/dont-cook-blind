@@ -116,7 +116,7 @@
 
 **原理**：味道主要留在表面。掰开的断面不平，面积大，坑里能存住汤汁。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -138,7 +138,7 @@
 
 **原理**：豆腐是蛋白织的网，热得久了网会收紧，把水挤出来，豆腐就结实；里面的水变成汽，撑出小孔。豆腐在 100 °C 煮 15 分钟就起很多孔，1 小时轻了约四分之一。所以赶时间，1 小时也有效果。
 
-[原理卡：豆腐越煮越紧](../principles/tofu-firm.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -234,7 +234,7 @@
 
 **原理**：石头重，能存很多热，菜倒进去才会一直滚。升温要慢，因为石头传热慢，一边热一边冷就会裂。
 
-[原理卡：石锅](../principles/stone-pot.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -258,7 +258,7 @@
 
 **原理**：这些香味大多能溶在油里，所以先用油带出来，再加汤。黄豆酱有糖和豆子的颗粒，容易粘底，所以用小火。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -298,7 +298,7 @@
 
 **原理**：蒸过的豆腐有孔，一滚一滚，汤就进到孔里。老豆腐已经很结实，晃一晃不会碎。甜味会让苦味不那么明显。
 
-[原理卡：豆腐越煮越紧](../principles/tofu-firm.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -321,7 +321,7 @@
 
 **原理**：鸡汤里的胶、黄豆酱的颗粒，加上水变少，汁就稠了。到了热石锅里还会继续收，所以这里要留多一点汤。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -342,11 +342,11 @@
 
 **原理**：石锅重，存的热多，豆腐倒进去还会滚几分钟，正好把垫底的洋葱烫熟。
 
-[原理卡：石锅](../principles/stone-pot.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：香油的香味飞得快，早放的大多跑进空气里，所以留几滴最后放。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

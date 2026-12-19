@@ -123,11 +123,11 @@ Get out **3 containers** for either version.
 
 **The principle**: Salt moves into meat slowly, about 2 cm overnight. If you bake it right away, the salt stays mostly outside, so you can add a pinch after slicing.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 **The principle**: The cold air of the fridge dries the surface, so the heat isn't wasted on boiling water when you sear.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -149,7 +149,7 @@ Get out **3 containers** for either version.
 
 **The principle**: A few minutes after salting, water has been drawn to the surface, and that is the wettest moment. Cook at once and it hasn't come out yet. Wait long enough and some of it goes back in while the surface dries.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -262,11 +262,11 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: The steak is thick and heat takes long to reach the middle. At 135 °C it comes slowly enough to get there, so it cooks evenly all the way through.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 **The principle**: Heat keeps moving inward after it comes out, and there is still a sear to come. So stop well short of your target.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -288,11 +288,11 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: The surface is already dry, so no heat is lost to water. It passes 150 °C and browns in little over a minute, too short for the inside to change.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: The strip of fat on the side still has its fat locked in. Stand the steak on that edge so the fat runs out and the strip crisps.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -314,7 +314,7 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: Cold meat cools the pan, so it must start hot and not be crowded. The surface has to stay put to dry and brown. The crust is for flavor. It doesn't seal in juice.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -334,7 +334,7 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: While one side heats, the other cools. With frequent turns neither side gets hot for long, so the inside cooks more evenly and a little faster. In a mathematical model, many turns save up to about 29% of the time.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -355,7 +355,7 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: About a sixth of butter is water. While it boils off, the butter foams and stays a little above 100 °C. After that the milk solids brown and smell of nuts, and soon burn, so the heat goes down first. Garlic and herb aroma dissolves in fat. It coats the surface and doesn't go into the meat.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -377,7 +377,7 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: Off the heat, warmth keeps moving inward and the center rises a few degrees, so take it out early. Cutting across the fibers makes them short, and short fibers feel tender.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

@@ -116,11 +116,11 @@ Get out **5 containers**: 3 large bowls and 2 small bowls.
 
 **The principle**: Cut the pieces the same size so heat reaches every middle at the same time and they soften together. They shrink, so cut them on the large side.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 **The principle**: With a dry surface no heat goes into boiling water, so the beef browns instead of stewing first.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -140,7 +140,7 @@ Get out **5 containers**: 3 large bowls and 2 small bowls.
 
 **The principle**: The aroma is sealed inside whole seeds. Crush them and the small molecules start flying off, so crush caraway and pepper just before use. Paprika is already a powder, so keep an open jar somewhere dark and cool.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -224,7 +224,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Cold meat takes a lot of heat. Too much at once cools the pan and the water stays. In two batches the water boils off at once and the surface can brown.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -244,7 +244,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Water from the onions dissolves the brown layer on the pan. Once the water is gone, the sugar in the onions starts to turn golden.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -267,7 +267,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Paprika's color and aroma dissolve in fat, so it must touch fat first. It is a fine, sugary powder that burns in under a minute and turns bitter. Tomatoes bring water, which holds the temperature near 100 °C.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -290,7 +290,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Shoulder has a lot of collagen, which needs more than 80 °C and several hours to become gelatin. An oven heats from all sides, so the base doesn't burn. The paper slows evaporation and keeps exposed meat moist.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -310,7 +310,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Meat needs three hours and potatoes less than one, so count back from the end. Acid from the tomatoes slows the softening of potatoes, so this takes longer than in plain water.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -330,7 +330,7 @@ Yes, it is better the next day. In that case add the potatoes when you reheat it
 
 **The principle**: Water keeps leaving and the saltiness rises, so salt is settled last. As it cools, gelatin and potato starch thicken it.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>

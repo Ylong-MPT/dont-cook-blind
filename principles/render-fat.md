@@ -1,4 +1,4 @@
-# 先煸出油：油关在细胞里，要先把门打开
+# 脂肪渗出：油关在细胞里，要先把门打开
 
 **一句话**：脂肪很容易化，但它关在细胞里，旁边还有水。加热让细胞破开，油流出来，水也走掉，剩下的部分才会变棕、变脆。
 
@@ -35,4 +35,32 @@
 
 </details>
 
-- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)；回锅肉、盐煎肉、煸五花肉。
+- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；回锅肉、盐煎肉、煸五花肉。
+
+## 给 AI
+
+**名称**：脂肪渗出。术语：炼油（rendering）、脂肪组织、熔点。
+
+**作用对象**：脂肪组织：肥肉、五花、培根、禽皮下的脂肪、鸭皮。
+
+**过程**
+1. 脂肪本身在三四十度就熔化，但被细胞膜和胶原网包住，流不出来。
+2. 继续加热，网收缩、破开，油才流出。
+3. 脂肪组织里有水；水没走完，表面停在约 100 °C，只会发白。
+4. 水走完，温度上升，剩下的蛋白质褐变，变香、变脆。
+5. 水变汽有噼啪声；声音变小、油变清，说明水快没了。
+
+**数值锚点**
+- 猪背脂熔点约 30–40 °C，混合猪油约 36–45 °C。
+- 工业炼油把脂肪加热到约 104–149 °C 才能有效破开脂肪组织（加压蒸汽条件，和炒锅不同）。
+
+**调节因素**
+- 切薄、冷锅不放油、中火慢慢来，锅里不挤；油清、声小再开大火。
+- 禽皮：擦干，高温让油化开，架空让油滴走，皮才变薄变脆。
+- 炖和红烧靠长时间让肥肉变软，不需要煸到这个程度。
+- 相关：表面褐变（出油后才上色）、蛋白凝固（肥瘦要分开处理）。
+
+**常见问题怎么判断**
+- “外面焦了，里面还是一包油”：切太厚，或者火太大。
+- “皮不脆”：油没出完，或者皮泡在自己的油和汁里。
+- “越煸越干”：用的是纯瘦肉，没有油可煸。

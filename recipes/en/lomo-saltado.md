@@ -103,7 +103,7 @@ Get out **7 containers** and line them up in cooking order.
 
 **The principle**: Crisp fries suffer from steam. With the door shut it can't get out, and they go soft.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>
@@ -123,13 +123,9 @@ Get out **7 containers** and line them up in cooking order.
 
 **From experience**: If the tomatoes are very seedy and wet, scrape some of it out.
 
-**The principle**: Cut chunky, the vegetables heat slowly in the middle and their cells hold. The outside colors while the inside stays crisp.
+**The principle**: Cut chunky, the vegetables heat slowly in the middle and their cells hold. The outside colors while the inside stays crisp. Most of a tomato's juice sits around the seeds. Scrape some out if there is a lot, or it floods the pan and cools it.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
-
-**The principle**: Most of a tomato's juice sits around the seeds. Scrape some out if there is a lot, or it floods the pan and cools it.
-
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -150,7 +146,7 @@ Get out **7 containers** and line them up in cooking order.
 
 **The principle**: In even strips heat reaches every middle at the same time, so the inside is done just as the outside browns. Cutting across the grain shortens the long fibers, which makes it tender.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -228,11 +224,11 @@ Use scallions or parsley.
 
 **The principle**: A home burner isn't that strong. All the cold meat at once cools the pan, the water runs out and can't boil off, and the beef stews.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: The beef keeps cooking after it comes out and is heated again later. So brown outside and still raw inside is right for now.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -252,7 +248,7 @@ Use scallions or parsley.
 
 **The principle**: The tomatoes will release water. Onion left in the pan would steam and go soft, so it comes out first.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -273,11 +269,11 @@ Use scallions or parsley.
 
 **The principle**: The aroma of ginger and garlic dissolves in oil within seconds. Any longer and they burn and turn bitter.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The scallion, chili and tomato need a bit longer, while chopped ginger and garlic need only seconds. So those go in last.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -299,7 +295,7 @@ Use scallions or parsley.
 
 **The principle**: The brown layer in the pan is dried meat juice. Vinegar and soy dissolve it into a sauce. It is so quick that the vinegar keeps its aroma.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -319,7 +315,7 @@ Use scallions or parsley.
 
 **The principle**: Fries soften as they absorb sauce, so for crisp ones add them last. Cilantro aroma escapes easily, so it goes in off the heat.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

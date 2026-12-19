@@ -140,7 +140,7 @@ Get out **3 containers**.
 
 **The principle**: Cold butter melts slowly, so the blender can spread it bit by bit.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -235,11 +235,11 @@ Yes, 3 days in the fridge. Reheat on low and stir. It also freezes well.
 
 **The principle**: Turned over and uncovered, the squash loses water from the surface, and its sugar and flavor concentrate.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Once the surface is dry it passes 100 °C and the sugar browns. Boiled squash never gets that hot.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -281,7 +281,7 @@ Yes, 3 days in the fridge. Reheat on low and stir. It also freezes well.
 
 **The principle**: Fast blending breaks the butter into tiny drops. Fine bits of pumpkin sit between them and keep the fat from floating up. The drops make the soup smooth and shiny, so it needs no cream.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 </details>
 </details>
@@ -301,11 +301,11 @@ Yes, 3 days in the fridge. Reheat on low and stir. It also freezes well.
 
 **The principle**: While the soup stays hot, water keeps leaving and the salt gets stronger. So season last.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: The seeds are dry and crisp. In soup, water moves into them and they soften fast, so sprinkle them on just before serving.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

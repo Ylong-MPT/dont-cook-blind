@@ -112,11 +112,11 @@ Get out **4 containers**: 2 large bowls, 1 small bowl and 1 plate.
 
 **The principle**: Cut on a slant, the stems have a much wider face than when cut straight. Heat gets in faster and more sauce clings.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 **The principle**: The cabbage has to be done before the water in its cells runs out. Wet leaves use up the heat first, and then there isn't time.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -155,7 +155,7 @@ Get out **4 containers**: 2 large bowls, 1 small bowl and 1 plate.
 
 **The principle**: Stir the starch into the cold sauce so the grains separate and don't clump in the pan. The harsh bite of garlic is made by an enzyme, and acid stops it, so garlic in vinegar is milder.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -232,7 +232,7 @@ Next time fry the ribs for 1 minute before you add the leaves.
 
 **The principle**: The aroma moves into the oil first, and the oil carries it to every piece. Dried chilies are thin and burn in seconds, so keep the cabbage at hand.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -254,21 +254,17 @@ Next time fry the ribs for 1 minute before you add the leaves.
 
 **From experience**: With very thin ribs and a strong flame, both can go in together for 30 seconds. On a weaker home hob, adding them in turn is safer.
 
-**The principle**: Cabbage is mostly water, and at about 60 °C its cells break and let it out. With high heat and quick work it is done before that. Salting early draws the water out sooner.
+**The principle**: Cabbage is mostly water, and at about 60 °C its cells break and let it out. With high heat and quick work it is done before that. Salting early draws the water out sooner. The stems are thick and the leaves thin. Stems first, leaves later, and they finish together.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
-
-**The principle**: The stems are thick and the leaves thin. Stems first, leaves later, and they finish together.
-
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Cold cabbage cools the pan. Add too much and there isn't enough heat to go round, the water can't boil off, and it stews. With half the cabbage it goes the other way: there is half as much food to take up the heat, the pan gives just as much, and the temperature keeps climbing.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 **The principle**: Strips of scallion and ginger are thin and hold little water. It is gone in well under a minute, then the temperature shoots up and they burn. The leaves are full of water. Added together with them, the strips sit in steam and are less likely to burn.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -290,7 +286,7 @@ Next time fry the ribs for 1 minute before you add the leaves.
 
 **The principle**: Starch thickens only above 60–70 °C. All at once, the sauce cools the pan, the starch stays raw and thin liquid sinks to the bottom.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -309,11 +305,11 @@ Next time fry the ribs for 1 minute before you add the leaves.
 
 **The principle**: The vinegar added earlier has lost its aroma and left only sourness. This last splash is the part you can smell.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: The cabbage is still hot inside after it leaves the pan and keeps softening. So take it out while it is crisp.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

@@ -128,7 +128,7 @@
 
 **原理**：切得越碎，越容易焦。切成丁，又有芡汁裹着，香味能出来，也不容易糊。
 
-[原理卡：片薄、切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -151,7 +151,7 @@
 
 **原理**：厚度加倍，热传到中心的时间要变成约 4 倍。大小不一，小的老了，大的还没熟。
 
-[原理卡：片薄、切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -173,11 +173,11 @@
 
 **原理**：盐往肉里走得很慢，在锅里那两分钟只能走进去约 1 mm，所以要提前放。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 **原理**：鸡丁外面的淀粉受热变成一层软胶，热锅先碰到胶，肉汁就留得住。最后封的油把肉丁隔开，下锅容易散。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@
 
 **原理**：淀粉在冷水里不会变稠，只是沉在碗底，所以能提前兑好，下锅前再搅匀。下锅以后，它几秒就稠，那时候再一样一样加调料就来不及了。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -222,7 +222,7 @@
 
 **原理**：变脆要把中心的水赶走，这很慢；变色只在表面，很快。慢慢升温，两件事才能同时完成。拿出来以后余热还会继续上色，所以要早一点停。
 
-[原理卡：花生冷油下锅](../principles/cold-oil-nuts.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@
 
 **原理**：辣味和红色都溶在油里，不溶在水里，所以要先过油，才能带到整道菜。但油太热，它们自己会分解，辣椒也会焦苦。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -329,15 +329,15 @@
 
 **原理**：冷的鸡丁很吸热。堆在一起，锅温掉下来，肉出水，炒就变成了煮，所以只铺一层。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：后面还要加热一分多钟，鸡丁会继续变熟、挤出水。按出锅那一刻倒推，现在似熟非熟就要往下走。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 **原理**：辣椒面的红色和辣味要靠油带出来，但它很细，直接进热油几秒就焦。肉下锅后锅温降了，这时才安全。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -363,15 +363,15 @@
 
 **原理**：芡汁要热到 60–70 °C 以上才会变稠。一次全倒，锅温骤降，鸡丁就泡在稀汤里；分三次，锅每次都能很快热回来。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：锅里每分钟跑掉多少水，主要看锅多大、火多大。肉减半，跑掉的水不会减半，所以做得越少，芡汁越容易干，剩下的不够裹住每一块。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：淋芡的时候，热还在往鸡丁中间走，所以肉是在芡汁里熟透的。夹最大的一块切开看，它最慢。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -392,11 +392,11 @@
 
 **原理**：醋碰到热锅边，香气马上飞起来，酸味大多留在菜里。所以碗芡里的醋管酸，最后这一圈管香，淋完就要出锅。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：花生是干的，芡汁是湿的，水会往花生里跑，所以最后才放。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

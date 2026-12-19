@@ -106,7 +106,7 @@
 
 **原理**：叠在一起，水汽跑不掉，就变成蒸了。铺开，每一个都能碰到热空气。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -175,11 +175,11 @@
 
 **原理**：番茄的汁关在细胞里，热了细胞破开，汁把皮撑紧、撑裂，就流出来一点。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：水走掉一点，糖、酸和鲜味都留下，所以烤过的番茄更甜、更浓。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@
 
 **原理**：醋的香味很容易跑，进了烤箱就没了。出炉再放，香味和酸味都在。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -237,7 +237,7 @@
 
 **原理**：面包烤干了才脆。番茄的汁和奶油是湿的，水会往面包里跑，所以面包放旁边，边蘸边吃。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

@@ -119,7 +119,7 @@
 
 **原理**：生肉软，切的时候会变形；焯过以后蛋白凝固了，就好切、切得直。大小一样，才能一起软。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -141,7 +141,7 @@
 
 **原理**：冷水慢慢加热，血水和蛋白先溶出来，再聚成大块浮沫，好撇。沥干是为了下一步：水碰到热糖和热油会爆溅。
 
-[原理卡：冷水焯肉](../principles/cold-blanch.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -162,7 +162,7 @@
 
 **原理**：糖从棕红到发苦只差几秒，停下来拿东西就过火了。热水倒进去，锅里不会停下来重新烧。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -240,7 +240,7 @@
 
 **原理**：大泡是水在沸腾，水没走完，温度上不去。泡一少，温度马上升高，糖很快从香变苦。所以小火，给自己留出反应的时间。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -260,11 +260,11 @@
 
 **原理**：冷肉会把糖的温度一下子拉下来，糖就不会继续变深、变苦。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：八角、桂皮这些香料的香味喜欢油，所以在加水以前，先在肉的油里炒一下。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -285,11 +285,11 @@
 
 **原理**：皮和筋变软要一直热着。加热水，锅里不会停下来，炖的时间才算得准。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 **原理**：后面要收汁，水走了，盐还在。现在咸得刚好，到时就太咸了，所以先不放盐。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -312,7 +312,7 @@
 
 **原理**：皮和筋里的胶原要慢慢变成胶，肉才软。大滚不会更热，水最多 100 °C，只会把肉撞散、把水烧干。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -336,7 +336,7 @@
 
 **原理**：高压锅里水到约 110–120 °C 才沸腾，胶原散得更快。但是盖得严，水几乎不蒸发，酱汁不会变浓，颜色也浅，所以前面要煮、后面要收。自然降压时，锅里不会突然大滚，肉不容易散。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -360,7 +360,7 @@
 
 **原理**：蒸掉的只有水，胶、糖、盐都留下，所以汁又黏又亮，也越来越咸。收完再调盐，才准。最后水少了，糖很容易糊，所以人不能走。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>

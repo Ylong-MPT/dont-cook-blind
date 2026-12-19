@@ -115,7 +115,7 @@ Get out **4 containers**, plus 4 ovenproof soup bowls.
 
 **The principle**: Onion fibers run from root to tip. Cutting along them leaves them long, so the strips hold together. Cut across, they fall apart soon. Even strips brown together.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -230,11 +230,11 @@ Pick out the black bits. Once bitterness is in the soup, you can't remove it.
 
 **The principle**: The water leaves the onions and the sugar stays, so they get sweeter and smaller as you go.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Only when the water is nearly gone can it pass 100 °C, and the sugars and proteins turn brown and fragrant. Too dark is bitter, so add water and scrape whenever it is about to burn.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -273,11 +273,11 @@ Pick out the black bits. Once bitterness is in the soup, you can't remove it.
 
 **The principle**: The aroma of sherry flies off fast, so it goes in last and cooks only briefly.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: As the soup simmers the water goes down and the salt doesn't. Season once the amount is settled.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -296,7 +296,7 @@ Pick out the black bits. Once bitterness is in the soup, you can't remove it.
 
 **The principle**: The water in the bread leaves first, and the butter coats the surface. Soup gets in more slowly, so there is still some bite at the table.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

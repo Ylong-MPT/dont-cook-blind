@@ -140,7 +140,7 @@
 
 **原理**：冷的黄油化得慢，能在打的时候一点一点分散开。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -235,11 +235,11 @@
 
 **原理**：翻面打开以后，水从表面跑掉，南瓜的糖和味道变浓。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：表面干了，温度过了 100 °C，糖才会变棕、变香。水煮的南瓜到不了这个温度。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -281,7 +281,7 @@
 
 **原理**：打得很快，黄油变成很小的油滴，南瓜的细碎渣子把它们隔开，油就不会浮上来。小油滴让汤又滑又亮，所以不用奶油。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -301,11 +301,11 @@
 
 **原理**：汤一直在热，水一直在走，盐会变浓，所以盐最后调。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：南瓜籽是干的、脆的，泡在汤里，水往里跑，很快就软，所以上桌前才撒。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

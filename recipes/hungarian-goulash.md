@@ -116,11 +116,11 @@
 
 **原理**：块要切得一样大，热走到中间的时间才一样，才会一起软。炖完会缩小，所以切大一点。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 **原理**：表面干，热不用先去烧水，下锅才会变棕，不会先煮一遍。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -140,7 +140,7 @@
 
 **原理**：香味关在整粒的籽里。一捣开，小分子就开始飞走，所以葛缕子和胡椒现捣；红椒粉已经是粉，开了封要放在暗的、凉的地方。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -224,7 +224,7 @@
 
 **原理**：冷肉很吸热，一次放太多，锅温掉下来，水干不了。分两批，锅够热，水一出来就蒸掉，表面才会变棕、变香。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -244,7 +244,7 @@
 
 **原理**：洋葱出的水，把锅底煎肉的棕色也化下来了。水走掉以后，洋葱里的糖才开始变黄、变甜。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -267,7 +267,7 @@
 
 **原理**：红椒粉的红色和香味溶在油里，所以要先碰到油。它是细粉，糖又多，几十秒就焦，焦了发苦。番茄有水，放进去，温度就回到 100 °C 左右，不会再焦。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -290,7 +290,7 @@
 
 **原理**：牛肩的筋多，要 80 °C 以上、好几个小时，胶原才慢慢变成胶。烤箱四面都热，锅底不会糊。烘焙纸让汤面少跑水，露出来的肉也不会干。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -310,7 +310,7 @@
 
 **原理**：肉要三个小时，土豆不用一个小时，按出锅的时间倒推，土豆最后才放。番茄的酸会让土豆软得慢一点，所以这里比清水煮的久。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -330,7 +330,7 @@
 
 **原理**：水一直在变少，咸味会变浓，所以盐要最后定。凉一点，汤里的胶和土豆的淀粉让它更稠。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>

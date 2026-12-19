@@ -221,7 +221,7 @@ Olive oil forms white bits when cold. It isn't spoiled and melts after 15 minute
 
 **The principle**: Aroma molecules in oil burn too if the heat is too high, so don't put a lot on before frying: parsley and garlic are small and thin, and they burn and turn bitter at once.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

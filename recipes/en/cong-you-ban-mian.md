@@ -111,7 +111,7 @@ Get out **6 containers**: 3 plates, 1 small bowl, 1 large bowl and 1 clean bottl
 
 **The principle**: In a finer shred the water has a shorter way to the surface and leaves faster. A thick one is burnt outside while it is still damp inside, so it isn't crisp.
 
-[Principle: start nuts in cold oil](../../principles/en/cold-oil-nuts.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -132,7 +132,7 @@ Get out **6 containers**: 3 plates, 1 small bowl, 1 large bowl and 1 clean bottl
 
 **The principle**: Drops of water sink under the oil, turn to steam as it heats and throw the oil out of the pan. That water also has to boil off before the scallions turn fragrant, so drier is faster.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -153,7 +153,7 @@ Get out **6 containers**: 3 plates, 1 small bowl, 1 large bowl and 1 clean bottl
 
 **The principle**: Shreds have a large surface and a short way out, so the aroma and sugar have time to reach the sauce within 15 minutes.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@ Strain it, refrigerate it and use it within a few days for noodles or stir-fries
 
 **The principle**: Water leaves as steam and salt can't. There is no more salt than before, but with less water it tastes saltier. Under a lid some of the steam turns back into water and runs down into the pot. A small batch has little water, so the lid matters even more.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -253,15 +253,15 @@ Strain it, refrigerate it and use it within a few days for noodles or stir-fries
 
 **The principle**: Scallion aroma likes oil, but it needs time to get from the scallion into the oil. In very hot oil the scallion burns before the aroma has come out.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 **The principle**: Scallions are mostly water. While water is leaving they can't burn. When the bubbles die down, the water is nearly gone and the color changes fast, so watch closely.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The oil stays very hot after you turn off the heat, and the scallions go on browning. So stop when they just start to yellow, not when they reach the color you want.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -287,11 +287,11 @@ Strain it, refrigerate it and use it within a few days for noodles or stir-fries
 
 **The principle**: They are crisp when the water inside is gone. Starting in warm oil gives the water time to come out. To turn into steam it needs the oil to pass 100 °C in the end, so keep the low heat on and look for bubbles.
 
-[Principle: start nuts in cold oil](../../principles/en/cold-oil-nuts.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: If all the wet shreds go in together, the oil cools at once, the bubbling stops and the shreds lie against each other and stick. In small batches the oil has enough heat to drive the water off.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -314,11 +314,11 @@ Strain it, refrigerate it and use it within a few days for noodles or stir-fries
 
 **The principle**: Boiled noodles are covered by a layer of starch that has turned into a soft, sticky gel, and that gel glues them together. Cold water washes it off, and the strands come apart.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: Out of the pot, the noodles are still hot inside and go on softening. Cold water takes the heat away and holds them where they are. A few seconds at the end only warm the outside; the inside has no time to soften.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -339,11 +339,11 @@ Strain it, refrigerate it and use it within a few days for noodles or stir-fries
 
 **The principle**: Soy sauce is mostly water, and oil and water don't mix. If the oil goes first, it wraps the noodles, and the sauce slides off to the bottom of the bowl. Let the noodles take up some sauce first, then coat them with oil.
 
-[Principle: emulsion](../../principles/en/emulsion.md)
+[Principle: Emulsification](../../principles/en/emulsion.md)
 
 **The principle**: The scallop and scallions are crisp because they hold almost no water. The noodles are wet, and with time their water moves into the toppings and softens them, so they go on last.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

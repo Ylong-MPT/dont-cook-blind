@@ -132,7 +132,7 @@ Get out **6 containers**.
 
 **The principle**: Lemon's fragrant oil is in the outer peel. After weeks in salt, salt has moved in and the hard cell walls have loosened, so you can eat the whole strip.
 
-[Principle: season early](../../principles/en/salt-first.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -153,7 +153,7 @@ Get out **6 containers**.
 
 **The principle**: Until surface water has gone, the temperature stays near 100 °C and the meat turns white, not brown.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: At high heat proteins and sugars react into brown color and flavor. The brown layer on the base is the same thing, and it will dissolve into the sauce.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -251,11 +251,11 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: Salt draws the water out of the onion cells. With that water in the pot, the onions soften fast and don't burn.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Then the water slowly leaves and the onions' sweetness concentrates. They also thicken the sauce.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -277,7 +277,7 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: The aroma and color of cumin, turmeric and paprika like oil. A moment in the oil carries them through the whole pot. The powder is fine and burns within a minute, and the stock stops that.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -297,7 +297,7 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: Thighs contain sinew. With gentle simmering its collagen loosens into gelatin, so the meat feels silky and the sauce slightly sticky. Salt and acid also move into the meat in this time.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -320,11 +320,11 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: As the sauce reduces the salt gets stronger, and the lemon and olives are salty already. So reduce first, then decide about salt.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: The aroma of cilantro flies off easily, so it goes in after the heat is off.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

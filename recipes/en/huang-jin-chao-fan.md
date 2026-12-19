@@ -109,11 +109,11 @@ Get out **5 containers**: 1 large bowl, 2 small bowls, 1 small dish and 1 plate.
 
 **The principle**: As rice cools, its starch chains slowly pull together again. The grains turn firmer and less sticky, so they break less and separate more easily.
 
-[Principle: cooled starch](../../principles/en/cooled-starch.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: Ice-cold rice takes up a lot of heat first. The pan cools at once, and it takes long frying to heat through, which breaks more grains. Warmed rice leaves enough heat in the pan.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -135,7 +135,7 @@ Get out **5 containers**: 1 large bowl, 2 small bowls, 1 small dish and 1 plate.
 
 **The principle**: Pectin keeps carrot hard and needs a while at high temperature to loosen. The rice spends only minutes in a gentle pan, which isn't enough, so boil the carrot first.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -157,7 +157,7 @@ Get out **5 containers**: 1 large bowl, 2 small bowls, 1 small dish and 1 plate.
 
 **The principle**: Egg white is nearly nine-tenths water, yolk only about half. With white mixed in, the rice gets wet and the color pale. Until that water is gone, the grains stick together and won't loosen.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -205,7 +205,7 @@ Plain oil works; you only lose the scallion aroma. If you want it, scatter chopp
 
 **The principle**: After they come out, the heat inside tightens them a little more, and they are warmed again at the end. So stop as soon as they set.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@ Plain oil works; you only lose the scallion aroma. If you want it, scatter chopp
 
 **The principle**: The scallion aroma is already dissolved in the oil and coats every grain with it, so you taste scallion without seeing any. Chopped scallion is small and holds little water, and it would be black before the rice is done.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@ Plain oil works; you only lose the scallion aroma. If you want it, scatter chopp
 
 **The principle**: At first the yolk outside is wet and the grains stick together. As that water slowly leaves as steam, the outside dries and they separate. With too much heat the surface burns at once while the inside is still cold.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -275,7 +275,7 @@ Plain oil works; you only lose the scallion aroma. If you want it, scatter chopp
 
 **The principle**: Everything you add is already cooked and only needs warming. Added now, the colors stay bright and the whites don't turn tough.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

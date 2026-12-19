@@ -108,11 +108,11 @@ Get out **4 containers**: 3 large bowls and 1 measuring jug.
 
 **The principle**: The smaller the dice, the sooner heat reaches the middle and the more completely they melt into the sauce.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 **The principle**: Vegetables have to lose water before their sweetness concentrates. A food processor smashes the cells, the juice floods out, and they boil in the pan.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -133,7 +133,7 @@ Get out **4 containers**: 3 large bowls and 1 measuring jug.
 
 **The principle**: If the surface is wet, the heat goes into boiling water first and the meat turns gray.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -211,7 +211,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Vegetables are mostly water. Cooked slowly, the water leaves first, the sugar gets concentrated, and only then do they brown. On high heat the outside burns while the inside still tastes raw. With some olive oil in the pan, the milk solids in butter burn less easily.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Fat flows out once the water has left. Many meat aromas dissolve in fat, so this flavor ends up in the whole pot.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Browning needs a dry surface far above 100 °C. With constant stirring there is always a wet side on the metal and the temperature stays low. The brown layer on the base isn't burnt. It is concentrated meat flavor, and you use it next.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: The brown layer dissolves in water, and wine is mostly water, so soaking and scraping moves it all into the sauce. Alcohol leaves more easily than water, and much of it goes as the wine boils down. Acid and fruit flavor stay.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -295,7 +295,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: The sinew in beef shoulder needs an hour or two to become gelatin, which makes the sauce soft and sticky. Boiling harder isn't faster. It only dries the pot and makes the sauce stick.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -318,7 +318,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Milk protein neutralizes part of the acid, and milk fat rounds off the taste. Added late and in parts, the milk forms smaller grains. Salt comes last because the water keeps leaving.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -339,7 +339,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Pasta water contains starch, which helps fat and water hold together, so the sauce clings. Pasta keeps absorbing liquid and softening after it leaves the water, so take it out early.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

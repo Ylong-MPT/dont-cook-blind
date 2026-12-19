@@ -122,7 +122,7 @@
 
 **原理**：小火把水赶走，壳变脆，才碾得细。温度太高，香气跑掉，苦味出来。碾碎以后香气跑得更快，所以现做现用。
 
-[原理卡：焙花椒](../principles/toast-pepper.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -144,7 +144,7 @@
 
 **原理**：越小的颗粒，热越快到中间，也越快糊。和肉一样大，才能一起炒到同一个火候。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -166,7 +166,7 @@
 
 **原理**：豆腐越煮越硬，盐能拦住一部分：0.5–1% 的盐水让豆腐加热时没那么容易变硬，又不起孔。泡在热水里，豆腐一直是热的，下锅时锅不会变凉，也不用在锅里煮很久。
 
-[原理卡：豆腐越煮越紧](../principles/tofu-firm.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -242,7 +242,7 @@
 
 **原理**：肉里有水的时候，油泡又大又密，温度停在 100 °C 附近。水没了，肉才会变棕、变香，豆瓣下去也不会变成煮。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -266,7 +266,7 @@
 
 **原理**：辣椒的红色和辣味都溶在油里，不溶在水里，所以必须先在油里炒，再加汤。温度太高，颜色会变黑、味道变苦。辣椒面最细，糊得最快，所以最后放。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -307,7 +307,7 @@
 
 **原理**：豆腐进味很慢，几分钟只到表面。所以这道菜靠的是浓的汁裹在外面，不用一直煮；煮久了，豆腐会老、会起孔。
 
-[原理卡：豆腐越煮越紧](../principles/tofu-firm.md)
+[原理卡：蛋白凝固](../principles/protein-set.md)
 
 </details>
 </details>
@@ -330,7 +330,7 @@
 
 **原理**：淀粉要到 60–70 °C 以上才会变稠。豆腐会慢慢出水，一次勾芡，过一会儿就变稀；分几次，每次都看得见够不够。离了火，汤温下降，淀粉没熟透，会又稀又有生粉味。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -350,11 +350,11 @@
 
 **原理**：花椒焙过、碾碎以后，香气已经放出来了，再煮就飞光，只剩下苦和麻。
 
-[原理卡：焙花椒](../principles/toast-pepper.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：撒在热豆腐上，热气正好把花椒和青蒜的香带到鼻子里，所以出锅后才撒。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

@@ -123,7 +123,7 @@
 
 **原理**：皮下面有一层厚厚的油。油化了要有地方出来，闷在下面，皮就一直是湿的、软的。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -145,7 +145,7 @@
 
 **原理**：盐往肉里走得很慢，一晚上也只能走一两厘米，所以肉厚的地方要靠肉汁补味道。香料的香味在颗粒里面，捣开才出得来。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -166,7 +166,7 @@
 
 **原理**：后面要靠皮里的一点水变成汽，把皮撑出泡。所以外面要干，不然热都去烧水；皮要拉平，不然一受热就缩，皱在一起的地方撑不开。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@
 
 **原理**：肘子的筋很多，熟了只是能吃，还要让胶原慢慢变成胶，肉才会软，所以要到 85 °C，不是 70 °C。皮里的胶原也在变软，后面才吹得起泡。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@
 
 **原理**：皮已经软了，里面还剩一点水。温度一下子升高，水变成汽，把皮撑出小泡；水走光，泡就定住、变脆。温度不够，皮只会变硬。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 **原理**：皮下面的油这时候继续流出来。油走了，皮才薄，才起得了泡。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -341,11 +341,11 @@
 
 **原理**：黑啤烤了两个多小时，水少了，苦味和麦芽的味道都变浓，所以要一点糖。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：淀粉要煮开，喝够水，才会变稠、变透明。太稠加一点水，太稀再煮一会儿。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>

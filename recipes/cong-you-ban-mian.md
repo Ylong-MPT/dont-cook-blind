@@ -111,7 +111,7 @@
 
 **原理**：丝越细，中心的水到表面的路越短，走得越快。粗的表面已经焦了，里面还是潮的，就不酥。
 
-[原理卡：花生冷油下锅](../principles/cold-oil-nuts.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -132,7 +132,7 @@
 
 **原理**：葱上的水珠沉到油底下，油一热，马上变成汽，把油炸得到处溅。水还要先蒸掉，葱才会变香，所以越干越快。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -153,7 +153,7 @@
 
 **原理**：切成丝，表面大，路又短，15 分钟里，香味和糖才来得及走进酱油。
 
-[原理卡：片薄、切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@
 
 **原理**：水会变成汽飞走，盐飞不走。盐一点没多，水少了，吃着就更咸。盖上锅盖，一部分汽碰到盖子变回水，流回锅里。小份的水少，更要盖好。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -253,15 +253,15 @@
 
 **原理**：葱的香味喜欢油，从葱里走到油里要时间。油太热，葱先焦了，香味还没来得及出来。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：葱里大部分是水。水在往外走的时候，葱焦不了；泡越来越少，就是水快没了，这时候颜色变得很快，要盯着。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：关了火，油还是很热，葱会继续变色。所以刚发黄就关，不等它变成想要的颜色。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -287,11 +287,11 @@
 
 **原理**：酥，是因为里面的水走完了。从温油开始，水有时间慢慢出来；水要变成汽，油最后得超过 100 °C，所以一直开着小火，看到冒泡才对。
 
-[原理卡：花生冷油下锅](../principles/cold-oil-nuts.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：湿的丝一下全倒进去，油温马上掉下来，泡也冒不起来，丝贴着丝，就粘住了。分几次放，油才有足够的热把水赶走。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -314,11 +314,11 @@
 
 **原理**：面煮过以后，外面有一层淀粉变成的胶，又软又黏，面就是被它粘住的。冷水把这一层冲掉，面就分开了。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：面捞出来，里面还是热的，会接着变软。冷水把热带走，它就停在刚好的样子。最后烫几秒，只够把外面热起来，里面来不及变软。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -339,11 +339,11 @@
 
 **原理**：酱油是水做的，油和水不相溶。先放油，面外面包了一层油，酱油就挂不住，流到碗底。先让面吸一点酱油，再用油包住。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 **原理**：干贝和葱段几乎没有水，所以脆。面是湿的，碰久了，水会跑进去，就软了，所以最后才铺。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

@@ -106,7 +106,7 @@ Get out **2 containers**: 1 large bowl and 1 wide shallow plate.
 
 **The principle**: In a pile the steam can't leave and they steam instead. Spread out, each one meets the hot air.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -175,11 +175,11 @@ Cut them in big pieces and roast for about 20 minutes. They are juicier and less
 
 **The principle**: The juice is held inside the cells. Heat breaks them, the juice pushes the skin tight until it splits, and a little runs out.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Some water leaves while the sugar, acid and savoriness stay. That is why roasted tomatoes taste sweeter and stronger.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@ Cut them in big pieces and roast for about 20 minutes. They are juicier and less
 
 **The principle**: Vinegar aroma escapes fast and would be gone after the oven. Added now, both aroma and sourness stay.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -237,7 +237,7 @@ Cut them in big pieces and roast for about 20 minutes. They are juicier and less
 
 **The principle**: The bread is crisp because it is dry. The tomato juice and cream are wet, and their water moves into it. So serve the bread beside and dip as you eat.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

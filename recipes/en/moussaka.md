@@ -123,7 +123,7 @@ Get out **5 containers**: 2 large bowls, 1 medium bowl, 1 small bowl and 1 large
 
 **The principle**: With salt outside, water moves out of the cells and some of the spongy gaps collapse. Most eggplants today aren't bitter, and in a side-by-side roast, early salting made no difference to bitterness. Salted eggplant still soaks up oil. What saves oil is brushing and grilling, not salting.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -143,7 +143,7 @@ Get out **5 containers**: 2 large bowls, 1 medium bowl, 1 small bowl and 1 large
 
 **The principle**: Flour starch starts to swell at about 60 °C. With warm milk the temperature changes less and the sauce thickens evenly.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -232,7 +232,7 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: Eggplant is like a sponge full of air. In a pool of oil, oil fills the gaps. With one thin coat there is no more to soak up. The grill heats from above, so the surface dries first and then browns.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -253,11 +253,11 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: A lot of fat runs out of the minced lamb. Pour off the extra before the spices go in, or their aroma goes with it.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: The water from the mince has to boil off before it browns. Salt draws water out faster, so it goes in last.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -278,11 +278,11 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: Drive the water off and the flavor stays. Later the white sauce seals the top and nothing can escape, so the filling ends up as thin as it is now.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: The aroma of cinnamon and the other spices dissolves in the remaining fat and travels through the pot with it.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: Oil coats the flour and separates the grains, so each one can take up water on its own. With all the milk at once, the outer flour gels first and traps dry flour inside, and that is a lump.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>
@@ -367,7 +367,7 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: Fresh from the oven, the starch in the sauce is still a loose gel. As it cools it firms up and holds the water. Heat keeps moving to the middle too, so it goes on cooking while you wait.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

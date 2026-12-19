@@ -93,7 +93,7 @@
 
 **原理**：木瓜丝里有一个个装水的小格子。外面是清水，水会往格子里走，格子撑满了，就硬、就脆。冷水让它保持得更久。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -219,7 +219,7 @@
 
 **原理**：豇豆的皮很紧，酱汁进不去。捣裂了，汁就进到里面。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -260,11 +260,11 @@
 
 **原理**：木瓜丝的细胞里装满了水，才会脆。用力捣，细胞就破了，水流出来；盐和糖也会慢慢把水拉出来。所以轻轻拌，马上吃。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：花生碰到汁，水往里跑，就软了，所以留一半最后撒。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

@@ -117,7 +117,7 @@
 
 **原理**：有人把牛肋排泡在红酒里 18 小时，再切开看，酒走进去还不到 1 毫米。所以变嫩靠的是后面的炖，不是腌。腌的好处在表面，还有泡过的酒和蔬菜。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -138,7 +138,7 @@
 
 **原理**：表面有水，锅里的热先去烧水，温度停在 100 °C 附近，肉就是灰的。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -159,7 +159,7 @@
 
 **原理**：它们几分钟就熟，炖三个小时会化掉。慢的先下、快的后下。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -241,7 +241,7 @@
 
 **原理**：肥肉里的水先跑掉，油才会出来。烟熏味也溶在油里，带给整锅。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@
 
 **原理**：焦香来自肉表面的蛋白质和糖在高温下的反应。肉上沾着酒，酒里有一点糖和酸，颜色来得更快，也更容易变苦。煎壳不会“锁住肉汁”，它给的是味道。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -285,11 +285,11 @@
 
 **原理**：番茄膏里的水走掉一些，糖和味道变浓，生的酸味也轻了。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：番茄膏的红色喜欢油，在油里炒一下，颜色就带到整锅里。面粉也先裹上油，颗粒分开了，倒进汤里不容易结块。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -309,7 +309,7 @@
 
 **原理**：那层棕色能溶在水里，一泡就下来。煮掉的是水和一部分酒精，酸味、果味留下来变浓。煮开还有一个作用：酒里泡过生肉，要彻底加热。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -332,7 +332,7 @@
 
 **原理**：牛肩肉有很多筋，要慢慢变成胶。烤箱从四面加热，锅底不会糊。汤最高也只有 100 °C 左右，所以 180 °C 还是 190 °C 差别不大。露在外面的肉会干，纸贴着它，水汽就留在肉上。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -353,11 +353,11 @@
 
 **原理**：蘑菇和小洋葱几分钟到十几分钟就好，和肉一起炖三个小时会化掉。分开做，最后一起刚好。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：蘑菇约九成是水，热先去烧水，等它干了，才会变黄。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -381,11 +381,11 @@
 
 **原理**：继续煮，水走了，盐留下，会越来越咸。所以先尝，再决定收不收。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：淀粉热到 60–70 °C 以上会吸水胀开，把汁缠住，所以它能让酱变稠，又不变咸。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>

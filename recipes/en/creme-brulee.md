@@ -221,7 +221,7 @@ Fry them within 2 days, or freeze them.
 
 **The principle**: Yolk proteins slowly link up into a net that holds the cream. Too hot, the net tightens and squeezes out water, and it turns grainy. It goes on cooking a little after it comes out, so stop early.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -260,7 +260,7 @@ Fry them within 2 days, or freeze them.
 
 **The principle**: Melted sugar stays very hot off the flame and goes on browning, and then it turns bitter. In a thick layer the top burns before the bottom melts.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -279,7 +279,7 @@ Fry them within 2 days, or freeze them.
 
 **The principle**: Hot sugar is soft and cools to something like glass. It absorbs water easily, and the custard below is wet, so it turns sticky and soft with time.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

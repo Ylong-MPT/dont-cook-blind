@@ -110,7 +110,7 @@ Get out **4 containers**: 1 large bowl and 3 small bowls.
 
 **The principle**: The skin is waxy and fibrous and doesn't soften in a short simmer. With dice, some sides touch the hot pan first, and where the water has gone they turn fragrant. A puree has already lost its juice, so it only boils.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -130,7 +130,7 @@ Get out **4 containers**: 1 large bowl and 3 small bowls.
 
 **The principle**: The three soften at different speeds, so they go in one after another. Garlic bits are small and sugary and burn first. After the onion has released some water, the pan is less dry.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -213,7 +213,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Salt and heat draw water out of the onion cells, and the lid keeps the steam in, so the onion softens without burning. As it loses water it collapses and the fat reappears.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -233,7 +233,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Garlic becomes sharp only when cut, and the finer the cut, the sharper it is. There is still onion water in the fat, so the temperature stays low and the garlic doesn't burn.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -253,11 +253,11 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Salt and heat break the tomato cells and the juice runs out. The temperature then settles near 100 °C and it stews.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Right after the tomatoes go in, before the juice comes, the heat can dry the edges and bring out their aroma. So spread them out and don't stir at once.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -280,11 +280,11 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: With less water the sauce is thick enough to hold the eggs in their wells, so they don't sink or spread.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: The aroma of cumin dissolves in oil. The butter and olive oil in the sauce bring it out as it warms.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -305,7 +305,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: White starts to set at about 60 °C, and yolk thickens at 65–70 °C. Heat moves slowly through a thick pile of white, and by the time it is done the yolk is hard. Spread out, the white is thin and touches hot sauce, so it sets before the yolk does.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -328,7 +328,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Under a lid, steam heats from above and sauce from below, so the whites set from both sides. A thin layer of white lies over the yolk too, and turns into the film. A hot pan keeps cooking off the heat, so stop just short of done.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

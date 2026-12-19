@@ -8,7 +8,7 @@ import json
 import os
 import re
 
-from build import CSS, LANG, ROOT, convert, link_back, read, split_ref, uses_of, with_risks, with_uses
+from build import human, CSS, LANG, ROOT, convert, link_back, read, split_ref, uses_of, with_risks, with_uses
 from pdf import WORDS
 
 EXTRA = '''
@@ -31,6 +31,7 @@ def body_of(md, lang):
 
 def card(slug, lang, uses=None):
     title, rest = read(os.path.join(ROOT, 'principles', LANG[lang]['dir'], slug + '.md')).split('\n', 1)
+    rest = human(rest, lang)
     return f'<details class="card" id="{lang}-p-{slug}"><summary><b>{title[2:]}</b></summary>{convert(with_uses(rest, uses, lang), lang)}</details>'
 
 

@@ -11,13 +11,13 @@
 9. 板块的顺序所有菜都一样。
 10. 菜谱里不写档位（档位由网页换算），菜谱和原理卡里不写“我们”。
 11. 中文和英文结构一样：步骤、表格行、原理卡链接、外部链接的数量都相同；折叠成对；站内链接都指向存在的文件。
-12. 原理卡中英文各一份，七行内容齐全。
+12. 原理卡中英文各一份，七行内容齐全，最后有一节只给 AI 的“给 AI”。
 """
 import re
 import sys
 from pathlib import Path
 
-from build import LANG, uses_of
+from build import AI_HEAD, LANG, uses_of
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.stdout.reconfigure(encoding='utf-8')
@@ -112,6 +112,8 @@ for lang, cfg in LANGS.items():
         say = lambda msg: bad.append(f'{path.relative_to(ROOT)}: {msg}')
         links(path, text, say)
         lost = [k for k in cfg['card'] if k not in text]
+        if f'\n{AI_HEAD[lang]}\n' not in text:
+            lost.append(AI_HEAD[lang])
         if lost:
             say(f'卡缺少：{lost}')
         if re.search(cfg['we'], re.sub(r'\]\([^)]*\)', '', text)):

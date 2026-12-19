@@ -112,7 +112,7 @@
 
 **原理**：柠檬的香在皮上的小油囊里，擦破了才出来，而且很快就飞走，所以现擦现用。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -132,7 +132,7 @@
 
 **原理**：茄子切到 5 mm，热几秒就走到中间，里面的水也很快跑出来，所以几分钟就能脆。切厚了，外面焦了，里面还是软的。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -154,11 +154,11 @@
 
 **原理**：鱼皮里有很多胶原。胶原刚受热时先缩短、变紧，肉没有缩那么多，鱼就拱起来。划开几道，拉力就断了。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 **原理**：鱼皮上有水，温度就停在 100 °C 附近，只会变软。先擦干，下锅以后温度才上得去，皮才会脆。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -236,11 +236,11 @@
 
 **原理**：茄子片里的水先变成汽往外跑，所以一直冒泡。水走得差不多了，温度才往上走，边上才会变黄、变脆。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：茄子像海绵，里面很多空气。油够热，里面的水马上变成汽往外冲，油不容易进去。一次放太多，油凉了，水汽变少，它就一直吸油。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -263,11 +263,11 @@
 
 **原理**：樱桃番茄整个放，皮没有破，汁就关在里面。余热只够让里面变软，所以一咬才爆。
 
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：牛至的香味分子很小，一直煮就飞走了，所以关了火再放。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -290,11 +290,11 @@
 
 **原理**：鱼皮下面有一层油。热让它流出来，水也走掉，剩下的皮又薄又干，才会脆，也才会自己松开。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：鱼不翻动，皮一直贴着锅，锅的热先用来赶走皮里的水，再让皮变棕。皮挡在中间，肉是慢慢热的，所以不老。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -316,7 +316,7 @@
 
 **原理**：翻面以后关火，锅和鱼皮那一面还很热，热会继续往中间走，正好把最后一点焖熟。鱼肉很嫩，等到在火上全熟，上桌时已经过头，又干又散。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -336,7 +336,7 @@
 
 **原理**：鱼皮煎干了才脆。酱是湿的，水会往干的鱼皮里跑，几分钟就软了，所以酱放旁边、皮朝上。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

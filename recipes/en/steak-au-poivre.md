@@ -110,11 +110,11 @@ Get out **4 containers**.
 
 **The principle**: When the starch meets the meat juice and heats up, it turns into a soft gel that glues the pepper to the steak.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: The aroma is sealed inside the peppercorn until you crack it. Coarse bits heat more slowly than powder, so they keep their aroma longer and don't burn as easily.
 
-[Principle: toast the peppercorns](../../principles/en/toast-pepper.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -134,7 +134,7 @@ Get out **4 containers**.
 
 **The principle**: Keep the steak thick. Heat takes longer to reach the middle, which gives the crust time to form. Pressed flat, it overcooks quickly.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -209,7 +209,7 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: The aroma and heat of pepper dissolve in fat, so the fat carries them through the sauce. On high heat the onion and garlic burn first and the sauce turns bitter.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: Alcohol and water leave, while sugar and flavor stay and get stronger. The flames burn in the vapor above and scorch whatever is on the sides of the pan, which makes it bitter, so it is better unlit.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -251,7 +251,7 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: As water leaves, the fat and protein of the cream and the gelatin of the stock become concentrated. The sauce thickens by itself, with no added starch.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -291,11 +291,11 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: The starch has to turn to gel and then dry before it holds the pepper. Push the steak too soon and the crust falls off.
 
-[Principle: starch coating](../../principles/en/starch-coating.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 **The principle**: The steak cools the pan, and the heat first goes into drying its surface. It browns only once dry, so leave it alone.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -317,7 +317,7 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: Tongs crack the crust and pull it off. The center rises a few more degrees off the heat, so take it out early.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -338,11 +338,11 @@ Sprinkle it back on. Next time leave the steak alone until it lets go by itself.
 
 **The principle**: The less water in the sauce, the stronger the salt. So salt it only after the juices are in and it has reduced.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: While it rests, heat keeps moving inward and the temperatures even out. Then cut.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

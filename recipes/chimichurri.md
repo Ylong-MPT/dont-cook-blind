@@ -221,7 +221,7 @@
 
 **原理**：香味分子进了油里，火太大也会烧坏，所以不要在煎之前抹很多：欧芹和蒜很小、很薄，一下就焦了、苦了。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

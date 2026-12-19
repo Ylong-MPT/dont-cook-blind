@@ -119,7 +119,7 @@ Get out **5 containers**: 1 large bowl, 1 small bowl, 2 small dishes and 1 deep 
 
 **The principle**: Raw meat is soft and shifts under the knife. After blanching, the protein has set and cuts straight. Equal pieces get tender at the same time.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -141,7 +141,7 @@ Get out **5 containers**: 1 large bowl, 1 small bowl, 2 small dishes and 1 deep 
 
 **The principle**: In slowly warming water, blood and protein dissolve first and then gather into large foam you can skim. Draining matters for the next step, because water makes hot sugar and oil spit.
 
-[Principle: blanch from cold](../../principles/en/cold-blanch.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -162,7 +162,7 @@ Get out **5 containers**: 1 large bowl, 1 small bowl, 2 small dishes and 1 deep 
 
 **The principle**: Caramel goes from amber to bitter in seconds, so there is no time to look for things. Hot water also keeps the pot from cooling and starting over.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -240,7 +240,7 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: Large bubbles are water boiling, and while it lasts the temperature stays down. Once they fade, it climbs fast and the sugar soon turns bitter. Low heat gives you time to react.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -260,11 +260,11 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: The cold pork drops the sugar's temperature at once, so it stops getting darker and bitter.
 
-[Principle: caramel color](../../principles/en/caramel-color.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The aroma of star anise, cinnamon and the other spices dissolves in oil, so fry them in the pork fat before any water goes in.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -285,11 +285,11 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: Skin and tendon soften only while they stay hot. With hot water the pot never stops, so the timing holds.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 **The principle**: The sauce will be boiled down later. The water leaves and the salt stays, so if it tastes right now it will be too salty then. Leave the salt out for now.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -312,7 +312,7 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: The collagen in skin and sinew has to turn into gelatin before the meat is tender. A hard boil is no hotter, since water stops at 100 °C. It only breaks up the cubes and dries out the pot.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -336,7 +336,7 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: Under pressure water boils at about 110–120 °C, so collagen breaks down faster. But the pot is sealed and almost nothing evaporates, so the sauce stays thin and pale. That is why you boil before and reduce after. When the pressure drops slowly, the liquid doesn't suddenly boil hard and break up the meat.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -360,7 +360,7 @@ Chill it overnight, lift off the white fat that sets on top, then reheat and red
 
 **The principle**: Only water leaves. Gelatin, sugar and salt stay, so the sauce gets sticky, shiny and saltier. That is why salt is judged at the end. With little water left, sugar burns easily, so stay with it.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>

@@ -103,7 +103,7 @@
 
 **原理**：这么短的时间，盐只能走到表面一两毫米，所以鸡不会变咸。切口上的血水溶进水里，就跟着水一起倒掉了。
 
-[原理卡：底味](../principles/salt-first.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -124,7 +124,7 @@
 
 **原理**：厚度加倍，热走到中间要约 4 倍的时间。这道菜关火以后就不再加热，有一块特别厚，别的都熟了，它的骨头边还是生的。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -146,7 +146,7 @@
 
 **原理**：淀粉进了热汤，变成一层含水的软胶，裹在鸡块外面。关火焖的时候，热先碰到这层胶，肉就不容易老，吃着是滑的。表面有水，淀粉挂不住，一下锅就掉进汤里。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -167,7 +167,7 @@
 
 **原理**：味道只能从表面出来。厚片的表面比姜丝小，出味慢一些，所以汤底要先煮 5 分钟；换来的是不会煮碎，汤里没有渣。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -242,7 +242,7 @@
 
 **原理**：这 5 分钟也在把锅烧透。锅越厚、越重，存的热越多，后面关了火，就是靠锅和汤里存的这些热把鸡焖熟。
 
-[原理卡：石锅](../principles/stone-pot.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -266,7 +266,7 @@
 
 **原理**：鸡是凉的，下去以后先吃掉汤里的热，汤就不冒泡了。等它重新冒泡，说明汤的温度回来了，鸡块外面也热了，才能进下一步。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -289,7 +289,7 @@
 
 **原理**：酒香就是很小、很轻的分子，汤越烫、滚得越久，飞走的越多。最后才倒，倒完马上盖上盖子，香气就关在锅里。酒是凉的，倒进去汤会凉十几度，所以要等它回到冒泡再关火，不然后面的热不够把鸡焖熟。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -315,11 +315,11 @@
 
 **原理**：关了火，锅和汤还存着很多热，会慢慢放出来。锅越重，放得越久，所以砂锅和铸铁锅能焖熟，薄的锅要补一点火。
 
-[原理卡：石锅](../principles/stone-pot.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：热从鸡块外面往骨头边走，要时间。汤不再滚，外面不会一直被烫得发紧，里面的温度却还在慢慢升，所以肉熟了，还是嫩的。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

@@ -108,11 +108,11 @@
 
 **原理**：丁越小，热越快走到中间，也越容易炖化，最后吃不出颗粒。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 **原理**：蔬菜要先把水走掉，甜味才浓。搅拌机会把细胞打烂，汁全流出来，下锅就变成煮。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -133,7 +133,7 @@
 
 **原理**：表面有水，锅里的热先去烧水，肉就是灰的、煮出来的。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -211,7 +211,7 @@
 
 **原理**：蔬菜大部分是水。慢慢炒，水先走，糖留下来变浓，然后才开始变黄、变香。火大，外面焦了，里面还是生的辛辣味。橄榄油多一些，黄油里的奶渣就没那么容易糊。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -231,7 +231,7 @@
 
 **原理**：肥肉要先把水赶走，油才会大量流出来。肉的香味物质很多溶在油里，所以后面整锅都有它的味道。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@
 
 **原理**：焦香要表面干、温度超过 100 °C 很多才会大量出现。一直翻，每次都有湿的一面贴锅，温度上不去。锅底那层棕色不是煳了，是浓缩的肉味，下一步要用。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@
 
 **原理**：棕色的东西能溶在水里，酒里大部分是水，一泡、一刮就下来了，全部进到酱里。酒精比水容易跑，收干的时候走掉一大半，剩下酸味和果香。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -295,7 +295,7 @@
 
 **原理**：牛肩肉里的筋，要一两个小时才会变成胶，酱才会又软又黏。大滚不会更快，只会把水烧干、粘底。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -318,7 +318,7 @@
 
 **原理**：牛奶里的蛋白能中和一部分酸，脂肪会让味道更圆。放得晚、分次放，是让锅里一直不太酸、不太烫，结的粒就小。盐最后放，因为水一直在减少。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -339,7 +339,7 @@
 
 **原理**：面汤里有煮出来的淀粉，它能让油和水混在一起，酱就更挂面。面离开水以后还在吸汤、还在变软，所以早一点捞。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

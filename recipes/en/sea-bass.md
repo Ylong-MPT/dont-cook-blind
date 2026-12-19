@@ -112,7 +112,7 @@ Get out **5 containers**.
 
 **The principle**: Lemon aroma sits in tiny oil sacs in the peel. Zesting breaks them open and the aroma soon flies off, so do it just before you need it.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -132,7 +132,7 @@ Get out **5 containers**.
 
 **The principle**: In a 5 mm slice, heat reaches the middle in seconds and the water gets out quickly, so it turns crisp in minutes. A thick slice burns outside while the inside is still soft.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -154,11 +154,11 @@ Get out **5 containers**.
 
 **The principle**: Fish skin holds a lot of collagen. When it first heats up, collagen shortens and tightens. The flesh shrinks less, so the fish arches. A few cuts break the pull.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 **The principle**: While there is water on the skin, it stays near 100 °C and only softens. Dry it first, and it can get hot enough in the pan to turn crisp.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -236,11 +236,11 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: The water in the slices leaves as steam first, which is why they keep bubbling. Once most of it is gone, the temperature climbs and the edges turn golden and crisp.
 
-[Principle: dry-blister peppers](../../principles/en/dry-blister.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: Eggplant is like a sponge full of air. In hot oil its water turns to steam at once and pushes outward, so oil can't easily get in. With too much in the pan the oil cools, there is less steam, and it just keeps soaking up oil.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -263,11 +263,11 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: The cherry tomatoes go in whole. Their skin is unbroken, so the juice stays inside. Leftover heat only softens them, and they burst when you bite.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: The aroma molecules of oregano are small and boil away, so it goes in off the heat.
 
-[Principle: late vinegar](../../principles/en/late-vinegar.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -290,11 +290,11 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: Under the skin is a layer of fat. Heat makes it run out, and the water leaves too. The skin that remains is thin and dry, so it turns crisp and lets go of the pan.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 **The principle**: You leave the fish alone, so the skin stays on the pan. The heat first drives the water out of the skin and then browns it. The skin shields the flesh, which warms slowly and stays tender.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -316,7 +316,7 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: With the heat off, the pan and the skin side are still hot, and that heat keeps moving into the middle and finishes the last bit. Fish is tender: cooked all the way on the heat, it is overdone by the time you eat it, dry and falling apart.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -336,7 +336,7 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: The skin is crisp because it has dried out. The sauce is wet, and its water moves into the dry skin and softens it within minutes. So the sauce goes around the fish, with the skin up.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

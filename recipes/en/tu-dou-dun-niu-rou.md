@@ -116,11 +116,11 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 spice 
 
 **The principle**: Potatoes are full of starch and come apart when heated. Carrots have little; their pectin has to loosen, so they soften slowly.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Cut the carrots smaller and heat reaches their middle sooner. That lets the slow one catch up, and both finish together.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -160,7 +160,7 @@ Get out **5 containers**: 2 large bowls, 1 small bowl, 1 small dish and 1 spice 
 
 **The principle**: Beef shrinks as it stews, and small pieces fall apart. Sinew is collagen, which turns into gelatin and makes the meat soft and not stringy. Pure lean has none and only dries out.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -230,7 +230,7 @@ Give it 10–15 more minutes under pressure before adding the potatoes.
 
 **The principle**: From a cold start, blood gathers into large foam that is easy to remove, so you don't have to skim later. Meat shrinks because of heat, not cold, so cold water doesn't make it tough. Warm water does keep fat from setting on the meat.
 
-[Principle: blanch from cold](../../principles/en/cold-blanch.md)
+[Principle: Protein setting](../../principles/en/protein-set.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@ Give it 10–15 more minutes under pressure before adding the potatoes.
 
 **The principle**: The sinew in shank is very strong collagen that needs high heat and a long time to become gelatin. Water under pressure is hotter than 100 °C, so tens of minutes are enough. Almost nothing evaporates from a sealed pot, so don't add too much at the start.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@ Give it 10–15 more minutes under pressure before adding the potatoes.
 
 **The principle**: Hot potatoes make the next stage easier to time. They go in now and not at the start because they need only about a quarter of an hour, while the beef needs about an hour.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@ Give it 10–15 more minutes under pressure before adding the potatoes.
 
 **The principle**: Water leaves as steam while the salt, meat flavor and gelatin stay, so the broth gets richer. Without the lid it goes faster.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Potatoes soften in well under half an hour while the beef needs an hour. So they join now, and everything finishes together.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -324,7 +324,7 @@ Give it 10–15 more minutes under pressure before adding the potatoes.
 
 **The principle**: Curry roux contains flour or starch, which thickens as soon as it is hot. Added early, it makes the stew stick to the base. At the end a few minutes are enough. The marrow and gelatin are already in the sauce, which is why it is the best part.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>

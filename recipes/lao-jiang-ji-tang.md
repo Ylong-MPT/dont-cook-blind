@@ -91,7 +91,7 @@
 
 **原理**：片薄，碰到油和汤的面积大，几分钟就能出味。切成末会更快，但是喝汤的时候满嘴都是渣。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -112,7 +112,7 @@
 
 **原理**：丁越小，热越快走到中间，几分钟就熟，肉还是嫩的。大小不一样，小的老了，大的还没熟。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -188,7 +188,7 @@
 
 **原理**：姜的香味和辣味都更喜欢油，先用油炒，才能带到整锅汤里。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -208,7 +208,7 @@
 
 **原理**：后面还要在汤里煮，所以现在不用炒熟，炒熟了再煮就老了。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -230,11 +230,11 @@
 
 **原理**：鸡丁很小，热几分钟就走到中间，所以一熟就停，再煮只会更柴。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 **原理**：滚得厉害，鸡油被打成很小的油滴，散在汤里，看着就发白。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -256,7 +256,7 @@
 
 **原理**：香菜的香味很容易跑，煮久了就没了，颜色也会变黄。最后放，用汤的热烫一下就够。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

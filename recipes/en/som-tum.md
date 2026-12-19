@@ -93,7 +93,7 @@ Get out **4 containers**.
 
 **The principle**: The strips are made of many small cells that hold water. In plain water, more water moves into them until they are full, stiff and crisp. Cold helps them stay that way.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -219,7 +219,7 @@ Sticky rice, plain rice or grilled chicken.
 
 **The principle**: Bean skin is tight and keeps the dressing out. Once cracked, the dressing gets inside.
 
-[Principle: more cut surface](../../principles/en/rough-surface.md)
+[Principle: Salt diffusion](../../principles/en/salt.md)
 
 </details>
 </details>
@@ -260,11 +260,11 @@ Sticky rice, plain rice or grilled chicken.
 
 **The principle**: The strands are crisp because their cells are full of water. Pound hard and the cells break and leak, and salt and sugar slowly draw water out too. So mix gently and eat at once.
 
-[Principle: quick for crisp](../../principles/en/quick-veg.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Peanuts soften as water moves into them from the dressing. So half are saved for the end.
 
-[Principle: crisp things last](../../principles/en/crisp-last.md)
+[Principle: Moisture migration](../../principles/en/moisture-move.md)
 
 </details>
 </details>

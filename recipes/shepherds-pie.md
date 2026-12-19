@@ -138,7 +138,7 @@
 
 **原理**：切得小，几分钟就软，吃的时候和肉末一样大，勺子一舀什么都有。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -228,11 +228,11 @@
 
 **原理**：羊肉末贴着热锅，要先把水烧干，才会变棕、变香。一直翻，每一面都来不及干；留缝，是给水汽走的。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：羊肉里的油也会流出来，肉末就在自己的油里煎，边上才脆。油太多就倒掉一些。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -252,11 +252,11 @@
 
 **原理**：番茄膏的红色喜欢油，在油里炒一炒，颜色变深，酸味也轻一点。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：面粉先沾上油，颗粒就分开了，后面放汤，每一颗都能自己吸水，不会结块。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -275,7 +275,7 @@
 
 **原理**：煎肉粘在锅底的东西能溶在水里，酒一冲就下来了。酒精比水容易跑，收干的时候，冲鼻的味道先走，酸和果香变浓。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -297,11 +297,11 @@
 
 **原理**：水少了，味道留下来，面粉里的淀粉也把剩下的汁抓住，肉酱就稠了。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：青豆小，几分钟就好，后面还要再烤，所以最后放，颜色才绿。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -359,7 +359,7 @@
 
 **原理**：高出来的棱，几面都能碰到热空气，表面大，水干得快，先变黄、变脆。平平的一块，只有上面一层能脆。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -379,7 +379,7 @@
 
 **原理**：肉酱是凉的，热要从外面走到中间，比表面变黄慢。放一会儿，热继续往里走，汁也变稠，舀出来不会散。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

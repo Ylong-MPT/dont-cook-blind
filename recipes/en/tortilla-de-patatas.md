@@ -110,7 +110,7 @@ Get out **4 containers**: 2 large bowls, 1 small bowl and 1 large plate.
 
 **The principle**: Onions are about 90% water. As it slowly leaves, the sugar is concentrated; 600 g shrink to about 260 g. The spoon of water dissolves what is about to burn and brings the temperature back to about 100 °C.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -131,7 +131,7 @@ Get out **4 containers**: 2 large bowls, 1 small bowl and 1 large plate.
 
 **The principle**: Twice the thickness takes about 4 times as long for heat to reach the middle, so uneven slices end up partly broken and partly raw. Rinsing off surface starch stops them sticking together. Drying matters because water explodes into steam in hot oil.
 
-[Principle: cut thin and even](../../principles/en/cut-for-heat.md)
+[Principle: Heat conduction](../../principles/en/heat-conduction.md)
 
 </details>
 </details>
@@ -151,7 +151,7 @@ Get out **4 containers**: 2 large bowls, 1 small bowl and 1 large plate.
 
 **The principle**: Air and steam trapped in the egg expand when heated and leave holes. This omelette should be dense and smooth, so just stir and don't whip.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@ Add one slice of potato. Small, slow bubbles around it and no quick browning mea
 
 **The principle**: Potatoes soften as the pectin between their cells slowly lets go, which takes far longer than browning. Keep the oil cooler so softening comes first and color later.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -249,7 +249,7 @@ Add one slice of potato. Small, slow bubbles around it and no quick browning mea
 
 **The principle**: Once the surface is nearly dry, the heat can raise its temperature, and the edges turn golden. Stop at gold: darker is bitter and forms more acrylamide.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -329,7 +329,7 @@ Add one slice of potato. Small, slow bubbles around it and no quick browning mea
 
 **The principle**: Off the heat, warmth keeps moving inward and the middle goes on setting. At 70 °C the center no longer runs, so stop as soon as it stops wobbling.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
@@ -349,7 +349,7 @@ Add one slice of potato. Small, slow bubbles around it and no quick browning mea
 
 **The principle**: The center is only at 50–60 °C, where egg just thickens. It sets a little more on the plate, so stop while it still wobbles and eat at once. This doesn't kill all bacteria, so use pasteurized egg.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>

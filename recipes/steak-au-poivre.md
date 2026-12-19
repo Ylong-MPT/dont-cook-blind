@@ -110,11 +110,11 @@
 
 **原理**：淀粉碰到肉汁，受热变成软胶，把胡椒粘在肉上。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：胡椒的香装在整粒里面，压碎才出来。粗粒比细粉热得慢，香气留得久，也不容易焦。
 
-[原理卡：焙花椒](../principles/toast-pepper.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -134,7 +134,7 @@
 
 **原理**：牛排留着厚度，热走到中间慢，外面的壳才有时间煎好。压扁了，中间很快就熟过头。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -209,7 +209,7 @@
 
 **原理**：胡椒的香和辣都能溶在油里，先过油，味道才会散到整锅酱里。火大了，洋葱和蒜先焦，酱会苦。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@
 
 **原理**：酒精和水走掉，糖和香味留下来，味道变浓。火焰在酒气上面烧，会把锅边的东西烧焦、变苦，所以不点火更好。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -251,7 +251,7 @@
 
 **原理**：水蒸发了，奶油里的脂肪和蛋白、高汤里的明胶就变浓，酱自己变稠，不用勾芡。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -291,11 +291,11 @@
 
 **原理**：淀粉要先受热变成胶，再变干，胡椒才粘得住。太早推它，壳就掉了。
 
-[原理卡：上浆](../principles/starch-coating.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：肉一下锅，锅温就降，热先拿去烧干表面的水，干了才会变棕。所以先不动它。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -317,7 +317,7 @@
 
 **原理**：夹子一夹，壳就会裂、会掉。离火以后，中间还会再升几度，所以提前拿出来。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -338,11 +338,11 @@
 
 **原理**：酱里的水越少，盐越浓，所以肉汁放进去、收好以后，才放盐。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：放着的时候，外面的热还往中间走，里外的温度靠近了，再切。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

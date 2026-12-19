@@ -162,7 +162,7 @@
 
 **原理**：肉越薄，热到中心越快；1 cm 粗，不到一小时就能炖软。切成肉末，肥肉化了，就只剩下碎的瘦肉。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -183,7 +183,7 @@
 
 **原理**：卤汁只能从表面慢慢往里走。划口，就是多了几个面。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -281,11 +281,11 @@
 
 **原理**：红葱头的香味溶进油里，这锅油后面再用来煸肉，整锅都有葱香。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：离了火，油还是热的，红葱头会继续变深，所以比想要的颜色浅一点就盛。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -305,11 +305,11 @@
 
 **原理**：肥肉里的油要等水走了才出得来。油出来一些，吃着才不腻。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：肉一下锅，热先拿去烧干表面的水，温度才会过 100 °C，变黄、变香。一直翻，每一面都来不及干。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -332,11 +332,11 @@
 
 **原理**：冰糖化开以后变成浅棕色，颜色和焦香都有一点。到浅棕就停，再深会苦。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 **原理**：五香粉的香味溶在肉的油里，但是它很细，几秒就焦，所以酒要马上接上。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -374,7 +374,7 @@
 
 **原理**：猪皮和肉里的胶原，要 80 °C 以上、慢慢地，才会变成胶，肉才软，汤才黏。砂锅传热慢，但是存的热多，火有一点变化，汤的温度也很稳。
 
-[原理卡：胶原和明胶](../principles/collagen-braise.md)
+[原理卡：胶原软化](../principles/collagen.md)
 
 </details>
 </details>
@@ -393,7 +393,7 @@
 
 **原理**：香料里先出来的是香味，越往后，苦和涩的味道越多。鸡蛋已经熟了，再加热只会挤出水、越来越硬，放进去只是为了上色入味。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -415,7 +415,7 @@
 
 **原理**：水走掉，猪皮里出来的胶就变浓，汁自己就黏了，不用勾芡。咸味也会跟着变浓，所以最后才尝。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>

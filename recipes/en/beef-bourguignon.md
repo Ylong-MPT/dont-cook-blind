@@ -117,7 +117,7 @@ Get out **5 containers**: 3 large bowls, 1 large box with a lid and 1 plate.
 
 **The principle**: In one test, short ribs soaked in red wine for 18 hours took up less than 1 mm of it. So the braise makes the beef tender, not the marinade. The marinade helps the surface, and flavors the wine and vegetables.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -138,7 +138,7 @@ Get out **5 containers**: 3 large bowls, 1 large box with a lid and 1 plate.
 
 **The principle**: Water on the surface takes the heat first and keeps the temperature near 100 °C, so the meat stays gray.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -159,7 +159,7 @@ Get out **5 containers**: 3 large bowls, 1 large box with a lid and 1 plate.
 
 **The principle**: They are done in minutes and fall apart after three hours. Slow things go in first, fast things later.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -241,7 +241,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: The water in the fat leaves first, then the fat runs out. Smoky aroma dissolves in it and reaches the whole pot.
 
-[Principle: render the fat first](../../principles/en/render-fat.md)
+[Principle: Fat rendering](../../principles/en/render-fat.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: The browned flavor comes from protein and sugar on the surface reacting at high heat. Wine leaves a little sugar and acid there, so it browns sooner and turns bitter sooner. The crust doesn't "seal in juices". What it gives is flavor.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -285,11 +285,11 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: As some water leaves the tomato paste, its sugar and flavor concentrate and the raw sourness fades.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: The red color of tomato paste dissolves in oil, and a short fry spreads it through the pot. The flour gets coated in oil too, which keeps the grains apart so they don't clump in the liquid.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -309,7 +309,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: That layer dissolves in water and comes off when soaked. Water and part of the alcohol leave, while acid and fruit stay and get stronger. Boiling has another job too: the wine held raw meat and has to be heated through.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -332,7 +332,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: Chuck has a lot of sinew that slowly turns to gelatin. An oven heats from all sides, so the base doesn't burn. The liquid never gets much above 100 °C, so 180 or 190 °C makes little difference. Meat above the liquid dries out, and the paper keeps moisture on it.
 
-[Principle: collagen and gelatin](../../principles/en/collagen-braise.md)
+[Principle: Collagen softening](../../principles/en/collagen.md)
 
 </details>
 </details>
@@ -353,11 +353,11 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: Mushrooms and small onions are done within minutes and would dissolve over three hours with the beef. Cook them apart and everything is ready together.
 
-[Principle: slow things first](../../principles/en/slow-first.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: Mushrooms are about 90% water. The heat goes into that first, and they brown only once it is gone.
 
-[Principle: don't overload the pan](../../principles/en/pan-heat-budget.md)
+[Principle: Pan heat](../../principles/en/pan-heat.md)
 
 </details>
 </details>
@@ -381,11 +381,11 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: Keep boiling and the water leaves while the salt stays, so it gets saltier. Taste before you decide to reduce.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 **The principle**: Above 60–70 °C starch swells and holds the liquid. It thickens the sauce without making it saltier.
 
-[Principle: add the sauce in stages](../../principles/en/split-sauce.md)
+[Principle: Starch hydration](../../principles/en/starch.md)
 
 </details>
 </details>

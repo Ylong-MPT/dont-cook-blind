@@ -93,11 +93,11 @@
 
 **原理**：手撕的边不整齐，表面更大，酱挂得更多。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 **原理**：生的叶子，细胞里装满了水，所以是脆的。水要留在叶子里面，外面的一定要弄干，不然酱会滑下来、被冲稀。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -122,7 +122,7 @@
 
 **原理**：芝麻酱是很细的芝麻碎泡在油里。放一点点水，碎渣先吸水抱成团，所以变稠；水再多一点，油就散成小滴，浮在水里，又变顺了。一次倒太多，就容易结块。
 
-[原理卡：乳化](../principles/emulsion.md)
+[原理卡：油水乳化](../principles/emulsion.md)
 
 </details>
 </details>
@@ -198,7 +198,7 @@
 
 **原理**：叶子表面积大，酱又稠，翻几下就挂满了。酱只挂在外面，所以不用等它入味。
 
-[原理卡：切口要大](../principles/rough-surface.md)
+[原理卡：盐的渗透](../principles/salt.md)
 
 </details>
 </details>
@@ -219,7 +219,7 @@
 
 **原理**：酱里的糖和盐很浓，会把叶子里的水慢慢拉出来。时间越长，水越多，菜就软了，酱也稀了。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>

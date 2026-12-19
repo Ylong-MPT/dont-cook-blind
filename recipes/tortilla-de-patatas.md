@@ -110,7 +110,7 @@
 
 **原理**：洋葱约九成是水，水慢慢走掉，糖就集中了。600 g 炒完大约只剩 260 g。加水是为了把快要焦的东西溶下来，温度也会降回 100 °C 附近，就不会煳。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -131,7 +131,7 @@
 
 **原理**：厚度加倍，热走到中间要约 4 倍的时间，厚薄不一样，就有的碎了有的还生。冲掉表面的淀粉，片和片不会粘；擦干，是因为水碰到热油会炸开。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -151,7 +151,7 @@
 
 **原理**：打进去的空气和水汽受热会胀大，把蛋撑出空洞。蛋饼要密、要滑，所以只搅匀，不打泡。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 </details>
 </details>
@@ -229,7 +229,7 @@
 
 **原理**：土豆变软，要等细胞之间的果胶慢慢松开，这比变色慢得多。油温低一点，软在前，黄在后。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -249,7 +249,7 @@
 
 **原理**：土豆表面的水快干了，热才用来升温，边上变黄、变香。金黄就停，颜色深了会苦，还会产生更多丙烯酰胺。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 </details>
 </details>
@@ -329,7 +329,7 @@
 
 **原理**：离火以后，外面的热还往中间走，里面会继续变熟。70 °C 时中心已经不流，刚好不晃就停。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -349,7 +349,7 @@
 
 **原理**：中心只有五六十度，蛋刚刚变稠。盘子上它还会再熟一点，所以晃着的时候就要停，马上吃。这个温度杀不掉全部细菌，要用巴氏杀菌的蛋液。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

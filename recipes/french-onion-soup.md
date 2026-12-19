@@ -115,7 +115,7 @@
 
 **原理**：洋葱的纤维是从根长到头的。顺着切，留下的纤维长，不容易煮散；横着切，很快就烂了。切得一样宽，才一起变色。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -230,11 +230,11 @@
 
 **原理**：洋葱里的水走了，糖留下来变浓，所以越炒越甜，体积越来越小。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 **原理**：水快干了，温度才能过 100 °C，糖和蛋白变棕、变香。颜色太深就发苦，所以每次快焦了就加水刮下来。
 
-[原理卡：炒糖色](../principles/caramel-color.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -273,11 +273,11 @@
 
 **原理**：雪莉酒的香味飞得快，所以最后放，煮一下就关火。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：汤煮着，水在变少，盐没有少。等汤量定了再调盐。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -296,7 +296,7 @@
 
 **原理**：面包里的水先走掉，表面有一层黄油，汤进去得慢，上桌时还有嚼头。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

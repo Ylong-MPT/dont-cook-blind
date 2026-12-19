@@ -118,7 +118,7 @@
 
 **原理**：干粉条是压紧的淀粉，水只能从外面慢慢往里走。赶时间，外面烂了，里面还是硬的。
 
-[原理卡：粉条](../principles/glass-noodles.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -139,7 +139,7 @@
 
 **原理**：叶子叠在一起，中间的受热慢，外面软了里面还生。水珠进锅，火都去烧水了，菜就变成煮。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -161,11 +161,11 @@
 
 **原理**：五花肉片薄，肥油离表面近，水走得快，油很快就流出来。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 **原理**：片一样薄，热同时走到中间，瘦肉还没变柴就好了。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -186,7 +186,7 @@
 
 **原理**：沥干以后，没有水稀释，老抽直接吸进去，颜色就红亮。热淀粉表面很黏，油能把它们隔开。
 
-[原理卡：粉条](../principles/glass-noodles.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -261,7 +261,7 @@
 
 **原理**：肥肉里的油，要等水分跑掉一部分，才会大量流出来。火太大，外面焦了，油还在里面。
 
-[原理卡：先煸出油](../principles/render-fat.md)
+[原理卡：脂肪渗出](../principles/render-fat.md)
 
 </details>
 </details>
@@ -280,7 +280,7 @@
 
 **原理**：香味溶进油里，再由油带到圆白菜上。蒜又小又含糖，很快就煳，所以不等它变黄。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -306,15 +306,15 @@
 
 **原理**：圆白菜细胞里的水还没流完就熟了，才是脆的。豉油含盐，会把水拉出来，所以等菜差不多了再放。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 **原理**：冷菜下去，锅会变凉，所以这时要最大火，把热补回来。菜少一半，吃掉的热也少一半，还用最大火，锅就会太热。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：葱丁的水很少，干锅里一会儿就走完，接着就焦。圆白菜塌了以后，锅里有水汽，这时候再放，葱能熟，又不容易焦。
 
-[原理卡：干煸辣椒](../principles/dry-blister.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -337,11 +337,11 @@
 
 **原理**：粉条已经喝够水、变软了，这里只要热透。它还会再吸一点，圆白菜出的汁正好被它吸走。
 
-[原理卡：粉条](../principles/glass-noodles.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 **原理**：圆白菜出锅以后还会继续变软，粉条也会越来越黏，所以翻匀就盛。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>

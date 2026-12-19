@@ -194,11 +194,11 @@
 
 **原理**：肉末出很多水。水在，热就都拿去烧水，温度停在 100 °C；水干了，才会变棕。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：水走了，肉味和番茄膏的味道留在锅里，馅的底味就浓。
 
-[原理卡：收汁](../principles/reduce-sauce.md)
+[原理卡：水分蒸发](../principles/evaporation.md)
 
 </details>
 </details>
@@ -220,7 +220,7 @@
 
 **原理**：面粉里的淀粉要热、要喝够水，才会胀开，把汤缠住。煮够 5 分钟，生面粉的味道也没有了。
 
-[原理卡：碗芡分次下](../principles/split-sauce.md)
+[原理卡：淀粉吸水](../principles/starch.md)
 
 </details>
 </details>
@@ -281,7 +281,7 @@
 
 **原理**：面皮里的水变成汽，把一层一层的面顶开；黄油隔在中间，层就不会粘回去。小口让馅里的蒸汽出来，盖子才不会裂。
 
-[原理卡：水汽撑开](../principles/egg-puff.md)
+[原理卡：水汽膨胀](../principles/steam-puff.md)
 
 </details>
 </details>
@@ -301,7 +301,7 @@
 
 **原理**：底烤干了才脆。闷在热烤盘里，水汽出不去，就跑回皮里，所以等 5 分钟就要拿出来。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

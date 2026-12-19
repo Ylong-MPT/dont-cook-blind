@@ -103,7 +103,7 @@
 
 **原理**：薯条的脆怕水汽。门关紧，水汽出不去，就变软了。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>
@@ -123,13 +123,9 @@
 
 **经验**：番茄里面的籽和汁太多，就刮掉一点。
 
-**原理**：菜切得粗，中间热得慢，细胞还撑得住。外面上了色，里面还是脆的。
+**原理**：菜切得粗，中间热得慢，细胞还撑得住。外面上了色，里面还是脆的。番茄的汁大多在籽那里。汁多的就刮掉一点，不然一下锅全流出来，锅就凉了。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
-
-**原理**：番茄的汁大多在籽那里。汁多的就刮掉一点，不然一下锅全流出来，锅就凉了。
-
-[原理卡：番茄出汁](../principles/tomato-juice.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -150,7 +146,7 @@
 
 **原理**：切成一样粗的条，热同时走到中间，外面刚棕，里面也刚好。横着纹切，长的纤维先被刀切短，咬起来就嫩。
 
-[原理卡：切匀](../principles/cut-for-heat.md)
+[原理卡：热的传导](../principles/heat-conduction.md)
 
 </details>
 </details>
@@ -228,11 +224,11 @@
 
 **原理**：家里的火没有那么大。冷的肉一下全放进去，锅马上凉了，水流出来又蒸不走，肉就变成水煮的。
 
-[原理卡：锅里的热量账](../principles/pan-heat-budget.md)
+[原理卡：锅的热量](../principles/pan-heat.md)
 
 **原理**：盛出来以后肉还在变熟，回锅又要热一次，所以现在外面棕、里面还生就可以。
 
-[原理卡：按终点倒推](../principles/carryover-timing.md)
+[原理卡：余热续熟](../principles/carryover.md)
 
 </details>
 </details>
@@ -252,7 +248,7 @@
 
 **原理**：后面的番茄会出水。洋葱留在锅里，就会被水汽焖软，所以先拿出来。
 
-[原理卡：菜要脆，就要快](../principles/quick-veg.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -273,11 +269,11 @@
 
 **原理**：姜蒜的香味喜欢油，在油里几十秒就出来了，再久就焦、就苦。
 
-[原理卡：炝香料](../principles/spice-oil-window.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 **原理**：葱、辣椒、番茄要多一点时间，姜蒜碎几十秒就够，所以姜蒜最后放。
 
-[原理卡：慢的先下](../principles/slow-first.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>
@@ -299,7 +295,7 @@
 
 **原理**：锅底棕色的那层是肉汁烤干的，醋和生抽一下去就把它化开，变成酱汁。时间短，醋的香味也留得住。
 
-[原理卡：锅边醋](../principles/late-vinegar.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>
@@ -319,7 +315,7 @@
 
 **原理**：薯条吸了汁就变软，所以要脆就最后放。香菜的香味容易跑，关了火再放。
 
-[原理卡：脆的最后放](../principles/crisp-last.md)
+[原理卡：水分迁移](../principles/moisture-move.md)
 
 </details>
 </details>

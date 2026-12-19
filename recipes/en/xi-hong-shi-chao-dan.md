@@ -109,7 +109,7 @@ Get out **3 containers**: 1 large bowl, 1 small bowl and 1 plate.
 
 **The principle**: The cells just below the skin soften first and let go of it. Cooling right away keeps the heat at the surface, so the inside doesn't cook.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -130,7 +130,7 @@ Get out **3 containers**: 1 large bowl, 1 small bowl and 1 plate.
 
 **The principle**: Much of the savory taste sits in the soft pulp around the seeds, with more than 3 times the glutamic acid of the flesh. Squeeze it all out and you lose sauce and flavor.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>
@@ -226,7 +226,7 @@ Only for a deeper yellow. Whole eggs are fine at home.
 
 **The principle**: Egg is mostly water. In hot oil the water turns to steam and lifts the egg while the protein sets, leaving many small holes. Tomato juice moves into them later. In cool oil the egg turns out flat and dense.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 </details>
 </details>
@@ -249,11 +249,11 @@ Only for a deeper yellow. Whole eggs are fine at home.
 
 **The principle**: Tomato juice sits inside the cells and runs out when heat breaks them. Pressing a few pieces speeds it up.
 
-[Principle: tomato juice](../../principles/en/tomato-juice.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 **The principle**: The red color of tomatoes dissolves in oil, not in water. Fried in oil first, it turns the oil red and brightens the whole dish.
 
-[Principle: bloom spices in oil](../../principles/en/spice-oil-window.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
@@ -274,7 +274,7 @@ Only for a deeper yellow. Whole eggs are fine at home.
 
 **The principle**: Salt and sugar pull out the water that is left in the tomatoes. The sauce keeps reducing, so don't add all the salt at once. The eggs have no salt and will dilute the taste, so the sauce should be a little strong now.
 
-[Principle: reduce the sauce](../../principles/en/reduce-sauce.md)
+[Principle: Evaporation](../../principles/en/evaporation.md)
 
 </details>
 </details>
@@ -296,11 +296,11 @@ Only for a deeper yellow. Whole eggs are fine at home.
 
 **The principle**: The small holes left in the eggs act like a sponge, and the tomato juice fills them.
 
-[Principle: steam puffs it up](../../principles/en/egg-puff.md)
+[Principle: Steam expansion](../../principles/en/steam-puff.md)
 
 **The principle**: The eggs are already cooked. More heat tightens them and squeezes the juice back out. Take them off once the juice is in, since they stay hot anyway.
 
-[Principle: move on before it is done](../../principles/en/carryover-timing.md)
+[Principle: Carryover cooking](../../principles/en/carryover.md)
 
 </details>
 </details>
