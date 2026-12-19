@@ -1,0 +1,826 @@
+{
+  "regions": [
+    {
+      "id": "asia",
+      "zh": "亚洲",
+      "en": "Asia",
+      "countries": [
+        {
+          "id": "cn",
+          "zh": "中餐",
+          "en": "Chinese",
+          "cuisines": [
+            {"id": "chuan", "zh": "川菜", "en": "Sichuan"},
+            {"id": "xiang", "zh": "湘菜", "en": "Hunan"},
+            {"id": "yue", "zh": "粤菜", "en": "Cantonese"},
+            {"id": "lu", "zh": "鲁菜", "en": "Shandong"},
+            {"id": "su", "zh": "苏菜", "en": "Jiangsu"},
+            {"id": "hu", "zh": "上海菜（本帮菜）", "en": "Shanghai"},
+            {"id": "zhe", "zh": "浙菜", "en": "Zhejiang"},
+            {"id": "min", "zh": "闽菜", "en": "Fujian"},
+            {"id": "hui", "zh": "徽菜", "en": "Anhui"},
+            {"id": "other", "zh": "其他地方菜和家常菜", "en": "Other regional and home dishes"}
+          ]
+        },
+        {"id": "jp", "zh": "日餐", "en": "Japanese"},
+        {"id": "kr", "zh": "韩餐", "en": "Korean"},
+        {"id": "th", "zh": "泰国菜", "en": "Thai"},
+        {"id": "vn", "zh": "越南菜", "en": "Vietnamese"},
+        {"id": "sea", "zh": "东南亚其他菜", "en": "Other Southeast Asian"},
+        {"id": "in", "zh": "印度菜", "en": "Indian"},
+        {"id": "me", "zh": "土耳其和中东菜", "en": "Turkish and Middle Eastern"}
+      ]
+    },
+    {
+      "id": "europe",
+      "zh": "欧洲",
+      "en": "Europe",
+      "countries": [
+        {"id": "it", "zh": "意大利菜", "en": "Italian"},
+        {"id": "fr", "zh": "法国菜", "en": "French"},
+        {"id": "es", "zh": "西班牙菜", "en": "Spanish"},
+        {"id": "gr", "zh": "希腊菜", "en": "Greek"},
+        {"id": "de", "zh": "德国菜", "en": "German"},
+        {"id": "uk", "zh": "英国菜", "en": "British"},
+        {"id": "ee", "zh": "东欧菜", "en": "Eastern European"}
+      ]
+    },
+    {
+      "id": "north-america",
+      "zh": "北美洲",
+      "en": "North America",
+      "countries": [
+        {"id": "us", "zh": "美国菜", "en": "American"},
+        {"id": "mx", "zh": "墨西哥菜", "en": "Mexican"},
+        {"id": "caribbean", "zh": "加勒比菜", "en": "Caribbean"}
+      ]
+    },
+    {
+      "id": "south-america",
+      "zh": "南美洲",
+      "en": "South America",
+      "countries": [
+        {"id": "pe", "zh": "秘鲁菜", "en": "Peruvian"},
+        {"id": "br", "zh": "巴西菜", "en": "Brazilian"},
+        {"id": "ar", "zh": "阿根廷菜", "en": "Argentine"}
+      ]
+    },
+    {
+      "id": "africa",
+      "zh": "非洲",
+      "en": "Africa",
+      "countries": [
+        {"id": "ma", "zh": "摩洛哥和北非菜", "en": "Moroccan and North African"},
+        {"id": "et", "zh": "埃塞俄比亚菜", "en": "Ethiopian"},
+        {"id": "wa", "zh": "西非菜", "en": "West African"}
+      ]
+    },
+    {"id": "oceania", "zh": "大洋洲", "en": "Oceania", "countries": [{"id": "au", "zh": "澳大利亚和新西兰菜", "en": "Australian and New Zealand"}]}
+  ],
+  "seasonings": [
+    {
+      "zh": "小料",
+      "en": "Aromatics",
+      "items": [
+        {"id": "scallion", "zh": "葱（大葱、小葱）", "en": "Scallions (葱)"},
+        {"id": "ginger", "zh": "姜", "en": "Ginger"},
+        {"id": "garlic", "zh": "大蒜", "en": "Garlic"},
+        {"id": "shallot", "zh": "红葱头", "en": "Shallots"},
+        {"id": "cilantro", "zh": "香菜", "en": "Cilantro"},
+        {"id": "fresh-chili", "zh": "新鲜辣椒、小米辣", "en": "Fresh chilies"},
+        {"id": "lime", "zh": "青柠", "en": "Lime"},
+        {"id": "thyme", "zh": "百里香", "en": "Thyme"},
+        {"id": "rosemary", "zh": "迷迭香", "en": "Rosemary"},
+        {"id": "basil", "zh": "罗勒", "en": "Basil"},
+        {"id": "chive", "zh": "细香葱", "en": "Chives (herb)"}
+      ]
+    },
+    {
+      "zh": "酱油、醋和酱",
+      "en": "Soy sauce, vinegar and pastes",
+      "items": [
+        {"id": "light-soy", "zh": "生抽、酱油", "en": "Light soy sauce"},
+        {"id": "dark-soy", "zh": "老抽", "en": "Dark soy sauce"},
+        {"id": "oyster", "zh": "蚝油", "en": "Oyster sauce"},
+        {"id": "fish-soy", "zh": "蒸鱼豉油", "en": "Soy sauce for steamed fish"},
+        {"id": "black-vinegar", "zh": "香醋、陈醋", "en": "Black vinegar"},
+        {"id": "vinegar", "zh": "米醋、白醋", "en": "Rice or white vinegar"},
+        {"id": "wine-vinegar", "zh": "葡萄酒醋、苹果醋", "en": "Wine or cider vinegar"},
+        {"id": "doubanjiang", "zh": "郫县豆瓣", "en": "Doubanjiang"},
+        {"id": "black-bean", "zh": "豆豉", "en": "Fermented black beans"},
+        {"id": "pickled-chili", "zh": "泡椒", "en": "Pickled chilies"},
+        {"id": "soybean-paste", "zh": "黄酱、黄豆酱", "en": "Yellow soybean paste"},
+        {"id": "sesame-paste", "zh": "芝麻酱", "en": "Sesame paste"},
+        {"id": "fish-sauce", "zh": "鱼露", "en": "Fish sauce"},
+        {"id": "tamarind", "zh": "罗望子汁", "en": "Tamarind"},
+        {"id": "chili-sauce", "zh": "辣椒酱、辣鲜露", "en": "Chili sauce"},
+        {"id": "curry", "zh": "咖喱块", "en": "Curry blocks"},
+        {"id": "tomato-paste", "zh": "番茄膏", "en": "Tomato paste"},
+        {"id": "ketchup", "zh": "番茄酱", "en": "Ketchup"},
+        {"id": "mustard", "zh": "法式芥末", "en": "Dijon mustard"},
+        {"id": "worcester", "zh": "伍斯特酱", "en": "Worcestershire sauce"},
+        {"id": "pesto", "zh": "罗勒青酱", "en": "Pesto"}
+      ]
+    },
+    {
+      "zh": "糖、盐和鲜味",
+      "en": "Sugar, salt and savory",
+      "items": [
+        {"id": "salt", "zh": "盐", "en": "Salt"},
+        {"id": "sugar", "zh": "糖（白糖、冰糖）", "en": "Sugar"},
+        {"id": "brown-sugar", "zh": "黑糖、椰糖", "en": "Dark or palm sugar"},
+        {"id": "honey", "zh": "蜂蜜", "en": "Honey"},
+        {"id": "msg", "zh": "味精", "en": "MSG"},
+        {"id": "dried-shrimp", "zh": "海米", "en": "Dried shrimp"},
+        {"id": "dried-scallop", "zh": "干贝", "en": "Dried scallops"},
+        {"id": "sesame", "zh": "熟芝麻", "en": "Toasted sesame seeds"}
+      ]
+    },
+    {
+      "zh": "干香料",
+      "en": "Dried spices",
+      "items": [
+        {"id": "sichuan-pepper", "zh": "花椒", "en": "Sichuan pepper"},
+        {"id": "dried-chili", "zh": "干辣椒", "en": "Dried chilies"},
+        {"id": "chili-flakes", "zh": "辣椒面、辣椒碎", "en": "Ground chili or flakes"},
+        {"id": "white-pepper", "zh": "白胡椒", "en": "White pepper"},
+        {"id": "black-pepper", "zh": "黑胡椒", "en": "Black pepper"},
+        {"id": "star-anise", "zh": "八角", "en": "Star anise"},
+        {"id": "cinnamon", "zh": "桂皮、肉桂", "en": "Cinnamon"},
+        {"id": "bay", "zh": "香叶（月桂叶）", "en": "Bay leaves"},
+        {"id": "five-spice", "zh": "五香粉", "en": "Five-spice"},
+        {"id": "angelica", "zh": "白芷", "en": "Angelica root (白芷)"},
+        {"id": "tangerine", "zh": "陈皮", "en": "Dried tangerine peel"},
+        {"id": "cumin", "zh": "孜然", "en": "Cumin"},
+        {"id": "paprika", "zh": "红椒粉", "en": "Paprika"},
+        {"id": "turmeric", "zh": "姜黄粉", "en": "Turmeric"},
+        {"id": "ginger-powder", "zh": "姜粉", "en": "Ground ginger"},
+        {"id": "saffron", "zh": "藏红花", "en": "Saffron"},
+        {"id": "nutmeg", "zh": "肉豆蔻", "en": "Nutmeg"},
+        {"id": "oregano", "zh": "牛至", "en": "Oregano"},
+        {"id": "caraway", "zh": "葛缕子", "en": "Caraway"},
+        {"id": "juniper", "zh": "杜松子", "en": "Juniper berries"},
+        {"id": "fennel", "zh": "茴香籽", "en": "Fennel seed"},
+        {"id": "coriander-seed", "zh": "芫荽籽", "en": "Coriander seed"},
+        {"id": "cajun", "zh": "卡真调味粉", "en": "Cajun seasoning"},
+        {"id": "vanilla", "zh": "香草荚", "en": "Vanilla bean"},
+        {"id": "matcha", "zh": "抹茶粉", "en": "Matcha"}
+      ]
+    },
+    {
+      "zh": "酒和高汤",
+      "en": "Wine and stock",
+      "items": [
+        {"id": "shaoxing", "zh": "黄酒、料酒", "en": "Shaoxing wine"},
+        {"id": "white-wine", "zh": "干白葡萄酒", "en": "Dry white wine"},
+        {"id": "red-wine", "zh": "红葡萄酒", "en": "Red wine"},
+        {"id": "brandy", "zh": "白兰地、威士忌", "en": "Brandy or whiskey"},
+        {"id": "sherry", "zh": "干雪莉酒", "en": "Dry sherry"},
+        {"id": "dark-beer", "zh": "黑啤", "en": "Dark beer"},
+        {"id": "baijiu", "zh": "高度白酒", "en": "Baijiu"},
+        {"id": "stock", "zh": "高汤（鸡、牛、蔬菜）", "en": "Stock"}
+      ]
+    },
+    {
+      "zh": "油、粉和凝固的",
+      "en": "Fats, starch and setting",
+      "items": [
+        {"id": "oil", "zh": "食用油", "en": "Cooking oil"},
+        {"id": "olive-oil", "zh": "橄榄油", "en": "Olive oil"},
+        {"id": "butter", "zh": "黄油", "en": "Butter"},
+        {"id": "sesame-oil", "zh": "香油", "en": "Sesame oil"},
+        {"id": "lard", "zh": "猪油", "en": "Lard"},
+        {"id": "duck-fat", "zh": "鸭油", "en": "Duck fat"},
+        {"id": "starch", "zh": "淀粉（玉米、红薯）", "en": "Starch"},
+        {"id": "flour", "zh": "面粉", "en": "Flour"},
+        {"id": "breadcrumbs", "zh": "面包糠", "en": "Breadcrumbs"},
+        {"id": "gelatin", "zh": "吉利丁", "en": "Gelatin"}
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "zh": "肉、蛋、豆制品",
+      "en": "Meat, eggs and tofu",
+      "items": [
+        {
+          "id": "chicken",
+          "zh": "鸡肉",
+          "en": "Chicken",
+          "parts": [
+            {
+              "zh": "胸和翅",
+              "en": "Breast and wings",
+              "items": [
+                {"id": "breast", "zh": "鸡胸", "en": "Breast", "use": {"zh": "滑炒、煎", "en": "quick stir-fry, sear"}},
+                {"id": "inner", "zh": "鸡小胸（鸡柳）", "en": "Tenders (鸡小胸)", "use": {"zh": "滑炒、炸", "en": "quick stir-fry, deep-fry"}},
+                {"id": "wing", "zh": "翅中", "en": "Wing flats (翅中)", "use": {"zh": "煎、红烧、烤", "en": "sear, braise, roast"}},
+                {"id": "drumette", "zh": "翅根", "en": "Drumettes (翅根)", "use": {"zh": "红烧、炸", "en": "braise, deep-fry"}}
+              ]
+            },
+            {
+              "zh": "腿",
+              "en": "Legs",
+              "items": [
+                {"id": "thigh", "zh": "鸡大腿（上腿）", "en": "Thighs", "use": {"zh": "炒、煎、炖", "en": "stir-fry, sear, braise"}},
+                {"id": "drumstick", "zh": "小腿（琵琶腿）", "en": "Drumsticks", "use": {"zh": "红烧、烤", "en": "braise, roast"}},
+                {"id": "leg", "zh": "整只鸡腿", "en": "Whole legs", "use": {"zh": "去骨后炒，或炖、烤", "en": "bone for stir-frying, or braise, roast"}}
+              ]
+            },
+            {
+              "zh": "整只、骨架、内脏和切好的",
+              "en": "Whole, bones, offal and ready-cut",
+              "items": [
+                {"id": "whole", "zh": "整鸡（嫩鸡、三黄鸡）", "en": "Whole young chicken", "use": {"zh": "白切、烤", "en": "poach, roast"}},
+                {"id": "hen", "zh": "老母鸡", "en": "Old hen", "use": {"zh": "熬汤", "en": "stock"}},
+                {"id": "bone", "zh": "鸡架", "en": "Carcass", "use": {"zh": "熬汤", "en": "stock"}},
+                {"id": "feet", "zh": "鸡爪", "en": "Feet", "use": {"zh": "卤、炖", "en": "braise"}},
+                {"id": "gizzard", "zh": "鸡胗", "en": "Gizzards", "use": {"zh": "爆炒、卤", "en": "flash stir-fry, braise"}},
+                {"id": "liver", "zh": "鸡肝", "en": "Liver", "use": {"zh": "炒、卤", "en": "stir-fry, braise"}},
+                {"id": "mince", "zh": "鸡肉末", "en": "Minced chicken", "use": {"zh": "丸子、炒", "en": "meatballs, stir-fry"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "poultry",
+          "zh": "鸭和鹅",
+          "en": "Duck and goose",
+          "parts": [
+            {
+              "items": [
+                {"id": "duck-breast", "zh": "鸭胸", "en": "Duck breast", "use": {"zh": "煎", "en": "sear"}},
+                {"id": "duck-leg", "zh": "鸭腿", "en": "Duck legs", "use": {"zh": "炖、红烧", "en": "braise"}},
+                {"id": "duck-whole", "zh": "整鸭", "en": "Whole duck", "use": {"zh": "烤、炖汤", "en": "roast, soup"}},
+                {"id": "goose", "zh": "鹅", "en": "Goose", "use": {"zh": "炖、烤", "en": "braise, roast"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pork",
+          "zh": "猪肉",
+          "en": "Pork",
+          "parts": [
+            {
+              "zh": "肩颈和前腿",
+              "en": "Collar and shoulder",
+              "items": [
+                {"id": "collar", "zh": "梅花肉", "en": "Collar, pork neck (梅花)", "use": {"zh": "炒、烤、叉烧", "en": "stir-fry, roast, char siu"}},
+                {"id": "jowl", "zh": "猪颈肉（松板肉）", "en": "Jowl, pork cheek (松板肉)", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "foreleg", "zh": "前腿肉", "en": "Shoulder (前腿)", "use": {"zh": "炒、炖、做馅", "en": "stir-fry, braise, mince"}}
+              ]
+            },
+            {
+              "zh": "背和肋",
+              "en": "Loin and ribs",
+              "items": [
+                {"id": "loin", "zh": "里脊", "en": "Tenderloin (里脊)", "use": {"zh": "滑炒、炸", "en": "quick stir-fry, deep-fry"}},
+                {"id": "back-loin", "zh": "通脊（大排肉）", "en": "Loin, boneless chops (通脊)", "use": {"zh": "炸、煎、滑炒", "en": "deep-fry, sear, stir-fry"}},
+                {"id": "chop", "zh": "带骨大排", "en": "Bone-in chops (大排)", "use": {"zh": "煎、炸、红烧", "en": "sear, deep-fry, braise"}},
+                {"id": "rib", "zh": "肋排", "en": "Spare ribs (肋排)", "use": {"zh": "红烧、蒸、烤", "en": "braise, steam, roast"}},
+                {"id": "baby-rib", "zh": "小排（软骨多的带骨小块）", "en": "Short rib tips (小排)", "use": {"zh": "糖醋、蒸", "en": "sweet and sour, steam"}},
+                {"id": "spine", "zh": "脊骨、龙骨", "en": "Backbone", "use": {"zh": "煲汤", "en": "soup"}}
+              ]
+            },
+            {
+              "zh": "腹部",
+              "en": "Belly",
+              "items": [
+                {"id": "belly", "zh": "五花肉", "en": "Belly (五花)", "use": {"zh": "红烧、煸、烤", "en": "braise, dry-fry, roast"}}
+              ]
+            },
+            {
+              "zh": "后腿和肘子",
+              "en": "Leg and hock",
+              "items": [
+                {"id": "hind", "zh": "后腿肉", "en": "Leg (后腿)", "use": {"zh": "炒、做馅", "en": "stir-fry, mince"}},
+                {"id": "rump", "zh": "臀尖（二刀肉）", "en": "Rump (臀尖)", "use": {"zh": "回锅肉、炒", "en": "twice-cooked pork, stir-fry"}},
+                {"id": "hock", "zh": "肘子", "en": "Hock, knuckle (肘子)", "use": {"zh": "久炖", "en": "long braise"}},
+                {"id": "trotter", "zh": "猪蹄", "en": "Trotters", "use": {"zh": "久炖", "en": "long braise"}}
+              ]
+            },
+            {
+              "zh": "内脏、皮和切好的",
+              "en": "Offal, skin and ready-cut",
+              "items": [
+                {"id": "liver", "zh": "猪肝", "en": "Liver", "use": {"zh": "快炒、煮汤", "en": "quick stir-fry, soup"}},
+                {"id": "kidney", "zh": "猪腰", "en": "Kidney", "use": {"zh": "爆炒", "en": "flash stir-fry"}},
+                {"id": "tripe", "zh": "猪肚", "en": "Stomach (猪肚)", "use": {"zh": "煲汤、爆炒", "en": "soup, flash stir-fry"}},
+                {"id": "intestine", "zh": "猪大肠", "en": "Intestine", "use": {"zh": "红烧、干煸", "en": "braise, dry-fry"}},
+                {"id": "ear", "zh": "猪耳", "en": "Ears", "use": {"zh": "卤", "en": "braise"}},
+                {"id": "skin", "zh": "猪皮", "en": "Skin", "use": {"zh": "做皮冻", "en": "aspic"}},
+                {"id": "mince", "zh": "猪肉末", "en": "Minced pork", "use": {"zh": "炒臊子、丸子、做馅", "en": "toppings, meatballs, fillings"}},
+                {"id": "cured", "zh": "腊肉、培根", "en": "Cured pork, bacon", "use": {"zh": "炒、蒸", "en": "stir-fry, steam"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beef",
+          "zh": "牛肉",
+          "en": "Beef",
+          "parts": [
+            {
+              "zh": "肩颈",
+              "en": "Neck, chuck and blade",
+              "items": [
+                {"id": "neck", "zh": "牛脖肉", "en": "Neck", "use": {"zh": "炖、做馅", "en": "braise, mince"}},
+                {"id": "chuck-roll", "zh": "上脑", "en": "Chuck eye, chuck roll (上脑)", "use": {"zh": "涮、煎、炒", "en": "hot pot, sear, stir-fry"}},
+                {"id": "denver", "zh": "丹佛牛排", "en": "Denver steak", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "flat-iron", "zh": "板腱（牡蛎肉）", "en": "Flat iron, oyster blade (板腱)", "use": {"zh": "煎、烤、炒", "en": "sear, grill, stir-fry"}},
+                {"id": "chuck-tender", "zh": "辣椒条", "en": "Chuck tender (辣椒条)", "use": {"zh": "炒、炖", "en": "stir-fry, braise"}},
+                {"id": "shoulder", "zh": "牛肩肉", "en": "Shoulder clod (牛肩)", "use": {"zh": "炖、炒", "en": "braise, stir-fry"}}
+              ]
+            },
+            {
+              "zh": "肋部",
+              "en": "Rib",
+              "items": [
+                {"id": "ribeye", "zh": "眼肉（肋眼牛排）", "en": "Ribeye (眼肉)", "use": {"zh": "煎、烤、涮", "en": "sear, grill, hot pot"}},
+                {"id": "tomahawk", "zh": "战斧牛排（带长骨的肋眼）", "en": "Tomahawk, bone-in ribeye", "use": {"zh": "煎后烤", "en": "sear, then roast"}},
+                {"id": "short-rib", "zh": "牛小排", "en": "Short ribs (牛小排)", "use": {"zh": "烤、煎、炖", "en": "grill, sear, braise"}},
+                {"id": "flanken", "zh": "牛仔骨（横切带骨）", "en": "Flanken or LA-cut short ribs (牛仔骨)", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "rib-finger", "zh": "肋条肉", "en": "Rib fingers (肋条)", "use": {"zh": "炖、烤", "en": "braise, grill"}}
+              ]
+            },
+            {
+              "zh": "腰背",
+              "en": "Loin",
+              "items": [
+                {
+                  "id": "striploin",
+                  "zh": "外脊（西冷、纽约客牛排）",
+                  "en": "Striploin, New York strip (外脊)",
+                  "use": {"zh": "煎、烤、炒", "en": "sear, grill, stir-fry"}
+                },
+                {"id": "tender", "zh": "里脊（菲力牛排）", "en": "Tenderloin, filet mignon (里脊)", "use": {"zh": "煎、滑炒", "en": "sear, quick stir-fry"}},
+                {"id": "t-bone", "zh": "T 骨牛排、红屋牛排", "en": "T-bone, porterhouse", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "top-sirloin", "zh": "上后腰脊肉（美式沙朗）", "en": "Top sirloin, US (上后腰脊肉)", "use": {"zh": "煎、炒", "en": "sear, stir-fry"}}
+              ]
+            },
+            {
+              "zh": "胸腹",
+              "en": "Brisket, plate and flank",
+              "items": [
+                {"id": "brisket", "zh": "牛胸肉", "en": "Brisket (牛胸)", "use": {"zh": "炖、慢烤", "en": "braise, smoke"}},
+                {"id": "navel", "zh": "牛腩", "en": "Boneless belly and flank for braising (牛腩)", "use": {"zh": "炖、煲汤", "en": "braise, soup"}},
+                {"id": "flank", "zh": "腹肉牛排", "en": "Flank steak (腹肉)", "use": {"zh": "炒、煎，逆纹切", "en": "stir-fry, sear; slice across the grain"}},
+                {"id": "bavette", "zh": "巴维特牛排", "en": "Bavette, flap meat", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "skirt", "zh": "裙肉（横膈膜外侧）", "en": "Skirt steak (裙肉)", "use": {"zh": "煎、烤，逆纹切", "en": "sear, grill; slice across the grain"}},
+                {"id": "hanger", "zh": "封门柳（膈柱肌）", "en": "Hanger steak, onglet (封门柳)", "use": {"zh": "煎、炒", "en": "sear, stir-fry"}}
+              ]
+            },
+            {
+              "zh": "臀腿",
+              "en": "Rump and round",
+              "items": [
+                {"id": "rump", "zh": "臀肉", "en": "Rump (臀肉)", "use": {"zh": "炒、煎、炖", "en": "stir-fry, sear, braise"}},
+                {"id": "picanha", "zh": "臀腰肉盖", "en": "Picanha, rump cap", "use": {"zh": "烤、煎", "en": "grill, sear"}},
+                {"id": "tri-tip", "zh": "三角尖（三角牛排）", "en": "Tri-tip", "use": {"zh": "烤、煎", "en": "roast, sear"}},
+                {"id": "topside", "zh": "米龙", "en": "Topside, top round (米龙)", "use": {"zh": "炒、酱、烤", "en": "stir-fry, soy-braise, roast"}},
+                {
+                  "id": "silverside",
+                  "zh": "大黄瓜条",
+                  "en": "Silverside, bottom round (大黄瓜条)",
+                  "use": {"zh": "切丁炒、酱", "en": "diced stir-fry, soy-braise"}
+                },
+                {"id": "eye-round", "zh": "小黄瓜条（常叫瓜条、白板）", "en": "Eye of round (小黄瓜条)", "use": {"zh": "切丁炒、酱", "en": "diced stir-fry, soy-braise"}},
+                {"id": "knuckle", "zh": "牛霖（和尚头）", "en": "Knuckle, sirloin tip (牛霖)", "use": {"zh": "炒、涮", "en": "stir-fry, hot pot"}}
+              ]
+            },
+            {
+              "zh": "小腿、尾、筋、骨",
+              "en": "Shank, tail, tendon and bones",
+              "items": [
+                {"id": "shank", "zh": "牛腱（含金钱腱）", "en": "Shank (牛腱)", "use": {"zh": "酱、炖", "en": "soy-braise, braise"}},
+                {"id": "tail", "zh": "牛尾", "en": "Oxtail", "use": {"zh": "炖、煲汤", "en": "braise, soup"}},
+                {"id": "tendon", "zh": "牛筋", "en": "Tendon", "use": {"zh": "久炖", "en": "long braise"}},
+                {"id": "bone", "zh": "牛骨、牛髓骨", "en": "Soup and marrow bones", "use": {"zh": "熬汤、烤", "en": "stock, roast"}}
+              ]
+            },
+            {
+              "zh": "头和内脏",
+              "en": "Head and offal",
+              "items": [
+                {"id": "cheek", "zh": "牛脸肉", "en": "Beef cheek", "use": {"zh": "久炖", "en": "long braise"}},
+                {"id": "tongue", "zh": "牛舌", "en": "Tongue", "use": {"zh": "烤、炖", "en": "grill, braise"}},
+                {"id": "tripe", "zh": "牛肚（毛肚、金钱肚）", "en": "Tripe (牛肚)", "use": {"zh": "涮、卤、炖", "en": "hot pot, braise"}},
+                {"id": "liver", "zh": "牛肝", "en": "Liver", "use": {"zh": "快炒、煎", "en": "quick fry"}}
+              ]
+            },
+            {
+              "zh": "切好的",
+              "en": "Ready-cut",
+              "items": [
+                {"id": "slices", "zh": "肥牛片", "en": "Thin fatty slices (肥牛)", "use": {"zh": "涮、盖饭", "en": "hot pot, rice bowls"}},
+                {"id": "strips", "zh": "炒肉用的牛肉条、牛肉片", "en": "Stir-fry strips", "use": {"zh": "炒", "en": "stir-fry"}},
+                {"id": "stew", "zh": "炖肉块（部位不一定）", "en": "Stewing beef, mixed cuts", "use": {"zh": "炖", "en": "braise"}},
+                {"id": "mince", "zh": "牛肉末", "en": "Minced beef", "use": {"zh": "炒臊子、丸子、做馅", "en": "toppings, meatballs, fillings"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lamb",
+          "zh": "羊肉",
+          "en": "Lamb",
+          "parts": [
+            {
+              "items": [
+                {"id": "shoulder", "zh": "羊肩", "en": "Shoulder", "use": {"zh": "炖、烤", "en": "braise, roast"}},
+                {"id": "rack", "zh": "羊排（法式小切）", "en": "Rack, cutlets", "use": {"zh": "煎、烤", "en": "sear, roast"}},
+                {"id": "rib", "zh": "羊肋排", "en": "Ribs", "use": {"zh": "炖、烤", "en": "braise, roast"}},
+                {"id": "loin", "zh": "羊里脊、羊外脊", "en": "Loin and tenderloin", "use": {"zh": "爆炒、煎", "en": "flash stir-fry, sear"}},
+                {"id": "belly", "zh": "羊腩", "en": "Belly (羊腩)", "use": {"zh": "炖、煲", "en": "braise"}},
+                {"id": "leg", "zh": "羊腿", "en": "Leg", "use": {"zh": "爆炒、烤、炖", "en": "flash stir-fry, roast, braise"}},
+                {"id": "shank", "zh": "羊腱（小腿）", "en": "Shank", "use": {"zh": "久炖", "en": "long braise"}},
+                {"id": "spine", "zh": "羊蝎子（脊骨）", "en": "Backbone (羊蝎子)", "use": {"zh": "炖", "en": "braise"}},
+                {"id": "slices", "zh": "羊肉片", "en": "Thin slices", "use": {"zh": "涮、爆炒", "en": "hot pot, flash stir-fry"}},
+                {"id": "mince", "zh": "羊肉末", "en": "Minced lamb", "use": {"zh": "做馅、肉串", "en": "fillings, kebabs"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egg",
+          "zh": "蛋",
+          "en": "Eggs",
+          "parts": [
+            {
+              "items": [
+                {"id": "fresh", "zh": "鲜鸡蛋", "en": "Fresh eggs"},
+                {"id": "century", "zh": "皮蛋", "en": "Century eggs (皮蛋)"},
+                {"id": "salted", "zh": "咸鸭蛋", "en": "Salted duck eggs"}
+              ]
+            }
+          ]
+        },
+        {"id": "sausage", "zh": "烟熏香肠", "en": "Smoked sausage"},
+        {
+          "id": "tofu",
+          "zh": "豆腐和豆制品",
+          "en": "Tofu",
+          "parts": [
+            {
+              "items": [
+                {"id": "silken", "zh": "内酯豆腐", "en": "Silken tofu (内酯豆腐)", "use": {"zh": "凉拌、做汤", "en": "cold dishes, soup"}},
+                {"id": "soft", "zh": "嫩豆腐（南豆腐、石膏豆腐）", "en": "Soft tofu (嫩豆腐)", "use": {"zh": "烧、做汤", "en": "saucy dishes, soup"}},
+                {"id": "firm", "zh": "老豆腐（北豆腐、盐卤豆腐）", "en": "Firm tofu (老豆腐)", "use": {"zh": "煎、炖、久烧", "en": "pan-fry, braise"}},
+                {"id": "frozen", "zh": "冻豆腐", "en": "Frozen tofu", "use": {"zh": "炖、涮", "en": "braise, hot pot"}},
+                {"id": "dry", "zh": "豆干、香干", "en": "Pressed tofu (豆干)", "use": {"zh": "炒", "en": "stir-fry"}},
+                {"id": "puff", "zh": "油豆腐（豆泡）", "en": "Tofu puffs", "use": {"zh": "炖、涮", "en": "braise, hot pot"}},
+                {"id": "sheet", "zh": "千张、豆皮", "en": "Tofu sheets (千张)", "use": {"zh": "炒、凉拌", "en": "stir-fry, cold dishes"}},
+                {"id": "yuba", "zh": "腐竹", "en": "Yuba (腐竹)", "use": {"zh": "炖、凉拌", "en": "braise, cold dishes"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zh": "鱼和海鲜",
+      "en": "Fish and seafood",
+      "items": [
+        {
+          "id": "fish",
+          "zh": "鱼",
+          "en": "Fish",
+          "parts": [
+            {
+              "zh": "淡水鱼",
+              "en": "Freshwater",
+              "items": [
+                {"id": "grass-carp", "zh": "草鱼", "en": "Grass carp", "use": {"zh": "水煮、红烧", "en": "poach, braise"}},
+                {"id": "carp", "zh": "鲤鱼、鲫鱼", "en": "Carp and crucian carp", "use": {"zh": "红烧、熬汤", "en": "braise, soup"}},
+                {"id": "trout", "zh": "鳟鱼", "en": "Trout", "use": {"zh": "煎、蒸、烤", "en": "sear, steam, roast"}},
+                {"id": "pangasius", "zh": "龙利鱼、巴沙鱼片", "en": "Pangasius fillets (巴沙鱼)", "use": {"zh": "水煮、滑炒", "en": "poach, quick stir-fry"}}
+              ]
+            },
+            {
+              "zh": "海鱼",
+              "en": "Sea fish",
+              "items": [
+                {"id": "salmon", "zh": "三文鱼", "en": "Salmon", "use": {"zh": "煎、烤", "en": "sear, roast"}},
+                {"id": "cod", "zh": "鳕鱼", "en": "Cod", "use": {"zh": "煎、蒸", "en": "sear, steam"}},
+                {"id": "bass", "zh": "鲈鱼", "en": "Sea bass", "use": {"zh": "清蒸", "en": "steam"}},
+                {"id": "bream", "zh": "鲷鱼（金头鲷等）", "en": "Sea bream", "use": {"zh": "清蒸、煎", "en": "steam, sear"}},
+                {"id": "flatfish", "zh": "多宝鱼、比目鱼", "en": "Turbot, sole, plaice", "use": {"zh": "清蒸、煎", "en": "steam, sear"}},
+                {"id": "tuna", "zh": "金枪鱼", "en": "Tuna", "use": {"zh": "快煎", "en": "quick sear"}},
+                {"id": "mackerel", "zh": "鲭鱼、鲅鱼", "en": "Mackerel", "use": {"zh": "煎、烤", "en": "sear, grill"}},
+                {"id": "hairtail", "zh": "带鱼", "en": "Hairtail (带鱼)", "use": {"zh": "红烧、炸", "en": "braise, deep-fry"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seafood",
+          "zh": "虾蟹贝和鱿鱼",
+          "en": "Shellfish and squid",
+          "parts": [
+            {
+              "zh": "虾和蟹",
+              "en": "Shrimp and crab",
+              "items": [
+                {"id": "shrimp", "zh": "带壳鲜虾", "en": "Shell-on shrimp", "use": {"zh": "白灼、油焖", "en": "poach, braise"}},
+                {"id": "peeled", "zh": "虾仁", "en": "Peeled shrimp", "use": {"zh": "滑炒", "en": "quick stir-fry"}},
+                {"id": "dried", "zh": "海米、虾皮", "en": "Dried shrimp", "use": {"zh": "提鲜", "en": "for savoriness"}},
+                {"id": "crab", "zh": "螃蟹", "en": "Crab", "use": {"zh": "蒸、炒", "en": "steam, stir-fry"}}
+              ]
+            },
+            {
+              "zh": "贝类",
+              "en": "Shellfish",
+              "items": [
+                {"id": "clam", "zh": "蛤蜊、花甲", "en": "Clams", "use": {"zh": "炒、煮汤", "en": "stir-fry, soup"}},
+                {"id": "mussel", "zh": "青口", "en": "Mussels", "use": {"zh": "蒸、煮", "en": "steam, simmer"}},
+                {"id": "scallop", "zh": "扇贝、带子", "en": "Scallops", "use": {"zh": "蒸、煎", "en": "steam, sear"}},
+                {"id": "oyster", "zh": "生蚝", "en": "Oysters", "use": {"zh": "蒸、烤", "en": "steam, roast"}}
+              ]
+            },
+            {
+              "zh": "鱿鱼类",
+              "en": "Squid and octopus",
+              "items": [
+                {"id": "squid", "zh": "鱿鱼", "en": "Squid", "use": {"zh": "爆炒、烤", "en": "flash stir-fry, grill"}},
+                {"id": "cuttlefish", "zh": "墨鱼", "en": "Cuttlefish", "use": {"zh": "爆炒、煲汤", "en": "flash stir-fry, soup"}},
+                {"id": "octopus", "zh": "章鱼", "en": "Octopus", "use": {"zh": "白灼、炖", "en": "poach, braise"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zh": "叶菜",
+      "en": "Leafy vegetables",
+      "items": [
+        {"id": "cabbage", "zh": "圆白菜（包菜）", "en": "White or pointed cabbage"},
+        {"id": "bok-choy", "zh": "小白菜、上海青", "en": "Bok choy"},
+        {"id": "spinach", "zh": "菠菜", "en": "Spinach"},
+        {"id": "choy-sum", "zh": "菜心、油菜薹", "en": "Choy sum"},
+        {"id": "lettuce", "zh": "生菜", "en": "Lettuce"},
+        {"id": "gai-lan", "zh": "芥蓝", "en": "Gai lan (芥蓝)"},
+        {"id": "water-spinach", "zh": "空心菜", "en": "Water spinach"},
+        {"id": "parsley", "zh": "欧芹", "en": "Parsley"},
+        {"id": "celery", "zh": "芹菜（含西芹）", "en": "Celery"},
+        {"id": "broccoli", "zh": "西兰花", "en": "Broccoli"},
+        {"id": "cauliflower", "zh": "菜花", "en": "Cauliflower"},
+        {"id": "chives", "zh": "韭菜", "en": "Garlic chives"},
+        {"id": "garlic-sprout", "zh": "青蒜、蒜薹", "en": "Green garlic and garlic scapes"},
+        {
+          "id": "napa",
+          "zh": "大白菜",
+          "en": "Napa cabbage",
+          "parts": [
+            {
+              "items": [
+                {"id": "head", "zh": "整颗大白菜", "en": "Whole head", "use": {"zh": "菜心快炒，外帮炖", "en": "fry the heart, braise the outer leaves"}},
+                {"id": "baby", "zh": "娃娃菜", "en": "Baby napa (娃娃菜)", "use": {"zh": "上汤、快炒", "en": "simmer in stock, quick stir-fry"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zh": "瓜果和辣椒",
+      "en": "Fruiting vegetables and peppers",
+      "items": [
+        {"id": "tomato", "zh": "番茄", "en": "Tomatoes"},
+        {"id": "eggplant", "zh": "茄子", "en": "Eggplant"},
+        {"id": "cucumber", "zh": "黄瓜", "en": "Cucumber"},
+        {"id": "zucchini", "zh": "西葫芦", "en": "Zucchini"},
+        {"id": "wax-gourd", "zh": "冬瓜", "en": "Winter melon (冬瓜)"},
+        {"id": "bitter-melon", "zh": "苦瓜", "en": "Bitter melon"},
+        {"id": "pumpkin", "zh": "南瓜", "en": "Pumpkin"},
+        {"id": "papaya", "zh": "青木瓜", "en": "Green papaya"},
+        {"id": "lemon", "zh": "柠檬", "en": "Lemons"},
+        {"id": "olive", "zh": "橄榄", "en": "Olives"},
+        {"id": "fruit", "zh": "梨、苹果、橙子", "en": "Pears, apples, oranges"},
+        {"id": "corn", "zh": "玉米", "en": "Corn"},
+        {
+          "id": "green-pepper",
+          "zh": "青椒、彩椒",
+          "en": "Green and sweet peppers",
+          "parts": [
+            {
+              "items": [
+                {"id": "screw", "zh": "螺丝椒", "en": "Screw peppers (螺丝椒)", "use": {"zh": "煸、炒", "en": "dry-fry, stir-fry"}},
+                {"id": "pointed", "zh": "尖椒、薄皮青椒", "en": "Long or pointed peppers (尖椒)", "use": {"zh": "煸、炒", "en": "dry-fry, stir-fry"}},
+                {"id": "bell", "zh": "厚皮大青椒", "en": "Green bell peppers", "use": {"zh": "炒、酿", "en": "stir-fry, stuff"}},
+                {"id": "color", "zh": "彩椒", "en": "Red and yellow bell peppers", "use": {"zh": "炒、凉拌", "en": "stir-fry, cold dishes"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "zh": "根茎",
+      "en": "Roots, tubers and stems",
+      "items": [
+        {"id": "potato", "zh": "土豆", "en": "Potatoes"},
+        {"id": "carrot", "zh": "胡萝卜", "en": "Carrots"},
+        {"id": "radish", "zh": "白萝卜", "en": "Daikon (白萝卜)"},
+        {"id": "lotus", "zh": "莲藕", "en": "Lotus root"},
+        {"id": "yam", "zh": "山药", "en": "Chinese yam (山药)"},
+        {"id": "sweet-potato", "zh": "红薯", "en": "Sweet potatoes"},
+        {"id": "onion", "zh": "洋葱", "en": "Onions"},
+        {"id": "celtuce", "zh": "莴笋", "en": "Celtuce (莴笋)"},
+        {"id": "bamboo", "zh": "竹笋", "en": "Bamboo shoots"}
+      ]
+    },
+    {
+      "zh": "豆类和豆芽",
+      "en": "Beans and sprouts",
+      "items": [
+        {"id": "green-bean", "zh": "四季豆、豇豆", "en": "Green beans and long beans"},
+        {"id": "snow-pea", "zh": "荷兰豆", "en": "Snow peas"},
+        {"id": "edamame", "zh": "毛豆", "en": "Edamame"},
+        {"id": "pea", "zh": "豌豆", "en": "Peas"},
+        {"id": "sprout", "zh": "黄豆芽、绿豆芽", "en": "Bean sprouts"}
+      ]
+    },
+    {
+      "zh": "菌菇和木耳",
+      "en": "Mushrooms and fungus",
+      "items": [
+        {"id": "shiitake", "zh": "香菇", "en": "Shiitake"},
+        {"id": "button", "zh": "口蘑", "en": "Button mushrooms"},
+        {"id": "oyster-mushroom", "zh": "平菇", "en": "Oyster mushrooms"},
+        {"id": "king-oyster", "zh": "杏鲍菇", "en": "King oyster mushrooms"},
+        {"id": "enoki", "zh": "金针菇", "en": "Enoki"},
+        {"id": "wood-ear", "zh": "木耳", "en": "Wood ear"}
+      ]
+    },
+    {
+      "zh": "主食",
+      "en": "Staples",
+      "items": [
+        {"id": "rice", "zh": "熟米饭（剩饭）", "en": "Cooked rice (leftover rice)"},
+        {"id": "noodles", "zh": "面条", "en": "Noodles"},
+        {"id": "pasta", "zh": "意大利面", "en": "Pasta"},
+        {"id": "rice-noodles", "zh": "米粉、河粉", "en": "Rice noodles"},
+        {"id": "glass-noodles", "zh": "粉丝、粉条", "en": "Glass noodles"},
+        {"id": "rice-cake", "zh": "年糕", "en": "Rice cakes (年糕)"},
+        {"id": "bread", "zh": "面包、馒头、饼", "en": "Bread, steamed buns, flatbread"},
+        {"id": "pastry", "zh": "酥皮、派皮", "en": "Puff pastry and shortcrust"},
+        {"id": "raw-rice", "zh": "生米", "en": "Raw rice"},
+        {"id": "couscous", "zh": "库斯库斯", "en": "Couscous"}
+      ]
+    },
+    {
+      "zh": "奶制品",
+      "en": "Dairy",
+      "items": [
+        {"id": "milk", "zh": "牛奶", "en": "Milk"},
+        {"id": "cream", "zh": "淡奶油", "en": "Cream"},
+        {"id": "burrata", "zh": "布拉塔、马苏里拉", "en": "Burrata and mozzarella"},
+        {"id": "hard-cheese", "zh": "格鲁耶尔等硬奶酪", "en": "Gruyère and other hard cheese"}
+      ]
+    },
+    {
+      "zh": "坚果",
+      "en": "Nuts",
+      "items": [
+        {"id": "peanut", "zh": "花生", "en": "Peanuts"},
+        {"id": "cashew", "zh": "腰果", "en": "Cashews"},
+        {"id": "walnut", "zh": "核桃", "en": "Walnuts"},
+        {"id": "almond", "zh": "杏仁", "en": "Almonds"}
+      ]
+    }
+  ],
+  "courses": [
+    {"id": "starter", "zh": "前菜和小吃", "en": "Starters and snacks"},
+    {"id": "salad", "zh": "沙拉和凉菜", "en": "Salads and cold dishes"},
+    {"id": "soup", "zh": "汤", "en": "Soups"},
+    {"id": "main", "zh": "主菜", "en": "Mains"},
+    {"id": "side", "zh": "素菜、配菜和蘸酱", "en": "Vegetables, sides and sauces"},
+    {"id": "staple", "zh": "饭和面", "en": "Rice and noodles"},
+    {"id": "dessert", "zh": "甜点", "en": "Desserts"}
+  ],
+  "textures": [
+    {"id": "crisp", "zh": "外脆里嫩", "en": "Crisp outside, soft inside"},
+    {"id": "tender", "zh": "嫩滑多汁", "en": "Tender and juicy"},
+    {"id": "melting", "zh": "软烂入味", "en": "Fall-apart tender"},
+    {"id": "saucy", "zh": "浓稠挂汁", "en": "Thick, clinging sauce"},
+    {"id": "creamy", "zh": "绵密顺滑", "en": "Creamy and smooth"},
+    {"id": "crunchy", "zh": "脆爽清口", "en": "Fresh and crunchy"},
+    {"id": "chewy", "zh": "筋道有嚼劲", "en": "Springy and chewy"},
+    {"id": "loose", "zh": "粒粒分明", "en": "Loose, separate grains"}
+  ],
+  "dishes": {
+    "gong-bao-ji-ding": {
+      "cuisine": "chuan",
+      "course": ["main"], "texture": ["tender", "saucy"],
+      "ingredients": ["chicken", "peanut"],
+      "seasonings": ["scallion", "ginger", "garlic", "dried-chili", "sichuan-pepper", "chili-flakes", "shaoxing", "light-soy", "salt", "white-pepper", "starch", "black-vinegar", "sugar", "msg?", "oil"],
+      "parts": {
+        "chicken": {
+          "thigh": {},
+          "leg": {"zh": "整只鸡腿要先去骨", "en": "Bone whole legs first"},
+          "breast": {"zh": "鸡胸可以用，但更容易柴，熟了马上出锅", "en": "Breast works but dries out faster, so take it off the heat as soon as it is cooked"}
+        }
+      }
+    },
+    "la-jiao-chao-rou": {
+      "cuisine": "xiang",
+      "course": ["main"], "texture": ["chewy"],
+      "ingredients": ["pork", "green-pepper"],
+      "seasonings": ["fresh-chili", "garlic", "ginger", "black-bean", "shaoxing", "light-soy", "oyster", "dark-soy", "msg?", "starch"],
+      "parts": {
+        "pork": {
+          "belly": {},
+          "foreleg": {"zh": "前腿肉做分离版", "en": "With shoulder, make the Split version"},
+          "collar": {"zh": "梅花肉做分离版", "en": "With collar, make the Split version"}
+        },
+        "green-pepper": {
+          "screw": {},
+          "pointed": {"zh": "尖椒不辣的话，加小米辣", "en": "If the long peppers are mild, add bird's eye chilies"},
+          "bell": {"zh": "厚皮大青椒水分多，要煸得更久", "en": "Thick bell peppers hold more water and take longer to fry"}
+        }
+      }
+    },
+    "hong-shao-rou": {
+      "cuisine": "other",
+      "course": ["main"], "texture": ["melting", "saucy"],
+      "ingredients": ["pork"],
+      "seasonings": ["scallion", "ginger", "star-anise", "cinnamon", "bay", "sichuan-pepper?", "oil", "sugar", "shaoxing", "light-soy", "dark-soy", "white-pepper", "salt"],
+      "parts": {
+        "pork": {"belly": {}, "collar": {"zh": "梅花肉可以用，但没有皮，肥的少，没那么糯", "en": "Collar works, but it has no skin and less fat, so it is less sticky and soft"}}
+      }
+    },
+    "shi-guo-dou-fu": {
+      "cuisine": "other",
+      "course": ["main"], "texture": ["tender"],
+      "ingredients": ["tofu"],
+      "seasonings": ["dried-shrimp?", "onion", "scallion", "ginger", "garlic", "star-anise", "garlic-sprout", "stock", "soybean-paste", "light-soy", "dark-soy", "sugar", "sesame-oil", "white-pepper", "salt"],
+      "parts": {
+        "tofu": {"firm": {}, "frozen": {"zh": "冻豆腐本来就有孔，可以不蒸，挤干水直接烧", "en": "Frozen tofu already has holes: skip the steaming, squeeze it dry and simmer it"}}
+      }
+    },
+    "ma-po-dou-fu": {
+      "cuisine": "chuan",
+      "course": ["main"], "texture": ["tender", "saucy"],
+      "ingredients": ["tofu", "beef"],
+      "seasonings": ["scallion", "ginger", "garlic", "garlic-sprout", "oil", "doubanjiang", "pickled-chili?", "black-bean", "chili-flakes", "shaoxing", "stock", "sugar", "starch", "sichuan-pepper", "salt"],
+      "parts": {
+        "tofu": {
+          "soft": {},
+          "silken": {"zh": "内酯豆腐很容易碎，切大一点，只推不翻", "en": "Silken tofu breaks easily: cut it larger and only push it, never toss"},
+          "firm": {"zh": "老豆腐不容易碎，但没那么嫩", "en": "Firm tofu holds together but is less tender"}
+        },
+        "beef": {
+          "eye-round": {},
+          "silverside": {},
+          "topside": {},
+          "knuckle": {},
+          "mince": {"zh": "牛肉末可以直接用，炒散、炒干", "en": "Minced beef works: break it up and fry it dry"}
+        }
+      }
+    },
+    "cu-liu-bai-cai": {
+      "cuisine": "other",
+      "course": ["side"], "texture": ["crunchy"],
+      "ingredients": ["napa"],
+      "seasonings": ["garlic", "scallion", "ginger", "dried-chili", "vinegar", "light-soy", "sugar", "salt", "starch", "dark-soy?", "oil", "sesame-oil"],
+      "parts": {"napa": {"head": {}, "baby": {"zh": "娃娃菜更嫩，炒的时间再短一点", "en": "Baby napa is more tender, so fry it for less time"}}}
+    },
+    "chao-tu-dou-si": {"cuisine": "other", "course": ["side"], "texture": ["crunchy"], "ingredients": ["potato", "celery"], "seasonings": ["garlic", "dried-chili", "oil", "salt", "black-vinegar", "soybean-paste", "sugar", "light-soy", "dark-soy?"]},
+    "huang-jin-chao-fan": {"cuisine": "su", "course": ["staple"], "texture": ["loose"], "ingredients": ["rice", "egg"], "seasonings": ["carrot?", "pea?", "oil", "salt"], "parts": {"egg": {"fresh": {}}}},
+    "cong-you-ban-mian": {"cuisine": "hu", "course": ["staple"], "texture": ["chewy", "saucy"], "ingredients": ["noodles"], "seasonings": ["scallion", "ginger", "cilantro", "onion", "carrot", "light-soy", "dark-soy", "sugar", "salt", "oil", "dried-scallop?"]},
+    "yuan-bai-cai-chao-fen-tiao": {"cuisine": "other", "course": ["side"], "texture": ["chewy", "crunchy"], "ingredients": ["cabbage", "glass-noodles", "pork"], "seasonings": ["scallion", "ginger", "garlic", "fresh-chili?", "oil", "fish-soy", "dark-soy", "sugar", "chili-sauce?"], "parts": {"pork": {"belly": {}, "cured": {"zh": "培根可以代替，豉油就要少放", "en": "Bacon works; use less soy sauce"}}}},
+    "xi-hong-shi-chao-dan": {"cuisine": "other", "course": ["main"], "texture": ["tender", "saucy"], "ingredients": ["tomato", "egg"], "seasonings": ["scallion", "cucumber?", "oil", "sugar", "salt", "light-soy", "dark-soy?"], "parts": {"egg": {"fresh": {}}}},
+    "tu-dou-dun-niu-rou": {"cuisine": "other", "course": ["main"], "texture": ["melting"], "ingredients": ["beef", "potato", "carrot"], "seasonings": ["scallion", "ginger", "star-anise", "sichuan-pepper", "angelica", "dried-chili", "white-pepper", "black-pepper", "shaoxing", "salt", "light-soy", "dark-soy", "sugar", "msg?", "curry"], "parts": {"beef": {"shank": {}, "rib-finger": {}, "navel": {"zh": "牛腩可以，肥一点，油多就撇掉", "en": "Boneless flank works; it is fattier, so skim the sauce"}, "shoulder": {"zh": "牛肩肉可以，筋少一点，没那么有嚼头", "en": "Shoulder works, with less sinew and bite"}, "stew": {"zh": "炖肉块部位不一定，炖到筷子插得进再放土豆", "en": "Stewing beef varies, so add the potatoes only when a chopstick goes in"}, "bone": {"zh": "牛骨只能加味道，还要配别的肉", "en": "Bones only add flavor; you still need meat"}}}},
+    "ragu-bolognese": {"cuisine": "it", "course": ["staple", "main"], "texture": ["saucy", "chewy"], "ingredients": ["beef", "pork", "onion", "carrot", "celery", "tomato", "pasta"], "seasonings": ["hard-cheese", "butter", "olive-oil", "white-wine", "tomato-paste?", "stock", "milk?", "nutmeg?", "salt", "black-pepper"], "parts": {"beef": {"mince": {}, "shoulder": {"zh": "牛肩肉最好，请肉铺粗绞", "en": "Shoulder is best; have the butcher grind it coarsely"}, "shank": {"zh": "牛腱要绞碎，炖满 3 小时", "en": "Grind shank and simmer it for the full 3 hours"}}, "pork": {"belly": {}, "cured": {"zh": "要没有烟熏的 pancetta，烟熏培根不合官方做法", "en": "Use unsmoked pancetta; the official recipe rules out smoked"}}}},
+    "beef-bourguignon": {"cuisine": "fr", "course": ["main"], "texture": ["melting", "saucy"], "ingredients": ["beef", "pork", "carrot", "onion", "button"], "seasonings": ["garlic", "parsley", "red-wine", "thyme", "bay", "oil", "tomato-paste", "flour", "stock", "butter", "salt", "black-pepper", "wine-vinegar"], "parts": {"beef": {"shoulder": {}, "chuck-roll": {}, "shank": {"zh": "牛腱可以，筋多，多炖半小时到一小时", "en": "Shank works; it has more sinew, so braise it 30–60 minutes longer"}, "cheek": {"zh": "牛脸肉可以，多炖半小时到一小时，很软糯", "en": "Cheek works and gets very soft; braise it 30–60 minutes longer"}, "stew": {"zh": "现成的炖肉块切得小，熟得快，早点试", "en": "Ready-cut stewing beef is small and done sooner, so test it early"}}, "pork": {"cured": {}}}},
+    "tortilla-de-patatas": {"cuisine": "es", "course": ["starter", "main"], "texture": ["creamy"], "ingredients": ["egg", "potato", "onion"], "seasonings": ["oil", "olive-oil", "light-soy?", "salt"], "parts": {"egg": {"fresh": {}}}},
+    "lu-rou-fan": {"cuisine": "other", "course": ["staple"], "texture": ["melting", "saucy"], "ingredients": ["pork", "egg", "shiitake", "onion"], "seasonings": ["shallot", "raw-rice", "light-soy", "dark-soy", "shaoxing", "baijiu", "sugar", "five-spice", "ginger", "garlic", "dried-shrimp?", "star-anise", "cinnamon", "bay", "angelica?", "tangerine"], "parts": {"pork": {"belly": {"zh": "一定要带皮", "en": "The skin is essential"}}, "egg": {"fresh": {}}}},
+    "duck-confit": {"cuisine": "fr", "course": ["main"], "texture": ["crisp", "melting"], "ingredients": ["poultry"], "seasonings": ["salt", "duck-fat", "black-pepper", "thyme", "rosemary", "bay"], "parts": {"poultry": {"duck-leg": {}}}},
+    "steak-au-poivre": {"cuisine": "fr", "course": ["main"], "texture": ["crisp", "tender", "saucy"], "ingredients": ["beef"], "seasonings": ["black-pepper", "starch", "butter", "onion", "garlic", "brandy", "stock", "mustard", "salt", "cream"], "parts": {"beef": {"tender": {}, "striploin": {}, "ribeye": {"zh": "肥油多，把肥边也煎一下", "en": "Fattier; sear the fat edge too"}}}},
+    "fillet-bordelaise": {"cuisine": "fr", "course": ["main"], "texture": ["tender", "saucy"], "ingredients": ["beef"], "seasonings": ["shallot", "butter", "red-wine", "stock", "oil", "salt", "black-pepper"], "parts": {"beef": {"tender": {}, "striploin": {"zh": "薄一点，每面少煎 1 分钟", "en": "Thinner; cook it about 1 minute less per side"}}}},
+    "steak": {"cuisine": "us", "course": ["main"], "texture": ["crisp", "tender"], "ingredients": ["beef"], "seasonings": ["salt", "black-pepper", "olive-oil", "oil", "butter", "shallot?", "garlic", "thyme", "rosemary?"], "parts": {"beef": {"ribeye": {}, "striploin": {}, "tomahawk": {"zh": "带长骨，很厚，用烤箱版", "en": "Thick, with a long bone; use the oven version"}, "tender": {"zh": "很嫩但是肥油少，多淋一点黄油", "en": "Very tender but lean; baste it with more butter"}, "t-bone": {"zh": "骨头边熟得慢，温度计离骨头远一点", "en": "Meat by the bone cooks slower; keep the thermometer away from it"}, "top-sirloin": {"zh": "比较瘦，不要超过五分熟", "en": "Lean; don't go past medium"}, "picanha": {"zh": "切厚片，先把肥边煎出油", "en": "Cut thick and render the fat edge first"}, "denver": {}, "flat-iron": {"zh": "中间有一条硬筋，买去了筋的", "en": "Buy it with the tough center seam removed"}}}},
+    "shakshuka": {"cuisine": "ma", "course": ["main", "starter"], "texture": ["tender", "saucy"], "ingredients": ["egg", "tomato", "green-pepper", "onion"], "seasonings": ["garlic", "butter", "olive-oil", "salt", "cumin", "thyme", "chili-flakes?", "black-pepper", "cilantro", "parsley?"], "parts": {"egg": {"fresh": {}}, "green-pepper": {"bell": {"zh": "用绿色的，红的太甜", "en": "Use green ones; red ones are too sweet"}}}},
+    "moussaka": {"cuisine": "gr", "course": ["main"], "texture": ["creamy"], "ingredients": ["eggplant", "lamb", "beef", "tomato", "onion", "egg"], "seasonings": ["red-wine", "stock", "breadcrumbs", "oregano", "cinnamon", "nutmeg", "paprika", "black-pepper", "sugar", "salt", "olive-oil", "flour", "milk"], "parts": {"lamb": {"mince": {}}, "beef": {"mince": {"zh": "代替羊肉末，做法一样", "en": "Instead of lamb, same method"}}, "egg": {"fresh": {}}}},
+    "schweinshaxe": {"cuisine": "de", "course": ["main"], "texture": ["crisp", "melting"], "ingredients": ["pork", "carrot", "onion"], "seasonings": ["garlic", "vinegar", "olive-oil", "salt", "black-pepper", "juniper", "caraway", "fennel", "dark-beer", "stock", "bay", "starch", "sugar"], "parts": {"pork": {"hock": {"zh": "要带皮的生后肘，没有腌过的", "en": "Raw hind knuckle with skin, not cured"}}}},
+    "shepherds-pie": {"cuisine": "uk", "course": ["main"], "texture": ["creamy", "saucy"], "ingredients": ["lamb", "beef", "potato", "carrot", "celery", "pea", "egg"], "seasonings": ["shallot", "garlic", "tomato-paste", "flour", "red-wine", "stock", "butter", "milk", "hard-cheese", "rosemary", "thyme", "worcester", "salt", "black-pepper", "chive"], "parts": {"lamb": {"mince": {}, "shoulder": {"zh": "羊肩绞碎", "en": "Minced shoulder"}}, "beef": {"mince": {"zh": "代替羊肉末，就叫 Cottage pie", "en": "Instead of lamb; it is then called cottage pie"}}, "egg": {"fresh": {}}}},
+    "hungarian-goulash": {"cuisine": "ee", "course": ["main"], "texture": ["melting", "saucy"], "ingredients": ["beef", "potato", "carrot", "onion", "green-pepper", "tomato", "celery"], "seasonings": ["garlic", "lard", "paprika", "caraway", "black-pepper", "tomato-paste", "bay", "stock", "salt", "parsley"], "parts": {"beef": {"shoulder": {}, "chuck-roll": {}, "flat-iron": {}, "shank": {"zh": "牛腱筋多，多炖半小时到一小时", "en": "Shank has more sinew; braise it 30–60 minutes longer"}, "cheek": {"zh": "牛脸肉很软糯，多炖半小时到一小时", "en": "Cheek gets very soft; braise it 30–60 minutes longer"}, "stew": {"zh": "现成的炖肉块切得小，早点试", "en": "Ready-cut stewing beef is small, so test it early"}}, "green-pepper": {"bell": {"zh": "红的", "en": "Red ones"}}}},
+    "qian-long-bai-cai": {"cuisine": "other", "course": ["salad"], "texture": ["crunchy"], "ingredients": ["napa"], "seasonings": ["sesame", "sesame-paste", "sugar", "salt", "sesame-oil", "black-vinegar", "dark-soy?", "honey"], "parts": {"napa": {"head": {"zh": "只用里面嫩黄的菜叶", "en": "Only the tender yellow inner leaves"}, "baby": {}}}},
+    "som-tum": {"cuisine": "th", "course": ["salad"], "texture": ["crunchy"], "ingredients": ["papaya", "tomato", "peanut"], "seasonings": ["green-bean?", "garlic", "fresh-chili", "brown-sugar", "fish-sauce", "lime", "tamarind?"]},
+    "tomato-burrata": {"cuisine": "it", "course": ["salad", "starter"], "texture": ["creamy"], "ingredients": ["tomato", "burrata"], "seasonings": ["shallot", "olive-oil", "salt", "black-pepper", "wine-vinegar", "pesto?", "basil", "bread"]},
+    "french-onion-soup": {"cuisine": "fr", "course": ["soup"], "texture": ["melting"], "ingredients": ["onion", "hard-cheese"], "seasonings": ["salt", "butter", "flour?", "white-wine", "brandy?", "stock", "sherry", "coriander-seed", "black-pepper", "thyme", "chive?", "bread"]},
+    "pumpkin-veloute": {"cuisine": "fr", "course": ["soup"], "texture": ["creamy"], "ingredients": ["pumpkin"], "seasonings": ["garlic", "ginger", "rosemary", "bay", "olive-oil", "salt", "stock", "butter", "black-pepper", "fruit"]},
+    "lao-jiang-ji-tang": {"cuisine": "xiang", "course": ["soup"], "texture": ["tender"], "ingredients": ["chicken"], "seasonings": ["ginger", "cilantro", "stock", "oil", "salt", "white-pepper", "msg?", "shaoxing"], "parts": {"chicken": {"thigh": {}, "leg": {"zh": "整只鸡腿要先去骨", "en": "Bone whole legs first"}, "breast": {"zh": "切小一点，熟了马上关火", "en": "Cut it smaller and turn off the heat as soon as it is cooked"}}}},
+    "matcha-panna-cotta": {"cuisine": "jp", "course": ["dessert"], "texture": ["creamy"], "ingredients": ["milk", "cream"], "seasonings": ["sugar", "matcha", "gelatin", "brown-sugar"]},
+    "creme-brulee": {"cuisine": "fr", "course": ["dessert"], "texture": ["creamy", "crisp"], "ingredients": ["cream", "egg"], "seasonings": ["sugar", "salt", "vanilla"], "parts": {"egg": {"fresh": {"zh": "只用蛋黄", "en": "Only the yolks"}}}},
+    "lomo-saltado": {"cuisine": "pe", "course": ["main"], "texture": ["tender"], "ingredients": ["beef", "onion", "tomato", "potato"], "seasonings": ["scallion", "fresh-chili", "garlic", "ginger", "wine-vinegar", "light-soy", "cilantro", "salt", "oil", "raw-rice"], "parts": {"beef": {"tender": {}, "skirt": {"zh": "先切成几段，转 90 度，再逆着纹路切", "en": "Cut into sections, turn 90 degrees, then slice across the grain"}, "flank": {"zh": "逆着纹路切薄一点", "en": "Slice thinner, across the grain"}, "striploin": {"zh": "切掉肥边，逆着纹路切", "en": "Trim the fat edge and slice across the grain"}, "top-sirloin": {"zh": "比较瘦，切薄一点，不要炒老", "en": "Lean; slice it thinner and don't overcook it"}}}},
+    "chimichurri": {"cuisine": "ar", "course": ["side"], "texture": ["crunchy"], "ingredients": ["parsley"], "seasonings": ["garlic", "fresh-chili?", "oregano", "chili-flakes", "salt", "black-pepper", "wine-vinegar", "olive-oil"]},
+    "aussie-meat-pie": {"cuisine": "au", "course": ["main", "starter"], "texture": ["crisp", "saucy"], "ingredients": ["beef", "onion", "pastry"], "seasonings": ["olive-oil", "salt", "black-pepper", "tomato-paste", "worcester", "stock", "flour", "ketchup"], "parts": {"beef": {"mince": {}, "shoulder": {"zh": "切 1 cm 的丁，先炖 1.5–2 小时", "en": "Dice into 1 cm pieces and simmer for 1.5–2 hours first"}}}},
+    "lemon-pavlova": {"cuisine": "au", "course": ["dessert"], "texture": ["crisp", "creamy"], "ingredients": ["egg", "lemon", "cream", "almond"], "seasonings": ["sugar", "starch", "salt", "butter"], "parts": {"egg": {"fresh": {}}}},
+    "sea-bass": {"cuisine": "fr", "course": ["main"], "texture": ["crisp", "tender"], "ingredients": ["fish", "eggplant", "tomato", "lemon", "olive", "couscous"], "seasonings": ["olive-oil", "salt", "black-pepper", "shallot", "garlic", "chili-flakes?", "white-wine", "stock", "oregano"], "parts": {"fish": {"bass": {}, "bream": {}, "salmon": {"zh": "带皮的。厚，皮朝下要煎久一点", "en": "With skin. It is thicker, so give the skin side longer"}, "cod": {"zh": "带皮的，翻的时候容易散", "en": "With skin; it breaks easily when you turn it"}}}},
+    "chicken-tagine": {"cuisine": "ma", "course": ["main"], "texture": ["tender"], "ingredients": ["chicken", "onion", "lemon", "olive"], "seasonings": ["garlic", "stock", "olive-oil", "cilantro", "sugar", "salt", "black-pepper", "saffron?", "paprika", "turmeric", "cumin", "cinnamon", "ginger-powder", "bay"], "parts": {"chicken": {"thigh": {}, "leg": {"zh": "带骨的炖 35–45 分钟，到骨头边上没有粉色", "en": "Bone-in: simmer 35–45 minutes, until no pink is left at the bone"}, "drumstick": {"zh": "带骨的炖 35–45 分钟，到骨头边上没有粉色", "en": "Bone-in: simmer 35–45 minutes, until no pink is left at the bone"}}}},
+    "jambalaya": {"cuisine": "us", "course": ["staple", "main"], "texture": ["loose"], "ingredients": ["chicken", "pork", "sausage", "raw-rice", "onion", "celery", "green-pepper"], "seasonings": ["fresh-chili?", "garlic", "thyme", "cajun", "bay", "salt", "black-pepper", "stock", "oil", "scallion", "chili-sauce"], "parts": {"chicken": {"thigh": {}, "leg": {"zh": "先去骨", "en": "Bone it first"}}, "pork": {"mince": {}}, "green-pepper": {"bell": {}, "color": {}}}},
+    "hua-diao-zui-ji-bao": {"cuisine": "yue", "course": ["main", "soup"], "texture": ["tender"], "ingredients": ["chicken"], "seasonings": ["ginger", "scallion?", "shaoxing", "stock", "salt", "light-soy", "sugar", "white-pepper", "starch", "oil"], "parts": {"chicken": {"whole": {}, "leg": {"zh": "斩成 3–4 cm 的带骨块", "en": "Chop into 3–4 cm pieces on the bone"}, "drumstick": {"zh": "斩成两段；整只的要多焖几分钟", "en": "Chop in two; whole ones need a few more minutes"}, "drumette": {"zh": "不用斩，直接用", "en": "Use them whole"}, "thigh": {"zh": "去骨的切 3–4 cm 的块，关火焖 10–12 分钟就看一下", "en": "Boneless: cut 3–4 cm pieces and check after 10–12 minutes of resting"}}}}
+  }
+}

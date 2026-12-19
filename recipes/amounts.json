@@ -1,0 +1,81 @@
+{
+  "gong-bao-ji-ding": {
+    "name": {"zh": "鸡腿肉", "en": "chicken"},
+    "ask": {"zh": "你有多少鸡腿肉（去骨去皮）", "en": "How much chicken do you have (no bone or skin)?"},
+    "row": {"zh": "鸡腿肉", "en": "Chicken leg"},
+    "base": 300, "min": 100, "max": 600, "quick": [150, 200, 300, 450, 600],
+    "pan": {"24 cm": 220, "圆柱形锅": 150, "straight-sided pot": 150, "": 320},
+    "why": {"zh": "调料跟着肉变；碗芡里的水会从锅里跑掉，跑多少看锅和火，所以不跟着变。", "en": "The seasonings follow the meat. The water in the sauce boils off, and how much depends on the pan and the heat, so it stays the same."},
+    "many": {"zh": "花椒、干辣椒、辣椒面平分，每锅都重新放炝锅的油；都炒到似熟非熟，再合起来下芡。", "en": "Split the peppercorns, chilies and ground chili between the batches, with fresh oil each time. Cook every batch until half done, then combine them for the sauce."},
+    "table": {"zh": "材料", "en": "Ingredients"},
+    "cells": [
+      {"row": {"zh": "清水", "en": "Water"}, "col": 2, "at": {"300": [30, 40]}},
+      {"row": {"zh": "食用油", "en": "Cooking oil"}, "col": 3, "at": {"300": [15, 20]}},
+      {"row": {"zh": "红薯淀粉", "en": "Sweet potato starch"}, "col": 2, "at": {"100": [5, 5], "150": [6, 6], "300": [8, 10], "600": [13, 17]}}
+    ],
+    "lines": [{"zh": "颜色太浅，再补 ≈3–5 g 生抽。", "en": "If it looks too pale, add ≈3–5 g more soy sauce."}],
+    "cases": [
+      {"zh": "下肉就改大火；只做一半，一直用中大火。", "en": "Turn to high heat as the chicken goes in. For half the amount, stay on medium-high heat.", "perBatch": true,
+       "use": [
+         [200, {"zh": "下肉以后还是用中大火，肉不多，不要开大火。", "en": "Stay on medium-high heat when the chicken goes in. This little meat needs no more."}],
+         [299, {"zh": "下肉就改大火。肉没铺满锅底，颜色变得太快就退一档。", "en": "Turn to high heat as the chicken goes in. The meat doesn't fill the pan, so go down one setting if it colors too fast."}],
+         [9999, {"zh": "下肉就改大火。", "en": "Turn to high heat as the chicken goes in."}]]},
+      {"zh": "淋三分之一，绕着圈淋在肉上，不要倒在一处，马上快速翻。只做一半，就分两次，每次淋一半。", "en": "Pour in a third, circling over the chicken instead of in one spot, and toss quickly at once. For half the amount, use two pours, half each time.",
+       "use": [
+         [200, {"zh": "淋一半，绕着圈淋在肉上，不要倒在一处，马上快速翻。这个量分两次就够。", "en": "Pour in half, circling over the chicken instead of in one spot, and toss quickly at once. Two pours are enough for this amount."}],
+         [9999, {"zh": "淋三分之一，绕着圈淋在肉上，不要倒在一处，马上快速翻。", "en": "Pour in a third, circling over the chicken instead of in one spot, and toss quickly at once."}]]}
+    ]
+  },
+  "huang-jin-chao-fan": {
+    "name": {"zh": "米饭", "en": "rice"},
+    "ask": {"zh": "你有多少熟米饭", "en": "How much cooked rice do you have?"},
+    "row": {"zh": "熟米饭（隔夜饭）", "en": "Cooked rice, a day old"},
+    "base": 350, "min": 100, "max": 700, "quick": [120, 150, 250, 350, 500],
+    "pan": {"24 cm": 250, "": 350},
+    "why": {"zh": "鸡蛋按个数算，约 120 g 饭配 1 个蛋黄；油要先盖住锅底，所以减得比饭少。", "en": "Eggs are counted: about 1 yolk for every 120 g of rice. The oil must cover the pan first, so it shrinks less than the rice does."},
+    "many": {"zh": "饭和炒饭的油平分，每锅都重新放油；蛋白一次炒完。都炒好，再合起来放盐和配菜。", "en": "Split the rice and its oil between the batches, with fresh oil each time. Cook the whites in one go. Fry every batch, then combine them for the salt and the rest."},
+    "table": {"zh": "材料", "en": "Ingredients"},
+    "cells": [
+      {"row": {"zh": "熟米饭（隔夜饭）", "en": "Cooked rice, a day old"}, "col": 1, "use": [
+        [200, {"zh": "≈ %s g，一小碗", "en": "≈ %s g, a small bowl"}],
+        [420, {"zh": "≈ %s g，一大碗", "en": "≈ %s g, a big bowl"}],
+        [9999, {"zh": "≈ %s g，两大碗", "en": "≈ %s g, two big bowls"}]]},
+      {"row": {"zh": "鸡蛋", "en": "Eggs"}, "col": 1, "use": [
+        [175, {"zh": "1 个", "en": "1"}],
+        [290, {"zh": "2 个", "en": "2"}],
+        [410, {"zh": "3 个", "en": "3"}],
+        [530, {"zh": "4 个", "en": "4"}],
+        [650, {"zh": "5 个", "en": "5"}],
+        [9999, {"zh": "6 个", "en": "6"}]]},
+      {"row": {"zh": "葱油或普通油", "en": "Scallion oil or plain oil"}, "col": 1, "use": [
+        [175, {"zh": "≈ 2 小勺", "en": "≈ 2 teaspoons"}],
+        [290, {"zh": "≈ 1 大勺", "en": "≈ 1 tablespoon"}],
+        [410, {"zh": "≈ 1½ 大勺", "en": "≈ 1½ tablespoons"}],
+        [550, {"zh": "≈ 2 大勺", "en": "≈ 2 tablespoons"}],
+        [9999, {"zh": "≈ 2½ 大勺", "en": "≈ 2½ tablespoons"}]]},
+      {"row": {"zh": "油", "en": "Oil"}, "col": 1, "use": [
+        [175, {"zh": "≈ ½ 小勺", "en": "≈ ½ teaspoon"}],
+        [410, {"zh": "≈ 1 小勺", "en": "≈ 1 teaspoon"}],
+        [9999, {"zh": "≈ 1½ 小勺", "en": "≈ 1½ teaspoons"}]]},
+      {"row": {"zh": "盐", "en": "Salt"}, "col": 1, "use": [
+        [175, {"zh": "≈ 1 g，不到 ¼ 小勺", "en": "≈ 1 g, less than ¼ teaspoon"}],
+        [290, {"zh": "≈ 1.5–2 g，约 ¼ 小勺", "en": "≈ 1.5–2 g, about ¼ teaspoon"}],
+        [410, {"zh": "≈ 2–3 g，约 ½ 小勺", "en": "≈ 2–3 g, about ½ teaspoon"}],
+        [550, {"zh": "≈ 3–4 g，约 ¾ 小勺", "en": "≈ 3–4 g, about ¾ teaspoon"}],
+        [9999, {"zh": "≈ 4–6 g，约 1 小勺", "en": "≈ 4–6 g, about 1 teaspoon"}]]}
+    ],
+    "lines": [],
+    "cases": [
+      {"zh": "锅里放 1 小勺油，小火，倒入蛋清。", "en": "Put 1 teaspoon of oil in the pan on low heat and pour in the whites.",
+       "use": [
+         [175, {"zh": "锅里放 ½ 小勺油，小火，倒入蛋清。一个蛋清很少，十几秒就凝固，不要走开。", "en": "Put ½ teaspoon of oil in the pan on low heat and pour in the white. One white is very little and sets in seconds, so stay with it."}],
+         [410, {"zh": "锅里放 1 小勺油，小火，倒入蛋清。", "en": "Put 1 teaspoon of oil in the pan on low heat and pour in the whites."}],
+         [9999, {"zh": "锅里放 1½ 小勺油，小火，倒入蛋清。", "en": "Put 1½ teaspoons of oil in the pan on low heat and pour in the whites."}]]},
+      {"zh": "保持中小火，约 4–6 分钟。从底下往上翻，用铲背轻轻压散小块，不要用力剁。", "en": "Stay on medium-low heat for about 4–6 minutes. Turn from the bottom and press small lumps apart gently with the back of the spatula; don't chop.", "perBatch": true,
+       "use": [
+         [175, {"zh": "保持中小火，约 2–3 分钟。饭铺不满锅底，空着的地方更烫，颜色变得快就调小一档。从底下往上翻，用铲背轻轻压散小块，不要用力剁。", "en": "Stay on medium-low heat for about 2–3 minutes. The rice doesn't cover the pan and the bare part runs hotter, so go down one setting if it colors fast. Turn from the bottom and press small lumps apart gently with the back of the spatula; don't chop."}],
+         [290, {"zh": "保持中小火，约 3–4 分钟。从底下往上翻，用铲背轻轻压散小块，不要用力剁。", "en": "Stay on medium-low heat for about 3–4 minutes. Turn from the bottom and press small lumps apart gently with the back of the spatula; don't chop."}],
+         [9999, {"zh": "保持中小火，约 4–6 分钟。从底下往上翻，用铲背轻轻压散小块，不要用力剁。", "en": "Stay on medium-low heat for about 4–6 minutes. Turn from the bottom and press small lumps apart gently with the back of the spatula; don't chop."}]]}
+    ]
+  }
+}
