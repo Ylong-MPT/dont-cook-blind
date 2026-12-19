@@ -233,7 +233,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Garlic becomes sharp only when cut, and the finer the cut, the sharper it is. There is still onion water in the fat, so the temperature stays low and the garlic doesn't burn.
 
-[Principle: Cell rupture](../../principles/en/plant-cells.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -257,7 +257,7 @@ Yes, in a wider pan. Each egg needs its own well.
 
 **The principle**: Right after the tomatoes go in, before the juice comes, the heat can dry the edges and bring out their aroma. So spread them out and don't stir at once.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

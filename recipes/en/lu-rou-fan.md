@@ -309,7 +309,7 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: The pan's heat first goes into drying the surface. Only then does it pass 100 °C and brown. Keep stirring and no side ever gets dry.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -393,7 +393,7 @@ Yes, the pork and sauce in small portions. Don't freeze the eggs, because the wh
 
 **The principle**: Spices give up their aroma first and more bitter, astringent flavors later. The eggs are already cooked, so more heat only squeezes out water. They go in just for color and taste.
 
-[Principle: Cell rupture](../../principles/en/plant-cells.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>

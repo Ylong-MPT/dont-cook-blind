@@ -371,7 +371,7 @@
 
 **原理**：辣椒已经熟了，再炒只会继续变软、出水，所以翻匀就停。辣味和豆豉香大多在油里，油留在锅里，味道也留在锅里了。
 
-[原理卡：表面褐变](../principles/browning.md)
+[原理卡：细胞破裂](../principles/plant-cells.md)
 
 </details>
 </details>

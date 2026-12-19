@@ -309,7 +309,7 @@
 
 **原理**：肉一下锅，热先拿去烧干表面的水，温度才会过 100 °C，变黄、变香。一直翻，每一面都来不及干。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -393,7 +393,7 @@
 
 **原理**：香料里先出来的是香味，越往后，苦和涩的味道越多。鸡蛋已经熟了，再加热只会挤出水、越来越硬，放进去只是为了上色入味。
 
-[原理卡：细胞破裂](../principles/plant-cells.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

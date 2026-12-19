@@ -273,7 +273,7 @@
 
 **原理**：皮里的水先走完，热才用来升温，皮才会变硬、变黄。火太大，外面黑了，里面的水还没走。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

@@ -232,7 +232,7 @@
 
 **原理**：茄子像海绵，里面有很多空气，泡在油里，油就进去占位。只刷一层，油就那么多，它想吸也没有。上火从上面直接烤，表面的水先干，才会变黄、变香。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -257,7 +257,7 @@
 
 **原理**：肉末出的水先要烧干，才会变棕。盐会让肉更快出水，所以等到最后才放。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

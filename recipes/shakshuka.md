@@ -233,7 +233,7 @@
 
 **原理**：大蒜被切开才会产生辣味，切得越碎，味道越冲。油里还有洋葱的水，温度上不去，蒜就不会焦、不会苦。
 
-[原理卡：细胞破裂](../principles/plant-cells.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -257,7 +257,7 @@
 
 **原理**：番茄刚下锅，汁还没出来，热能把边上的水烧干，那里会变香。所以先铺开，不要马上搅。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

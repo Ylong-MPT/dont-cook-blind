@@ -273,7 +273,7 @@ Traditionally no. If you want one, choose something sour, such as orange or cher
 
 **The principle**: The water in the skin has to go first. Only then can the heat crisp and brown it. Too hot, and the outside blackens with water still inside.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

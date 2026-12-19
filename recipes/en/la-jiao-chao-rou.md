@@ -371,7 +371,7 @@ Fry in batches instead of filling the pan. A crowded pan fills with water, and f
 
 **The principle**: the peppers are already cooked. More time only makes them softer and wetter, so stop once everything is mixed. Much of the heat and black bean aroma is in the fat. Leave it in the pan and you leave the flavor there too.
 
-[Principle: Surface browning](../../principles/en/browning.md)
+[Principle: Cell rupture](../../principles/en/plant-cells.md)
 
 </details>
 </details>

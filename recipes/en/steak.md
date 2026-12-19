@@ -127,7 +127,7 @@ Get out **3 containers** for either version.
 
 **The principle**: The cold air of the fridge dries the surface, so the heat isn't wasted on boiling water when you sear.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -149,7 +149,7 @@ Get out **3 containers** for either version.
 
 **The principle**: A few minutes after salting, water has been drawn to the surface, and that is the wettest moment. Cook at once and it hasn't come out yet. Wait long enough and some of it goes back in while the surface dries.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -288,7 +288,7 @@ Not tightly. Trapped steam softens the crust.
 
 **The principle**: The surface is already dry, so no heat is lost to water. It passes 150 °C and browns in little over a minute, too short for the inside to change.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The strip of fat on the side still has its fat locked in. Stand the steak on that edge so the fat runs out and the strip crisps.
 

@@ -294,7 +294,7 @@ Yes, 1–3 days in the fridge, and it tastes better. Add the cherry tomatoes whe
 
 **The principle**: You leave the fish alone, so the skin stays on the pan. The heat first drives the water out of the skin and then browns it. The skin shields the flesh, which warms slowly and stays tender.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

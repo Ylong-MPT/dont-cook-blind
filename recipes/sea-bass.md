@@ -294,7 +294,7 @@
 
 **原理**：鱼不翻动，皮一直贴着锅，锅的热先用来赶走皮里的水，再让皮变棕。皮挡在中间，肉是慢慢热的，所以不老。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

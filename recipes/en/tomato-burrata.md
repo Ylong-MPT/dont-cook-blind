@@ -106,7 +106,7 @@ Get out **2 containers**: 1 large bowl and 1 wide shallow plate.
 
 **The principle**: In a pile the steam can't leave and they steam instead. Spread out, each one meets the hot air.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

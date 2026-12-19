@@ -348,11 +348,7 @@ Yes, 3 tablespoons work. You get less red oil and a lighter color.
 
 **From experience**: The pepper goes on only after it leaves the pan.
 
-**The principle**: Once toasted and ground, Sichuan pepper has already let its aroma out. Cook it further and the aroma is gone, leaving only bitterness and tingle.
-
-[Principle: Surface browning](../../principles/en/browning.md)
-
-**The principle**: Sprinkled on hot tofu, the steam carries the aroma of the pepper and garlic greens to your nose. So they go on after the heat is off.
+**The principle**: Once toasted and ground, Sichuan pepper has already let its aroma out. Cook it further and the aroma is gone, leaving only bitterness and tingle. Sprinkled on hot tofu, the steam carries the aroma of the pepper and garlic greens to your nose. So they go on after the heat is off.
 
 [Principle: Aroma release](../../principles/en/aroma.md)
 

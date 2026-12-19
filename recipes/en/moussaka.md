@@ -232,7 +232,7 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: Eggplant is like a sponge full of air. In a pool of oil, oil fills the gaps. With one thin coat there is no more to soak up. The grill heats from above, so the surface dries first and then browns.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -257,7 +257,7 @@ Yes. Make the meat sauce and eggplant the day before and the white sauce on the 
 
 **The principle**: The water from the mince has to boil off before it browns. Salt draws water out faster, so it goes in last.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

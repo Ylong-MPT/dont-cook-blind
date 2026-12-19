@@ -133,7 +133,7 @@
 
 **原理**：表面有水，锅里的热先去烧水，肉就是灰的、煮出来的。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@
 
 **原理**：焦香要表面干、温度超过 100 °C 很多才会大量出现。一直翻，每次都有湿的一面贴锅，温度上不去。锅底那层棕色不是煳了，是浓缩的肉味，下一步要用。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

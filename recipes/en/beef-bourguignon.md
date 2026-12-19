@@ -138,7 +138,7 @@ Get out **5 containers**: 3 large bowls, 1 large box with a lid and 1 plate.
 
 **The principle**: Water on the surface takes the heat first and keeps the temperature near 100 °C, so the meat stays gray.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: The browned flavor comes from protein and sugar on the surface reacting at high heat. Wine leaves a little sugar and acid there, so it browns sooner and turns bitter sooner. The crust doesn't "seal in juices". What it gives is flavor.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -357,7 +357,7 @@ Yes. Overnight in the fridge the fat sets on top and is easy to remove. Reheat g
 
 **The principle**: Mushrooms are about 90% water. The heat goes into that first, and they brown only once it is gone.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

@@ -194,7 +194,7 @@ Dice beef shoulder into 1 cm pieces, cover with stock and simmer for 1.5–2 hou
 
 **The principle**: Mince gives off a lot of water. While it is there, all the heat goes into it and the temperature stays at 100 °C. It browns only once dry.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The water leaves and the flavor of the meat and tomato paste stays, which gives the filling its depth.
 

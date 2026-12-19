@@ -228,7 +228,7 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: The minced lamb has to dry out against the hot pan before it browns. Keep stirring and no side ever dries. The gaps let the steam out.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: The lamb's own fat runs out too, and the mince fries in it until the edges crisp. Pour some off if there is a lot.
 
@@ -359,7 +359,7 @@ Yes. Assemble it, cover and refrigerate, and bake it the next day for 10–15 mi
 
 **The principle**: A ridge meets hot air on several sides. More surface dries faster and browns first. On a flat top, only one layer gets crisp.
 
-[Principle: Salt diffusion](../../principles/en/salt.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

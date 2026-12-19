@@ -133,7 +133,7 @@ Get out **4 containers**: 3 large bowls and 1 measuring jug.
 
 **The principle**: If the surface is wet, the heat goes into boiling water first and the meat turns gray.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -254,7 +254,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **The principle**: Browning needs a dry surface far above 100 °C. With constant stirring there is always a wet side on the metal and the temperature stays low. The brown layer on the base isn't burnt. It is concentrated meat flavor, and you use it next.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

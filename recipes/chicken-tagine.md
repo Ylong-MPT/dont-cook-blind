@@ -231,7 +231,7 @@
 
 **原理**：高温让蛋白质和糖反应，生成棕色和香味。锅底棕色的那层也是这个，后面会化进汤里。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

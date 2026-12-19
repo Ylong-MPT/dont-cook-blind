@@ -114,7 +114,7 @@
 
 **原理**：胡椒的香装在整粒里面，压碎才出来。粗粒比细粉热得慢，香气留得久，也不容易焦。
 
-[原理卡：表面褐变](../principles/browning.md)
+[原理卡：香气挥发](../principles/aroma.md)
 
 </details>
 </details>

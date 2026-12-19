@@ -249,7 +249,7 @@ Add one slice of potato. Small, slow bubbles around it and no quick browning mea
 
 **The principle**: Once the surface is nearly dry, the heat can raise its temperature, and the edges turn golden. Stop at gold: darker is bitter and forms more acrylamide.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

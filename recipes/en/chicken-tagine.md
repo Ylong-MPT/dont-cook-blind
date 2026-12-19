@@ -231,7 +231,7 @@ Yes, it tastes better the next day. Chill it quickly in shallow dishes, eat it w
 
 **The principle**: At high heat proteins and sugars react into brown color and flavor. The brown layer on the base is the same thing, and it will dissolve into the sauce.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

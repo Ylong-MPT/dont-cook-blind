@@ -120,7 +120,7 @@
 
 **原理**：表面干，热不用先去烧水，下锅才会变棕，不会先煮一遍。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

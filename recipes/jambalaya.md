@@ -116,7 +116,7 @@
 
 **原理**：蒜末又小又干，和蔬菜一起炒半个小时，早就焦苦了。
 
-[原理卡：细胞破裂](../principles/plant-cells.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -137,7 +137,7 @@
 
 **原理**：斜着切，切面更宽，贴着锅的地方更多，棕色和香味也更多。
 
-[原理卡：盐的渗透](../principles/salt.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

@@ -114,7 +114,7 @@
 
 **原理**：菜切小一点，碰到锅底的面多，煎出来的棕色和香味也多，十几分钟就够。
 
-[原理卡：盐的渗透](../principles/salt.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -135,7 +135,7 @@
 
 **原理**：骨头剪成小段，切面和表面都多，下锅时更多地方贴着锅底，煎出的棕色更多。
 
-[原理卡：盐的渗透](../principles/salt.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

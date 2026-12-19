@@ -120,7 +120,7 @@ Get out **5 containers**: 3 large bowls and 2 small bowls.
 
 **The principle**: With a dry surface no heat goes into boiling water, so the beef browns instead of stewing first.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

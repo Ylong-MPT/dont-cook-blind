@@ -138,7 +138,7 @@
 
 **原理**：表面有水，锅里的热先去烧水，温度停在 100 °C 附近，肉就是灰的。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -264,7 +264,7 @@
 
 **原理**：焦香来自肉表面的蛋白质和糖在高温下的反应。肉上沾着酒，酒里有一点糖和酸，颜色来得更快，也更容易变苦。煎壳不会“锁住肉汁”，它给的是味道。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>
@@ -357,7 +357,7 @@
 
 **原理**：蘑菇约九成是水，热先去烧水，等它干了，才会变黄。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

@@ -116,7 +116,7 @@ Get out **7 containers**.
 
 **The principle**: Minced garlic is small and dry. Half an hour in the pot with the vegetables would burn it.
 
-[Principle: Cell rupture](../../principles/en/plant-cells.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -137,7 +137,7 @@ Get out **7 containers**.
 
 **The principle**: A slanted slice is wider, so more of it touches the pot, with more brown color and flavor.
 
-[Principle: Salt diffusion](../../principles/en/salt.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

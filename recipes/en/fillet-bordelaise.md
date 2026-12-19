@@ -123,7 +123,7 @@ Get out **4 containers**.
 
 **The principle**: Surface water has to boil off before the temperature can pass 100 °C and brown the meat. So dry it first.
 
-[Principle: Pan heat](../../principles/en/pan-heat.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 **The principle**: Keep the fillet thick. Heat takes longer to reach the middle, which gives the outside time to brown. Flattened, it overcooks at once.
 

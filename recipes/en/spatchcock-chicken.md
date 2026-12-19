@@ -114,7 +114,7 @@ Get out **4 containers**: 3 bowls and 1 plate.
 
 **The principle**: Smaller pieces put more surface on the pan, so they make more brown and more flavor in a little over ten minutes.
 
-[Principle: Salt diffusion](../../principles/en/salt.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>
@@ -135,7 +135,7 @@ Get out **4 containers**: 3 bowls and 1 plate.
 
 **The principle**: Small pieces of bone have more cut faces and surface, so more of them touch the pan and they brown more.
 
-[Principle: Salt diffusion](../../principles/en/salt.md)
+[Principle: Surface browning](../../principles/en/browning.md)
 
 </details>
 </details>

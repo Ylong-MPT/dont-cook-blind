@@ -249,7 +249,7 @@
 
 **原理**：土豆表面的水快干了，热才用来升温，边上变黄、变香。金黄就停，颜色深了会苦，还会产生更多丙烯酰胺。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

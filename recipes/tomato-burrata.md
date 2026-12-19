@@ -106,7 +106,7 @@
 
 **原理**：叠在一起，水汽跑不掉，就变成蒸了。铺开，每一个都能碰到热空气。
 
-[原理卡：锅的热量](../principles/pan-heat.md)
+[原理卡：表面褐变](../principles/browning.md)
 
 </details>
 </details>

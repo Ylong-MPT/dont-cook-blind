@@ -114,7 +114,7 @@ Get out **4 containers**.
 
 **The principle**: The aroma is sealed inside the peppercorn until you crack it. Coarse bits heat more slowly than powder, so they keep their aroma longer and don't burn as easily.
 
-[Principle: Surface browning](../../principles/en/browning.md)
+[Principle: Aroma release](../../principles/en/aroma.md)
 
 </details>
 </details>
