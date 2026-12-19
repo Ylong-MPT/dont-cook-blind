@@ -2,7 +2,7 @@
 
 Showcasing Puglia's artisanal cheesemaking heritage, whole cherry tomatoes are roasted with shallots until blistered and jammy, then tossed warm with sherry vinegar. Served alongside cool burrata that **spills creamy stracciatella when cut**, it layers warm sweet-tart juices, cool dairy, and pesto over crusty bread.
 
-> **Please note**: 10 minutes of work and 10 in the oven. Take the cheese out of the fridge 30 minutes ahead. The tomatoes are done when they are soft but not collapsed.
+> **Please note**: 10 minutes of work and 10 in the oven. Take the cheese out of the fridge 30 minutes ahead if you can, and mix the tomatoes and heat the oven meanwhile. The tomatoes are done when they are soft but not collapsed.
 
 ## Safety first
 

@@ -2,7 +2,7 @@
 
 First documented in François Massialot's 1691 French royal cookbook, this benchmark custard infuses heavy cream with vanilla bean, bakes gently in a water bath until silky, and chills thoroughly before a thin sugar layer is torched into **a shattering, bittersweet amber crust**.
 
-> **Please note**: About 30 minutes of work, 30–40 in the oven and at least 4 hours in the fridge, so bake it a day ahead if you can. Make the caramel just before eating. You can do it without a torch.
+> **Please note**: About 30 minutes of work and 30–40 in the oven. After baking it must chill for at least 4 hours, so bake it a day ahead if you can. Make the caramel just before eating. You can do it without a torch.
 
 ## Safety first
 

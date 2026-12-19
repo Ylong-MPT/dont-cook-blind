@@ -2,7 +2,7 @@
 
 A signature Shanghai noodle classic elevated with state-banquet precision, layering toasted scallion oil, vegetable-infused soy sauce, and crispy shredded dried scallops over chewy alkaline noodles. Shocked in cold water and briefly reheated to stay springy without clumping, **every strand is coated** in savory, aromatic depth without excess broth.
 
-> **Please note**: The soy sauce and the scallion oil can be made ahead. Boiling and dressing the noodles takes only minutes. The sauce is very salty, so start with a little, toss, taste and then add more.
+> **Please note**: The dried scallops must soak first, about 1 hour; make the soy sauce and the scallion oil while they soak. Both can also be made ahead, and on the day boiling and dressing the noodles takes only minutes. The sauce is very salty, so start with a little, toss, taste and then add more.
 
 ## Safety first
 

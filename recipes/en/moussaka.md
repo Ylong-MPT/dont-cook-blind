@@ -2,7 +2,7 @@
 
 Standardized in the 1920s by Greek culinary pioneer Nikolaos Tselementes, layers of roasted eggplant and a cinnamon-and-nutmeg-scented lamb and tomato ragù are crowned with a thick blanket of béchamel and breadcrumbs and **baked until golden**, uniting Mediterranean warmth with creamy richness.
 
-> **Please note**: It has many steps and takes about 2.5 hours, but none is hard, and you can spread it over two days. Go by the "You want" signals, not the clock.
+> **Please note**: It has many steps and takes about 2.5 hours, but none is hard, and you can spread it over two days. While the eggplant salts for 30 minutes, measure the spices and warm the milk. Go by the "You want" signals, not the clock.
 
 ## Safety first
 

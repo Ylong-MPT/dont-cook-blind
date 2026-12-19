@@ -2,7 +2,7 @@
 
 Representing the pinnacle of classic Bordeaux sauce-making, thick fillet steaks are gently seared to rosy medium-rare and sliced on the bias. Surrounded by a twice-reduced red wine and veal stock glaze topped with **melting bone marrow rounds**, it pairs lean tenderness with rich unctuousness.
 
-> **Please note**: Go by temperature and the "You want" signals, not the clock. You can leave out the marrow without changing the method.
+> **Please note**: If you use marrow, it must soak in cold water for at least 4 hours, or overnight; you can also leave it out without changing the method. Go by temperature and the "You want" signals, not the clock.
 
 ## Safety first
 

@@ -2,7 +2,7 @@
 
 Hailing from northeastern Thailand's Isan region, this world-famous pounded salad keeps ice-water-chilled green papaya shreds **intensely crisp** alongside bruised long beans and cherry tomatoes. Omitting dried shrimp, garlic, chilies, palm sugar, fish sauce, and fresh lime create a punchy sweet-sour-spicy balance.
 
-> **Please note**: No cooking, about 30 minutes. Soak the papaya in ice water, then dry it well, and eat the salad as soon as it is mixed. Taste as you go for sour, sweet, salty and hot.
+> **Please note**: No cooking, about 30 minutes. The papaya must soak in ice water and then be dried well; cut the palm sugar and squeeze the limes while it soaks. Eat the salad as soon as it is mixed. Taste as you go for sour, sweet, salty and hot.
 
 ## Safety first
 

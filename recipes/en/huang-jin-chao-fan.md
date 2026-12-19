@@ -2,7 +2,7 @@
 
 Often linked to the Sui-dynasty dish "shattered gold" and revered across Cantonese kitchens as the ultimate benchmark of wok mastery, this classic separates egg yolks from whites. Warmed leftover rice is coated thoroughly in pure yolks before being gently pan-fried in low-heat oil until each grain turns **golden, bouncy, and separate**, finished with fluffy white egg curds, blanched carrots, and sweet peas.
 
-> **Please note**: This fried rice is slow. Don't start with high heat and fast tossing. Use rice cooked yesterday and kept in the fridge, never rice that stood out overnight.
+> **Please note**: Rice cooked yesterday and kept in the fridge is best; if you have none, cook it fresh with a tenth less water and spread it out until the surface is dry. Never use rice that stood out overnight. This fried rice is slow. Don't start with high heat and fast tossing.
 
 ## Safety first
 

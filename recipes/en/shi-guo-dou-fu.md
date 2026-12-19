@@ -2,7 +2,7 @@
 
 Combining traditional steaming and braising with the heat retention of a sizzling stone pot, firm tofu is steamed in chicken stock until honeycombed with tiny holes, then braised with soybean paste and dried shrimp. Still bubbling at the table, each springy piece **releases piping-hot, savory broth as you bite**.
 
-> **Please note**: Soy sauce, soybean paste and stock are all salty, so start with less. Go by the "You want" signals, not the clock.
+> **Please note**: The tofu steams for 2 hours first; if you are short of time, 1 hour still helps. Soak the dried shrimp and cut the aromatics while it steams. Soy sauce, soybean paste and stock are all salty, so start with less. Go by the "You want" signals, not the clock.
 
 ## Safety first
 

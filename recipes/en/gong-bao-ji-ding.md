@@ -2,7 +2,7 @@
 
 Originated in the private kitchen of Qing-era Sichuan Governor Ding Baozhen, this iconic Sichuan stir-fry defines the classic "lychee" flavor profile. Tender, bouncy diced chicken thighs are wok-tossed with crunchy peanuts and toasted chilies in **a glossy, smoky-sweet-sour glaze** that coats without heaviness.
 
-> **Please note**: Amounts marked ≈ are approximate. Pans, heat and ingredients vary, and so will your timing. Go by the "You want" signals, not the clock.
+> **Please note**: Once the chicken is marinating, give it 15 minutes if you can, and mix the sauce and get the peanuts ready meanwhile. Amounts marked ≈ are approximate. Pans, heat and ingredients vary, and so will your timing. Go by the "You want" signals, not the clock.
 
 ## Safety first
 

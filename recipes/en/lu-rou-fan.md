@@ -2,7 +2,7 @@
 
 Originally crafted in Taiwan as hearty nourishment for laborers, this iconic rice bowl turns hand-cut, skin-on pork belly strips and golden fried shallots into a sticky, amber collagen glaze. Rich with five-spice and rock sugar, the savory-sweet ragù **clings to every grain of steamed rice**.
 
-> **Please note**: It takes about 1.5 hours, including 50 minutes of simmering that needs little attention. Go by the "You want" signals, not the clock.
+> **Please note**: The shiitake must be soaked soft first, which takes 2–3 hours, or overnight in the fridge. After that it takes about 1.5 hours, including 50 minutes of simmering that needs little attention. Go by the "You want" signals, not the clock.
 
 ## Safety first
 

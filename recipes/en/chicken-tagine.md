@@ -2,7 +2,7 @@
 
 Morocco's most celebrated comfort stew unites warm Saharan spices with bright Mediterranean aromatics. Browned boneless chicken thighs simmer gently with saffron water, cumin, turmeric, green olives, and traditional fermented preserved lemon peel—yielding **tender, juicy chicken in a fragrant broth** balanced between tangy, salty, and mildly sweet notes.
 
-> **Please note**: About 1 hour, mostly waiting. Preserved lemon and olives are both very salty, so go easy on salt and taste at the end. An ordinary pot works; you don't need a tagine.
+> **Please note**: About 1 hour, mostly waiting. While the saffron soaks for 10 minutes, prepare the lemon and cut the onion and garlic. Preserved lemon and olives are both very salty, so go easy on salt and taste at the end. An ordinary pot works; you don't need a tagine.
 
 ## Safety first
 

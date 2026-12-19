@@ -2,7 +2,7 @@
 
 A refined Cantonese claypot classic built on clarity rather than heavy sauces or bitter herbal blends. Skin-on chicken is gently salted to remove gamey notes, beaten in a circular motion to tenderize and lock in moisture, then poached by residual heat once aged Huadiao rice wine goes into the pot. The result is a clear, subtly sweet golden broth with **a clean wine aroma that rises as the lid comes off**, springy skin, and silky, tender meat.
 
-> **Please note**: About 1 hour 15 minutes in total, with only about 20 minutes of work. The rest is soaking, marinating and resting. The wine goes in at the very end, so the broth contains alcohol. The chicken cooks after the heat is off, and pots differ a lot, so go by the "You want" signals.
+> **Please note**: About 1 hour 15 minutes in total, with only about 20 minutes of work. The rest is soaking, marinating and resting; slice the ginger and measure the wine while the chicken marinates. The wine goes in at the very end, so the broth contains alcohol. The chicken cooks after the heat is off, and pots differ a lot, so go by the "You want" signals.
 
 ## Safety first
 

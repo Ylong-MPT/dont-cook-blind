@@ -2,7 +2,7 @@
 
 A twentieth-century Australian and New Zealand culinary icon, a sturdy shortcrust pastry base holds a cooled, deeply savory minced-beef gravy enriched with Worcestershire sauce and Vegemite, crowned with flaky puff pastry baked golden—contrasting **crisp, buttery layers against piping-hot filling**.
 
-> **Please note**: About 1 hour 45 minutes, including about 40 for cooling the filling. The filling must be cold before it goes in the pastry. You can make it a day ahead.
+> **Please note**: About 1 hour 45 minutes. The filling must be cold before it goes in the pastry; it takes about 40 minutes to cool, and that is when you take the pastry out to soften. To save time on the day, make the filling a day ahead.
 
 ## Safety first
 

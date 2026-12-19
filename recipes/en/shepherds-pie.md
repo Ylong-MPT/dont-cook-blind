@@ -2,7 +2,7 @@
 
 Born in late eighteenth-century British and Irish rural kitchens, savory minced lamb simmered with carrots, shallots, Worcestershire sauce, and stock is topped with butter-and-egg-yolk mashed potatoes scored with a fork and baked until **the ridges turn crisp over piping-hot gravy**.
 
-> **Please note**: It takes about 2.5 hours, including an hour when the potatoes bake on their own, and the filling can be made the day before. Go by the "You want" signals, not the clock.
+> **Please note**: It takes about 2.5 hours. The potatoes bake on their own for an hour; make the filling meanwhile. The filling must chill for 1–2 hours until firm, or 20–30 minutes in the freezer if you are short of time; it can also be made the day before. Go by the "You want" signals, not the clock.
 
 ## Safety first
 

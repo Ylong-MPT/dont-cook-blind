@@ -2,7 +2,7 @@
 
 A beloved northern Chinese comfort staple that elevates humble pantry ingredients through rendered pork fat and timing. Chewy sweet-potato glass noodles absorb savory soy and aromatics alongside hand-torn green cabbage kept crisp-tender, balancing **slippery noodles with sweet crunch** and zero excess liquid.
 
-> **Please note**: Soy sauces differ in saltiness, so adjust to taste. Go by the "You want" signals, not the clock.
+> **Please note**: The glass noodles must soak through first, about 30 minutes for thin ones and over an hour for thick ones; cut the cabbage and pork while they soak. Soy sauces differ in saltiness, so adjust to taste. Go by the "You want" signals, not the clock.
 
 ## Safety first
 
