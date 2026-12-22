@@ -866,15 +866,6 @@ function crumbs(...steps) {
   return el('div', 'crumbs', ...steps.flatMap(([name, click]) => [step('', click, name), '›']), el('b', '', last[0]));
 }
 
-// 地图上写地名，不写“某某菜”；没列的用目录里的名字
-const SHORT = {
-  cn: {zh: '中餐', en: 'China'}, jp: {zh: '日本', en: 'Japan'}, kr: {zh: '韩国', en: 'Korea'}, th: {zh: '泰国', en: 'Thailand'}, vn: {zh: '越南', en: 'Vietnam'},
-  sea: {zh: '东南亚其他地方', en: 'the rest of Southeast Asia'}, in: {zh: '印度', en: 'India'}, me: {zh: '土耳其和中东', en: 'Turkey and the Middle East'},
-  it: {zh: '意大利', en: 'Italy'}, fr: {zh: '法国', en: 'France'}, es: {zh: '西班牙', en: 'Spain'}, gr: {zh: '希腊', en: 'Greece'}, de: {zh: '德国', en: 'Germany'}, uk: {zh: '英国', en: 'UK'}, ee: {zh: '东欧', en: 'Eastern Europe'},
-  us: {zh: '美国', en: 'USA'}, mx: {zh: '墨西哥', en: 'Mexico'}, caribbean: {zh: '加勒比', en: 'the Caribbean'}, pe: {zh: '秘鲁', en: 'Peru'}, br: {zh: '巴西', en: 'Brazil'}, ar: {zh: '阿根廷', en: 'Argentina'},
-  ma: {zh: '北非', en: 'North Africa'}, et: {zh: '埃塞俄比亚', en: 'Ethiopia'}, wa: {zh: '西非', en: 'West Africa'}, au: {zh: '澳大利亚和新西兰', en: 'Australia and NZ'},
-};
-
 // 口感的方块：底色和一笔画的图案
 const TILES = {
   crisp: ['#a8551b', '<path d="M8 70l14-22 12 14 14-30 13 24 12-16 19 30M14 92l12-14 14 12 16-16 14 14 20-10"/>'],
@@ -887,9 +878,9 @@ const TILES = {
   loose: ['#866010', '<path d="M20 26l8-8M50 20l10 4M80 28l-6 10M26 52l10 4M56 46l-6 10M82 58l-10 4M18 82l8-8M46 78l10 4M78 84l-6-9"/>'],
 };
 
-// 点阵地图：世界 → 大洲 → 国家（有菜系的再进一层）。地名是真按钮，点那块地也一样
+// 点阵地图：世界 → 大洲 → 各地的菜（中餐再分菜系）。分的是菜，不是国界。名字是真按钮，点那块地也一样
 function atlas(out, cfg, cat, dishes) {
-  const name = p => (SHORT[p.id] || p)[lang].split(/（| \(/)[0];
+  const name = p => p[lang].split(/（| \(/)[0];
   const under = p => [p, ...(p.cuisines || []), ...(p.countries || []).flatMap(c => [c, ...(c.cuisines || [])])].map(x => x.id);
   const got = p => dishes.filter(([, d]) => under(p).includes(d.cuisine)).map(([s]) => s);
   const region = cat.regions.find(r => r.id === spot[0]);
