@@ -16,7 +16,7 @@ LANG = {
     'zh': {'dir': '', 'name': '中文', 'cards': '原理卡', 'used': '适用于', 'why': '原理', 'here': '在这道菜里', 'others': '别的菜里', 'method': '做法', 'ref': '备查',
            'risk': '容易翻车', 'risks': '哪里容易翻车', 'at': {'备料': '备料', '做法': '做法'}, 'notes': '注意事项', 'sep': '、',
            'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '两个版本',
-           'home': '目录', 'find': '搜菜名，中文、英文、拼音都行', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'textureHint': '想吃哪种口感，就点开哪一类。一道菜可以同时在几类里。', 'empty': '还没有菜：', 'count': '%s 道',
+           'home': '目录', 'find': '搜菜名，中文、英文、拼音都行', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'legend': '🕒 越多，备菜越久（估的）。🌶️ 会辣。', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '想吃哪种口感，就点开哪一类。一道菜可以同时在几类里。', 'empty': '还没有菜：', 'count': '%s 道',
            'cuisineHint': '还没买菜？先选想吃的，再看要买什么。',
            'foodHint': '冰箱里有什么就点什么，可以点多个。点了肉，下面还能选部位，小字是适合的做法。灰色的还没有对应的菜。',
            'mains': '肉、菜和主食', 'pantry': '小料和调料', 'pantryHint': '家里有的都点上，点过的会记住。每道菜下面会写还差哪些。', 'results': '能做的菜',
@@ -38,7 +38,7 @@ LANG = {
     'en': {'dir': 'en/', 'name': 'English', 'cards': 'Principle cards', 'used': 'Used in', 'why': 'The principle', 'here': 'In this dish', 'others': 'In other dishes', 'method': 'Method', 'ref': 'Reference',
            'risk': 'Easy to get wrong', 'risks': 'Where it goes wrong', 'at': {'Prep': 'prep', 'Method': 'method'}, 'notes': 'Kitchen notes', 'sep': ', ',
            'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Two versions',
-           'home': 'Menu', 'find': 'Search dishes by name', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'textureHint': 'Open the texture you feel like. A dish can sit in more than one.', 'empty': 'No dishes yet: ', 'count': '%s',
+           'home': 'Menu', 'find': 'Search dishes by name', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'legend': 'More 🕒 = longer prep (estimated). 🌶️ = spicy.', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'Open the texture you feel like. A dish can sit in more than one.', 'empty': 'No dishes yet: ', 'count': '%s',
            'cuisineHint': "Haven't shopped yet? Pick a dish first, then see what to buy.",
            'foodHint': 'Tap what is in your fridge. You can pick several. After picking a meat, you can choose the cut; the small print says what it suits. Gray ones have no dishes yet.',
            'mains': 'Meat, vegetables and staples', 'pantry': 'Aromatics and seasonings', 'pantryHint': 'Tap everything you have at home. Your picks are remembered. Each dish then lists what is missing.', 'results': 'What you can cook',
@@ -377,6 +377,9 @@ def build():
     for name, d in catalog['dishes'].items():
         if not d.get('texture') or set(d['texture']) - feels:
             raise SystemExit(f'recipes/catalog.json 里 {name} 的口感没写或不对 / missing or unknown texture: {d.get("texture")}')
+    for name, d in catalog['dishes'].items():
+        if d.get('prep') not in (5, 15, 30, 60) or not isinstance(d.get('spicy'), bool):
+            raise SystemExit(f'recipes/catalog.json 里 {name} 的 prep（5、15、30、60）或 spicy（true、false）没写或不对 / missing or wrong prep or spicy')
     items = {i['id']: {p['id'] for part in i.get('parts', []) for p in part['items']} for g in catalog['ingredients'] for i in g['items']}
     for name, d in catalog['dishes'].items():
         wrong = [i for i in d['ingredients'] if i not in items or (items[i] and not d.get('parts', {}).get(i))]
@@ -424,7 +427,7 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 .chip.on{color:#fff;background:#a33c12;border-color:#a33c12}
 .hint{color:#666;font-size:15px}.find{display:block;box-sizing:border-box;width:100%;font:inherit;font-size:16px;padding:9px 12px;margin:0 0 12px;border:1px solid #eadfd5;border-radius:10px;background:#fff}#menu h3{font-size:16px;margin:20px 0 6px}
 .dish{display:block;border:1px solid #ddd;border-radius:8px;padding:11px 14px;margin:8px 0;text-decoration:none}.dish small{display:block;color:#666}
-.face{display:flex;gap:12px;align-items:flex-start}.name{flex:0 0 30%;max-width:130px;line-height:1.4}.name b{color:#a33c12;overflow-wrap:break-word}.name small{font-size:12px;line-height:1.4;margin-top:3px}.intro{flex:1;min-width:0;color:#444;font-size:14px;line-height:1.65}.intro b{color:#222}.note{margin-top:8px;font-size:13px;line-height:1.5}
+.face{display:flex;gap:12px;align-items:flex-start}.name{flex:0 0 30%;max-width:130px;line-height:1.4}.name b{color:#a33c12;overflow-wrap:break-word}.name small{font-size:12px;line-height:1.4;margin-top:3px}.name .tags{font-size:11px;letter-spacing:-1px;white-space:nowrap}.legend{font-size:13px}.intro{flex:1;min-width:0;color:#444;font-size:14px;line-height:1.65}.intro b{color:#222}.note{margin-top:8px;font-size:13px;line-height:1.5}
 .chip small{display:block;color:#777;font-size:13px;line-height:1.4}.chip.on small{color:#fff}.parts .place{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.parts{margin:10px 0 0;padding:10px 12px;border-left:3px solid #a33c12;background:#faf6f1;border-radius:4px}.parts p{margin:0 0 8px}.chip:disabled,.chip.none:not(.on){color:#999;background:#f5f5f5;border-color:#eee}
 .place>summary small{margin-left:10px;color:#666}.place[open]:has(>.chips)>summary small{display:none}.place .dish{background:none;border:0;border-top:1px solid #eadfd5;border-radius:0;margin:0;padding:12px 0}.place .place{padding:0 10px}.place h3{margin:12px 0 4px!important}
 select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;border-radius:8px;padding:5px 10px}
@@ -758,7 +761,12 @@ function dishFace(slug) {
   const extra = (title.match(/[（(](.+?)[）)]/) || [])[1] || title.slice(name.length).replace(/^, /, '');
   const text = el('span', 'intro');
   text.innerHTML = intro;
-  return el('span', 'face', el('span', 'name', el('b', '', name), el('small', '', extra.split('，').pop())), text);
+  // 备菜时长只用几个小钟表表示，不写分钟；辣只分辣和不辣
+  const {prep, spicy} = DATA.catalog.dishes[slug], cfg = DATA.lang[lang], n = [5, 15, 30, 60].indexOf(prep) + 1;
+  const tags = el('small', 'tags', '🕒'.repeat(n) + (spicy ? ' 🌶️' : ''));
+  tags.setAttribute('role', 'img');
+  tags.setAttribute('aria-label', cfg.prepIs.replace('%s', n) + (spicy ? cfg.sep + cfg.spicyIs : ''));
+  return el('span', 'face', el('span', 'name', el('b', '', name), el('small', '', extra.split('，').pop()), tags), text);
 }
 
 function dishLink(slug, note) {
@@ -921,6 +929,7 @@ function menu() {
     }));
     else out.push(el('p', 'hint', [...picked].some(i => !spiceIds.has(i)) ? cfg.noDish : anySpice ? cfg.pickMain : cfg.none));
   }
+  out.splice(1, 0, el('p', 'hint legend', cfg.legend));
   const extra = el('a', 'dish extra', el('b', '', cfg.course), el('small', '', cfg.courseNote));
   extra.href = `#${lang}-course`;
   $('#menu').replaceChildren(el('h1', '', "Don't Cook Blind"), ...out, ...(tab === 'find' ? [] : [extra]));

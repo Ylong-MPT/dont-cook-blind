@@ -4,6 +4,8 @@ A refined Cantonese claypot classic built on clarity rather than heavy sauces or
 
 > **Please note**: About 1 hour 15 minutes in total, with only about 20 minutes of work. The rest is soaking, marinating and resting; slice the ginger and measure the wine while the chicken marinates. The wine goes in at the very end, so the broth contains alcohol. The chicken cooks after the heat is off, and pots differ a lot, so go by the "You want" signals.
 
+> **The finished dish**: This is a pot of soup, not a thick sauce. The chicken sits mostly under the broth, which is pale gold and slightly cloudy, with a few drops of fat on top.
+
 ## Safety first
 
 - **Don't rinse raw chicken under the tap**: the water spreads bacteria. Here it soaks in a bowl. Pour the water out close to the sink, then wash the sink with dish soap.

@@ -4,6 +4,8 @@ Born from nineteenth-century Cantonese-Peruvian "Chifa" culinary fusion, high-he
 
 > **Please note**: About 25 minutes of prep, then only 5–8 minutes of cooking, so cut and measure everything first. Always sear the beef in batches. It makes a lot of fumes, so open a window.
 
+> **The finished dish**: Almost no sauce, only a thin layer clinging to the beef and vegetables. The beef is in large, deep brown pieces, and the onion and tomato are whole wedges that have not broken down.
+
 ## Safety first
 
 - **Don't let the pan catch fire as restaurants do**: at home it can set the hood or cupboards alight, and the dish is just as good without it.
@@ -135,6 +137,7 @@ Get out **7 containers** and line them up in cooking order.
 
 - **What it is for**: a tender bite.
 - Find the lines in the meat and cut at right angles to them. On skirt the lines run across the strip, so cut it into sections first, turn them 90 degrees and slice.
+- If you bought ready-cut thin strips, don't cut them again; set the thinnest ones aside and sear them in the last batch.
 - Pat dry and divide into two portions. No salt yet.
 
 **You want**: The cut side shows small dots, not long lines.
@@ -215,6 +218,8 @@ Use scallions or parsley.
 
 **You want**: Deep brown on one side, still pink inside, no water in the pan.
 
+**Easy to get wrong**: The beef is tough. The strips were thinner than 1 cm, or stayed in until white all over, and they get heated once more at the end. Give thin strips only ≈ 15–20 seconds a side and take them out when one side is deep brown and the middle is still red.
+
 **Easy to get wrong**: The beef leaks water and goes gray. Too much went in and the pan cooled. Cook two batches. If it has already happened, take the beef out, boil the water off on high heat, then carry on.
 
 <details>
@@ -254,10 +259,10 @@ Use scallions or parsley.
 </details>
 
 <details>
-<summary><b>3. Scallions, chili, tomatoes, then ginger and garlic</b>: 1–2 minutes, ginger and garlic only 15 seconds</summary>
+<summary><b>3. Scallions, chili, tomatoes, then ginger and garlic</b>: 1–2 minutes, tomatoes not pressed or cooked to juice, ginger and garlic only 15 seconds</summary>
 
 - Add the scallions and chili and toss a few times.
-- Add the tomatoes, spread them out and leave them for about 30 seconds.
+- Add the tomatoes, spread them out and leave them for about 30 seconds. Don't press them or wait for juice.
 - Add the ginger and garlic and stir for 15 seconds.
 
 **You want**: The tomatoes are soft at the edges but still wedges, and you smell garlic.
@@ -341,6 +346,8 @@ These groupings come from cooking experience and have not been verified.
 **Differences from the video**
 - The video lets the pan flame under a professional hood and says this isn't needed at home. Here it says not to do it.
 - The video deep-fries the potatoes; here frozen fries are baked.
+
+**Result when cooked**: ceramic hob, non-stick pan. The onion had brown spots and stayed crisp, the bell pepper was just cooked, and the seasoning was right. The beef was a little tough: ready-cut thin strips of uneven width, seared until white. The tomatoes were pressed until they gave juice, so the dish was wetter than intended. With less vinegar and soy sauce, the beef carried less flavor.
 
 **Notes**: the video states half an onion, 1 ají amarillo, a small piece of ginger, 1 tablespoon of vinegar and 1 tablespoon plus 1 teaspoon of soy sauce. The beef, tomatoes, scallions and garlic are estimated from the picture. The salt, the fries and their time, replacements for the chili, and the methods for non-stick pans and kitchens without a hood come from cooking experience and have not been verified. The 15 seconds for ginger and garlic are from the video. That cutting across the grain makes meat more tender is common knowledge.
 

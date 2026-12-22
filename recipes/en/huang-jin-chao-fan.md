@@ -4,6 +4,8 @@ Often linked to the Sui-dynasty dish "shattered gold" and revered across Cantone
 
 > **Please note**: Rice cooked yesterday and kept in the fridge is best; if you have none, cook it fresh with a tenth less water and spread it out until the surface is dry. Never use rice that stood out overnight. This fried rice is slow. Don't start with high heat and fast tossing.
 
+> **The finished dish**: The rice is dry and loose, grain by grain, and every grain is yellow. No lumps, no water on the plate and no pool of oil.
+
 ## Safety first
 
 - **Store cooked rice properly**: spread it out to cool, get it into the fridge within 1 hour and eat it within 24 hours. Rice that stood out for long isn't safe even when reheated, so throw it away.

@@ -4,6 +4,8 @@ A deceptively demanding vegetable classic from northern Chinese kitchens that te
 
 > **Please note**: This version is mildly sweet and sour, so add more vinegar and sugar if you like. Go by the "You want" signals, not the clock.
 
+> **The finished dish**: The cabbage ribs are half see-through and still hold their shape, not collapsed into a heap. Each piece has a thin, shiny coat of sauce, and there is almost no liquid on the plate.
+
 ## Safety first
 
 - **Water makes hot oil spit**: spin the cabbage dry, and push it in from the edge instead of dropping it from above.
