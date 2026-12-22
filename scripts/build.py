@@ -18,15 +18,15 @@ LANG = {
     'zh': {'dir': '', 'name': '中文', 'cards': '原理卡', 'used': '适用于', 'why': '原理', 'here': '在这道菜里', 'others': '别的菜里', 'method': '做法', 'ref': '备查',
            'risk': '容易翻车', 'risks': '哪里容易翻车', 'at': {'备料': '备料', '做法': '做法'}, 'notes': '注意事项', 'sep': '、',
            'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '两个版本',
-           'home': '目录', 'find': '搜菜名，中文、英文、拼音都行', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'legend': '🕒 越多，备菜越久（估的）。🌶️ 会辣。', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '今天想吃什么口感？', 'empty': '还没有菜：', 'count': '%s 道',
-           'cuisineHint': '点地图，看那里的菜。', 'world': '世界',
-           'foodHint': '冰箱里有什么就点什么，可以点多个。点了肉，下面还能选部位，小字是适合的做法。灰色的还没有对应的菜。',
-           'mains': '肉、菜和主食', 'pantry': '小料和调料', 'pantryHint': '家里有的都点上，点过的会记住。每道菜下面会写还差哪些。', 'results': '能做的菜',
-           'season': '调料：', 'seasonNeed': '调料还差：', 'seasonSkip': '可省：', 'seasonAll': '调料齐了', 'pickMain': '调料记下了。再点一样肉、菜或主食，看看能做什么。',
-           'have': '已有：', 'need': '还要：', 'all': '主料都有了', 'none': '点一个材料，看看能做什么。', 'noDish': '这些材料还没有对应的菜，以后慢慢加。',
-           'part': '%s：哪一种？不确定就不选',
-           'course': '自己配一套 Course', 'courseNote': '单道菜做熟了，再来玩这个：挑四道或六道，连成一套。',
-           'courseHint': '点一格，挑一道菜。点选好的菜，可以看做法、换掉或调顺序。', 'courseSize': '%s 道', 'courseCount': '选了 %s 道，还差 %s 道',
+           'home': '目录', 'find': '搜索菜名', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '今天想吃什么口感？', 'count': '%s 道',
+           'cuisineHint': '今天想吃哪里的菜？', 'world': '世界',
+           'foodHint': '今天想做什么？',
+           'mains': '肉、菜和主食', 'pantry': '小料和调料', 'results': '能做的菜',
+           'season': '调料：', 'seasonNeed': '调料还差：', 'seasonSkip': '可省：', 'seasonAll': '调料齐了',
+           'have': '已有：', 'need': '还要：', 'all': '主料都有了', 'noDish': '这些材料还没有对应的菜，以后慢慢加。',
+           'part': '%s：哪一种？',
+           'course': '自己配一套 Course',
+           'courseSize': '%s 道',
            'courseDone': '选好了，这就是你的 course', 'courseEmpty': '点这里选', 'courseType': '换成别的类型', 
            'courseNone': '这一类还没有菜，先拿别的顶上：', 'courseUsed': '已经是第 %s 道',
            'courseChange': '换一道', 'courseUp': '往前', 'courseDown': '往后', 'courseRemove': '去掉', 'courseClear': '全部重选', 'courseCopy': '复制菜单', 'courseOpen': '看做法',
@@ -40,15 +40,15 @@ LANG = {
     'en': {'dir': 'en/', 'name': 'English', 'cards': 'Principle cards', 'used': 'Used in', 'why': 'The principle', 'here': 'In this dish', 'others': 'In other dishes', 'method': 'Method', 'ref': 'Reference',
            'risk': 'Easy to get wrong', 'risks': 'Where it goes wrong', 'at': {'Prep': 'prep', 'Method': 'method'}, 'notes': 'Kitchen notes', 'sep': ', ',
            'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Two versions',
-           'home': 'Menu', 'find': 'Search dishes by name', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'legend': 'More 🕒 = longer prep (estimated). 🌶️ = spicy.', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'What do you feel like eating?', 'empty': 'No dishes yet: ', 'count': '%s',
-           'cuisineHint': 'Tap the map to see dishes from there.', 'world': 'World',
-           'foodHint': 'Tap what is in your fridge. You can pick several. After picking a meat, you can choose the cut; the small print says what it suits. Gray ones have no dishes yet.',
-           'mains': 'Meat, vegetables and staples', 'pantry': 'Aromatics and seasonings', 'pantryHint': 'Tap everything you have at home. Your picks are remembered. Each dish then lists what is missing.', 'results': 'What you can cook',
-           'season': 'Seasonings: ', 'seasonNeed': 'Seasonings missing: ', 'seasonSkip': 'optional: ', 'seasonAll': 'You have all the seasonings', 'pickMain': 'Seasonings saved. Now tap a meat, vegetable or staple to see what you can cook.',
-           'have': 'You have: ', 'need': 'You still need: ', 'all': 'You have all the main ingredients', 'none': 'Tap an ingredient to see what you can cook.', 'noDish': 'No dishes use these yet.',
-           'part': '%s: which kind? Skip it if you are not sure',
-           'course': 'Build your own course', 'courseNote': 'An extra for when single dishes feel easy: pick four or six and link them into one menu.',
-           'courseHint': 'Tap a slot to pick a dish. Tap a picked dish to see the recipe, change it or move it.', 'courseSize': '%s dishes', 'courseCount': '%s picked, %s to go',
+           'home': 'Menu', 'find': 'Search dishes', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'What texture do you feel like today?', 'count': '%s',
+           'cuisineHint': 'Where should dinner come from today?', 'world': 'World',
+           'foodHint': 'What do you want to cook today?',
+           'mains': 'Meat, vegetables and staples', 'pantry': 'Aromatics and seasonings', 'results': 'What you can cook',
+           'season': 'Seasonings: ', 'seasonNeed': 'Seasonings missing: ', 'seasonSkip': 'optional: ', 'seasonAll': 'You have all the seasonings',
+           'have': 'You have: ', 'need': 'You still need: ', 'all': 'You have all the main ingredients', 'noDish': 'No dishes use these yet.',
+           'part': '%s: which kind?',
+           'course': 'Build your own course',
+           'courseSize': '%s dishes',
            'courseDone': 'Done. This is your course', 'courseEmpty': 'Tap to pick', 'courseType': 'Pick another kind', 
            'courseNone': 'No dishes of this kind yet. Use something else for now:', 'courseUsed': 'Already number %s',
            'courseChange': 'Change', 'courseUp': 'Earlier', 'courseDown': 'Later', 'courseRemove': 'Remove', 'courseClear': 'Start over', 'courseCopy': 'Copy the menu', 'courseOpen': 'See the recipe',
@@ -427,7 +427,7 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 #bar button{flex:1;max-width:130px;display:flex;flex-direction:column;align-items:center;padding:6px 0 3px;border:0;border-radius:18px;background:none;color:#777;font-size:11px;line-height:1.4}#bar button.on{color:#a33c12;background:#f6eee8}
 #bar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .chip.on{color:#fff;background:#a33c12;border-color:#a33c12}
-.hint{color:#666;font-size:15px}.find{display:block;box-sizing:border-box;width:100%;font:inherit;font-size:16px;padding:9px 12px;margin:0 0 12px;border:1px solid #eadfd5;border-radius:10px;background:#fff}#menu h3{font-size:16px;margin:20px 0 6px}
+.hint{color:#666;font-size:15px}.tabs{display:flex;gap:8px;margin:8px 0 16px}.tabs .on{color:#fff;background:#a33c12}.find{display:block;box-sizing:border-box;width:100%;font:inherit;font-size:16px;padding:12px 14px 12px 44px;margin:8px 0 12px;border:0;border-radius:14px;-webkit-appearance:none;appearance:none;background:#f3efeb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23776a60' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") 12px 50%/22px no-repeat}.find::placeholder{color:#776a60;opacity:1}#menu h3{font-size:16px;margin:20px 0 6px}
 .dish{display:block;border:1px solid #ddd;border-radius:8px;padding:11px 14px;margin:8px 0;text-decoration:none}.dish small{display:block;color:#666}
 .face{display:flex;gap:12px;align-items:flex-start}.name{flex:0 0 30%;max-width:130px;line-height:1.4}.name b{color:#a33c12;overflow-wrap:break-word}.name small{font-size:12px;line-height:1.4;margin-top:3px}.name .tags{font-size:11px;letter-spacing:-1px;white-space:nowrap}.legend{font-size:13px}.intro{flex:1;min-width:0;color:#444;font-size:14px;line-height:1.65}.intro b{color:#222}.note{margin-top:8px;font-size:13px;line-height:1.5}
 .chip small{display:block;color:#777;font-size:13px;line-height:1.4}.chip.on small{color:#fff}.parts .place{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.parts{margin:10px 0 0;padding:10px 12px;border-left:3px solid #a33c12;background:#faf6f1;border-radius:4px}.parts p{margin:0 0 8px}.chip:disabled,.chip.none:not(.on){color:#999;background:#f5f5f5;border-color:#eee}
@@ -438,7 +438,7 @@ select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #ea
 .map{position:relative;margin:10px auto 6px}.map svg{display:block;width:100%;height:auto}.map path{fill:none;stroke-linecap:round;stroke:#e9e2db;stroke-width:.78}
 .map .hit{stroke:transparent;stroke-width:1.1;cursor:pointer}.map .soon{stroke:#d8cbc0}.map .has{stroke:#d08a68}.map .now{stroke:#a33c12}
 .pin{position:absolute;transform:translate(-50%,-50%);display:flex;gap:5px;padding:4px 9px;border:0;border-radius:14px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.4;white-space:nowrap;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-8px -4px}.pin small{color:#a33c12;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
-.list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}.list .legend{margin:0 0 10px}
+.list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
 .tile{position:relative;overflow:hidden;aspect-ratio:1/.86;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14px;border:0;border-radius:18px;color:#fff}.tile b{position:relative;font-size:19px;line-height:1.3}.tile small{position:relative;margin-top:2px;font-size:14px}
 .tile svg{position:absolute;right:-6px;bottom:-6px;width:72%;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.3}
@@ -849,11 +849,11 @@ function find() {
   finder.list.replaceChildren(...(hits.length ? [listOf('', hits)] : q ? [el('p', 'hint', DATA.lang[lang].noHit)] : []));
 }
 
-// 一组菜：标题、图例、菜名。地图、口感和搜索共用
+// 一组菜：标题和菜名。地图、口感和搜索共用
 function listOf(title, slugs) {
   const cfg = DATA.lang[lang];
   return el('div', 'list', ...(title ? [el('h2', '', title, el('small', '', cfg.count.replace('%s', slugs.length)))] : []),
-    el('p', 'hint legend', cfg.legend), ...slugs.map(s => dishLink(s)));
+    ...slugs.map(s => dishLink(s)));
 }
 function step(cls, click, ...kids) {
   const b = el('button', cls, ...kids);
@@ -919,9 +919,7 @@ function atlas(out, cfg, cat, dishes) {
   box.append(...pins);
   out.push(box);
   if (chips.length) out.push(el('div', 'chips', ...chips));
-  const none = kids.filter(p => !got(p).length).map(name);
   if (now) out.push(listOf(name(now), got(now)));
-  else if (none.length) out.push(el('p', 'hint', cfg.empty + none.join(cfg.sep)));
 }
 
 function menu() {
@@ -968,7 +966,7 @@ function menu() {
       // 收起来也看得见选了什么
       out.push(group(g.en, g[lang], g.items.filter(i => picked.has(i.id)).map(i => i[lang]).join(cfg.sep), ...kids));
     });
-    out.push(el('h3', '', cfg.pantry), el('p', 'hint', cfg.pantryHint));
+    out.push(el('h3', '', cfg.pantry));
     cat.seasonings.forEach(g => {
       g.items.forEach(i => { names[i.id] = i[lang].split(/（| \(/)[0] });
       const mine = g.items.filter(i => picked.has(i.id)).map(i => names[i.id]);
@@ -998,16 +996,17 @@ function menu() {
     });
     const hits = dishes.map(([s, d]) => [s, d, d.ingredients.filter(i => has(d, i)), d.ingredients.filter(i => !has(d, i))])
       .filter(h => h[2].length).sort((a, b) => a[3].length - b[3].length || (anySpice ? must(a[1]).length - must(b[1]).length : 0));
-    out.push(el('h3', '', cfg.results));
-    if (hits.length) out.push(el('p', 'hint legend', cfg.legend), ...hits.map(([s, d, have, need]) => {
+    // 还没点主料就什么都不写
+    if ([...picked].some(i => !spiceIds.has(i))) out.push(el('h3', '', cfg.results));
+    if (hits.length) out.push(...hits.map(([s, d, have, need]) => {
       const link = dishLink(s, need.length ? cfg.have + have.map(i => haveName(d, i)).join(cfg.sep) + ' · ' + cfg.need + need.map(i => needName(d, i)).join(cfg.sep) : cfg.all);
       link.append(el('small', 'note', spiceNote(d)));
       tips(d).forEach(t => link.append(el('small', 'tip', t)));
       return link;
     }));
-    else out.push(el('p', 'hint', [...picked].some(i => !spiceIds.has(i)) ? cfg.noDish : anySpice ? cfg.pickMain : cfg.none));
+    else if ([...picked].some(i => !spiceIds.has(i))) out.push(el('p', 'hint', cfg.noDish));
   }
-  const extra = el('a', 'dish extra', el('b', '', cfg.course), el('small', '', cfg.courseNote));
+  const extra = el('a', 'dish extra', el('b', '', cfg.course));
   extra.href = `#${lang}-course`;
   $('#menu').replaceChildren(el('h1', '', "Don't Cook Blind"), ...out, ...(tab === 'find' ? [extra] : []));
   if (tab === 'find') find();
@@ -1077,7 +1076,7 @@ function coursePage() {
       return here.length && fold(c[lang], here.length, ...here.map(([slug]) => dishButton(s, slug)));
     }).filter(Boolean);
   };
-  out.push(el('h1', '', cfg.course), el('p', 'hint', cfg.courseHint));
+  out.push(el('h1', '', cfg.course));
   out.push(el('div', 'tabs', ...Object.keys(SIZES).map(n => {
     const b = act(cfg.courseSize.replace('%s', n), () => { if (+n !== course.size) resize(+n) });
     b.className = +n === course.size ? 'on' : '';
@@ -1085,7 +1084,6 @@ function coursePage() {
     return b;
   })));
   const got = slots.filter(s => s.dish).length;
-  if (got < slots.length) out.push(el('p', 'hint', cfg.courseCount.replace('%s', got).replace('%s', slots.length - got)));
 
   const chain = el('ol', 'chain', ...slots.map((s, i) => {
     const head = act('', () => { slot = slot === i ? -1 : i; changing = false });
