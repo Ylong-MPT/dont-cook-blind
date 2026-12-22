@@ -440,14 +440,16 @@ select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #ea
 .extra{margin-top:28px;padding:18px 16px;border:0;border-radius:18px;background:#f6eee8}.extra b{color:#a33c12;font-size:17px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px;color:#999;font-size:15px}.crumbs button{padding:6px 8px 6px 0;border:0;background:none}.crumbs b{color:#222;padding:6px 0}
 .map-hint{margin:4px 0 6px;padding:6px 0}.map{position:relative;overflow:hidden;margin:10px 0 0;border-radius:18px;background:#e9f0f2}.map svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%}
-.land-tray{overflow:hidden}
+.land-tray{overflow:hidden}.map.moving .land,.map.moving .layer{pointer-events:none}
 .land path{fill:#ddd6cd;stroke:#fff;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .5s}.land .far path{fill:color-mix(in srgb,var(--c) 42%,#f1ece5);cursor:pointer}.land .far .has{fill:var(--c)}.land.in .far path{fill:#ddd6cd;cursor:default}
 .layer{opacity:0;pointer-events:none;transition:opacity .45s}.layer.on{opacity:1;pointer-events:auto}.layer .has{fill:var(--c);cursor:pointer}.layer .home{fill:#f3e6d6}.layer .area{fill:color-mix(in srgb,var(--c) 78%,#4a2410);cursor:pointer}.layer.back .has,.layer.back .area{fill:#ddd6cd;cursor:default}
 .lands{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px;margin-top:12px}.lands button{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8px 16px;border:0;border-radius:18px;color:#2a1a10;text-align:left}.lands b{font-size:19px;line-height:1.25}.lands small{font-size:14px;color:inherit}@media(min-width:600px){.lands{grid-template-columns:1fr 1fr 1fr}}
 .lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
-.pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
+.pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{z-index:1;color:#fff;background:#a33c12}.pin.on small{color:#fff}
 .bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
-.bubble .row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee;color:#222;text-decoration:none}.bubble .row:last-child{border:0}@media(prefers-reduced-motion:reduce){.map,.land path,.layer{transition:none}.pins>*{animation:none}}
+.deck{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;gap:10px;overflow-x:auto;padding:10px max(8px,calc(50% - 132px)) 12px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;transition:opacity .25s}.deck::-webkit-scrollbar{display:none}.deck[hidden]{display:none}.map.moving .deck{opacity:0}@media(hover:hover){.deck{scroll-snap-type:none}}
+.dish{flex:none;display:block;width:264px;height:122px;padding:0;overflow:hidden;scroll-snap-align:center;border:0;border-radius:16px;background:#fff;color:#222;font-size:13px;line-height:1.45;text-align:left;text-decoration:none;box-shadow:0 2px 10px rgba(60,30,10,.25)}.dish>*{display:block;margin:0 12px}.dish .photo{margin:0;padding:8px 12px;background:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dish .photo b{font-size:17px}.dish .where{display:flex;justify-content:space-between;gap:8px;margin-top:6px;color:#a33c12;white-space:nowrap}.dish .where span{overflow:hidden;text-overflow:ellipsis}.dish .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px;font-size:13px;line-height:1.45}
+@media(prefers-reduced-motion:reduce){.map,.land path,.layer{transition:none}.pins>*{animation:none}}
 .list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
 .tile{position:relative;overflow:hidden;aspect-ratio:1/.86;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14px;border:0;border-radius:18px;color:#fff}.tile b{position:relative;font-size:19px;line-height:1.3}.tile small{position:relative;margin-top:2px;font-size:14px}
@@ -829,22 +831,40 @@ function group(key, title, names, ...kids) {
 }
 
 // 目录的四个入口，固定在屏幕最下面，拇指够得着；进了菜谱就收起来，屏幕全留给菜谱。最多四个，要加就换掉一个
+// 每个图标按 t（0 到 1）画一帧，t = 0 是平时的样子；点一下播一遍：地球转一圈，篮子抖一抖，波浪流过去，放大镜的圆变大、柄变短
+const swell = t => Math.sin(Math.PI * t), glide = t => t * t * (3 - 2 * t);
 const BAR = [
-  ['cuisine', 'byCuisine', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>'],
-  ['food', 'byFood', '<path d="M4 10h16l-1.5 9h-13zM8 10l4-6 4 6"/>'],
-  ['texture', 'byTexture', '<path d="M4 8c2.7-2 5.3 2 8 0s5.3-2 8 0M4 12c2.7-2 5.3 2 8 0s5.3-2 8 0M4 16c2.7-2 5.3 2 8 0s5.3-2 8 0"/>'],
-  ['find', 'bySearch', '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'],
+  ['cuisine', 'byCuisine', t => '<circle cx="12" cy="12" r="9"/><path d="M3 12h18' + [0, 1, 2, 3, 4, 5].map(k => (k + .5) * Math.PI / 3 + glide(t) * 2 * Math.PI).filter(a => Math.cos(a) > .01)
+    .map(a => (12 + 12 * Math.sin(a)).toFixed(2)).map(x => `M12 3C${x} 3 ${x} 21 12 21`).join('') + '"/>'],
+  ['food', 'byFood', t => `<path transform="rotate(${(Math.sin(t * 6 * Math.PI) * 13 * (1 - t)).toFixed(2)} 12 7)" d="M4 10h16l-1.5 9h-13zM8 10l4-6 4 6"/>`],
+  ['texture', 'byTexture', t => '<path d="' + [8, 12, 16].map(y => 'M' + Array.from({length: 33}, (_, i) => `${4 + i / 2} ${(y - (.7 + .8 * swell(t)) * Math.sin(i * Math.PI / 8 - glide(t) * 4 * Math.PI)).toFixed(2)}`).join('L')).join('') + '"/>'],
+  ['find', 'bySearch', t => { const r = 6.5 + 2 * swell(t), a = 11 + r * .72, b = 20.5 - 1.2 * swell(t); return `<circle cx="11" cy="11" r="${r.toFixed(2)}"/><path d="M${a.toFixed(2)} ${a.toFixed(2)}L${b.toFixed(2)} ${b.toFixed(2)}"/>` }],
 ];
+let tapped = '';
+function wiggle(svg, icon) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let start;
+  const frame = now => {
+    start ??= now;
+    const t = Math.min(1, (now - start) / 750);
+    svg.innerHTML = icon(t < 1 ? t : 0);
+    if (t < 1 && svg.isConnected) requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+  setTimeout(() => { svg.innerHTML = icon(0); svg = {} }, 1100);  // 动画被浏览器停住时，也回到原样
+}
 function bar() {
   $('#bar').replaceChildren(...BAR.map(([id, key, icon]) => {
     const b = el('button', tab === id ? 'on' : '');
-    b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`;
+    b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icon(0)}</svg>`;
+    if (tapped === id) wiggle(b.firstChild, icon);
     b.append(el('span', '', DATA.lang[lang][key]));
     b.setAttribute('aria-pressed', tab === id);
     // 再点一次正开着的那一格，就回到它的第一层
-    b.onclick = () => { if (tab === id) { spot = []; feel = '' } tab = id; menu(); scrollTo(0, 0) };
+    b.onclick = () => { if (tab === id) { spot = []; feel = '' } tab = tapped = id; menu(); scrollTo(0, 0) };
     return b;
   }));
+  tapped = '';
 }
 
 // 按菜名搜索：中文名、英文名、拼音（文件名）都能搜到。输入框只建一次，打字时不重画整页，键盘才不会收起来
@@ -893,7 +913,7 @@ const TILES = {
 const HUES = ['#e3935f', '#7fae7b', '#6fa3c7', '#dcb04a', '#bb88ab', '#5daaa1', '#d27b78', '#9191c8'];
 const HUB = {cn: [106, 34.5], fr: [2.4, 46.8], us: [-98, 39]};
 const flat2 = ([lon, lat]) => [(lon + 169) / 360 * 1000, 500 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 500 / Math.PI];
-const globe = {key: '', view: null, run: 0};
+const globe = {key: '', view: null, run: 0, last: {}};
 
 function atlas(out, cfg, cat, dishes) {
   const name = p => p[lang].split(/（| \(/)[0];
@@ -912,8 +932,8 @@ function atlas(out, cfg, cat, dishes) {
 
   if (!globe.box) {
     globe.box = el('div', 'map');
-    globe.box.innerHTML = '<svg class="land" aria-hidden="true"></svg><svg class="lines" aria-hidden="true"></svg><div class="pins"></div>';
-    [globe.land, globe.lines, globe.pins] = globe.box.children;
+    globe.box.innerHTML = '<svg class="land" aria-hidden="true"></svg><svg class="lines" aria-hidden="true"></svg><div class="pins"></div><div class="deck"></div>';
+    [globe.land, globe.lines, globe.pins, globe.deck] = globe.box.children;
     globe.land.innerHTML = cat.regions.map((r, i) => `<g class="far" data-r="${r.id}" style="--c:${HUES[i % 8]}">` + DATA.map.world.filter(([c]) => c === r.id).map(([, id, d]) =>
       `<path class="${r.countries.some(c => c.id === id && got(c).length) ? 'has' : ''}" d="${d}"/>`).join('') + '</g>').join('');
   }
@@ -928,14 +948,16 @@ function atlas(out, cfg, cat, dishes) {
   const deep = country && layer(country.id, () => DATA.map.deep[country.id].map(([a, d]) => `<path data-a="${a}" class="${tint[a] ? 'has' : 'home'}" style="--c:${tint[a] || ''}" d="${d}"/>`).join(''));
 
   // 这一层上浮着什么
-  const items = [], loose = [];
+  const items = [], loose = [], whereOf = (s, place) => [name(cuisineOf(cat.dishes[s])), place].join(' · ');
   if (region) (country ? [country] : full(region)).forEach(c => {
-    if (!country && deepOf(c)) return items.push({at: HUB[c.id], text: name(c), count: got(c).length, open: () => dive(c)});
+    if (!country && deepOf(c)) return items.push({at: HUB[c.id], text: name(c), count: got(c).length, color: hue[c.id], open: () => dive(c)});
     got(c).forEach(s => {
       const {place} = cat.dishes[s];
-      place ? items.push({at: place.at, slug: s, color: tint[place.area] || hue[c.id], where: [name(cuisineOf(cat.dishes[s])), place[lang]].join(' · ')}) : loose.push(s);
+      place ? items.push({at: place.at, slug: s, color: tint[place.area] || hue[c.id], where: whereOf(s, place[lang])}) : loose.push({slug: s, color: hue[c.id], where: whereOf(s, cfg.everywhere)});
     });
   });
+  // 卡片从西到东排，往右滑地图上也往右走；各地都有的没有点，排在最后
+  const cards = [...items.sort((a, b) => !!a.slug - !!b.slug || a.at[0] - b.at[0]), ...loose];
   globe.land.onclick = e => {
     const path = e.target.closest('path');
     if (!path) return card();
@@ -943,32 +965,20 @@ function atlas(out, cfg, cat, dishes) {
     const c = full(region).find(c => c.id === path.dataset.c);
     if (!country && deepOf(c)) return dive(c);
     const hit = items.find(i => i.slug && (path.dataset.s ? i.slug === path.dataset.s : path.dataset.a ? cat.dishes[i.slug].place.area === path.dataset.a : c && got(c).includes(i.slug)));
-    hit ? card(hit) : card();
+    card();
+    if (hit) pick(hit);
   };
 
-  // 小卡片：上面一条色带以后放图片，现在放名字
+  // 鼠标停在菜名上弹出的小卡片：上面一条色带以后放图片，现在放名字
   let timer;
   const title = s => DATA.dishes[lang].find(d => d[0] === s)[1].split(/（| \(|, /)[0];
   function card(item) {
     clearTimeout(timer);
     globe.pins.querySelector('.bubble')?.remove();
-    globe.pins.querySelectorAll('.on').forEach(b => b.classList.remove('on'));
-    globe.open = item;
     if (!item) return;
-    item.button.classList.add('on');
-    let box;
-    if (item.slug) {
-      const face = dishFace(item.slug);
-      box = el('a', 'bubble', el('span', 'photo', el('b', '', title(item.slug))), el('span', 'where', item.where, face.querySelector('.tags')), face.querySelector('.intro'));
-      box.href = `#${lang}-r-${item.slug}`;
-      box.style.setProperty('--c', item.color);
-    } else {
-      box = el('div', 'bubble', ...item.list.map(s => {
-        const a = el('a', 'row', el('b', '', title(s)), dishFace(s).querySelector('.tags'));
-        a.href = `#${lang}-r-${s}`;
-        return a;
-      }));
-    }
+    const face = dishFace(item.slug), box = el('a', 'bubble', el('span', 'photo', el('b', '', title(item.slug))), el('span', 'where', item.where, face.querySelector('.tags')), face.querySelector('.intro'));
+    box.href = `#${lang}-r-${item.slug}`;
+    box.style.setProperty('--c', item.color);
     box.onpointerenter = () => clearTimeout(timer);
     box.onpointerleave = e => { if (e.pointerType === 'mouse') timer = setTimeout(card, 250) };
     globe.pins.append(box);
@@ -978,26 +988,59 @@ function atlas(out, cfg, cat, dishes) {
     box.style.top = (low + h < H - 8 ? low : high > 8 ? high : b.offsetTop > H / 2 ? 8 : H - h - 8) + 'px';
   }
 
+  // 地图底部一排横滑的卡片：滑到哪张，地图上哪道菜变色；点地图上的菜，卡片滑过去
+  const mark = item => {
+    globe.last[globe.key] = cards.indexOf(item);
+    items.forEach(i => i.button?.classList.toggle('on', i === item));
+    globe.active = item;
+  };
+  const middle = i => i.card.offsetLeft + i.card.offsetWidth / 2 - globe.deck.clientWidth / 2;
+  function pick(item, behavior = 'smooth') {
+    globe.aim = item;
+    mark(item);
+    globe.deck.scrollTo({left: middle(item), behavior});
+  }
+  globe.deck.replaceChildren(...(region ? cards : []).map(i => {
+    const face = i.slug && dishFace(i.slug);
+    const c = i.card = el('a', 'dish', el('span', 'photo', el('b', '', i.text || title(i.slug))),
+      ...(face ? [el('span', 'where', el('span', '', i.where), face.querySelector('.tags')), face.querySelector('.intro')] : [el('span', 'where', cfg.count.replace('%s', i.count)), el('span', 'intro', got(full(region).find(c => name(c) === i.text)).map(title).join(cfg.sep))]));
+    c.style.setProperty('--c', i.color);
+    c.href = i.slug ? `#${lang}-r-${i.slug}` : `#${lang}-home`;
+    if (i.open) c.onclick = e => { e.preventDefault(); e.stopPropagation(); i.open() };
+    return c;
+  }));
+  globe.deck.hidden = !region;
+  globe.deck.onscroll = () => {
+    if (!region || !cards.length || !globe.deck.clientWidth) return;
+    const near = cards.reduce((a, b) => Math.abs(middle(b) - globe.deck.scrollLeft) < Math.abs(middle(a) - globe.deck.scrollLeft) ? b : a);
+    if (globe.aim && near !== globe.aim) return;   // 正滑向点中的那张，路过的不算
+    globe.aim = null;
+    if (near !== globe.active) mark(near);
+  };
+  globe.deck.onpointerdown = () => { globe.aim = null };
+  globe.deck.onwheel = e => { globe.aim = null; if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); globe.deck.scrollLeft += e.deltaY } };
+
   // 名字围着自己的点找空位，不互相挡住；离得远就连一条线
-  function pins(W, H, view) {
-    const px = at => { const [x, y] = flat2(at); return [(x - view[0]) / view[2] * W, (y - view[1]) / view[3] * H] };
-    const all = [...items, ...(loose.length ? [{list: loose, text: cfg.everywhere, count: loose.length}] : [])];
-    globe.pins.replaceChildren(...all.map(i => {
+  function pins(W, full, H, view) {
+    const px = at => { const [x, y] = flat2(at); return [(x - view[0]) / view[2] * W, (y - view[1]) / view[3] * full] };
+    globe.pins.replaceChildren(...items.map(i => {
       const b = i.button = el('button', 'pin' + (i.slug ? ' food' : ''), i.text || title(i.slug), ...(i.count ? [el('small', '', String(i.count))] : []));
-      b.onclick = () => i.open ? i.open() : globe.open === i && globe.fresh !== i ? (i.slug ? location.hash = `#${lang}-r-${i.slug}` : card()) : card(i);
+      let mouse;
+      b.onpointerdown = e => { mouse = e.pointerType === 'mouse' };
+      b.onclick = () => {
+        if (i.open) return i.open();
+        if (!mouse && globe.active !== i) return pick(i);
+        card();
+        location.hash = `#${lang}-r-${i.slug}`;
+      };
       if (!i.open) {
-        b.onpointerenter = e => { if (e.pointerType === 'mouse') { card(i); globe.fresh = i.slug ? null : i } };
+        b.onpointerenter = e => { if (e.pointerType === 'mouse') card(i) };
         b.onpointerleave = e => { if (e.pointerType === 'mouse') timer = setTimeout(card, 250) };
       }
       return b;
     }));
     const dots = items.map(i => px(i.at)), sizes = items.map(i => [i.button.offsetWidth, i.button.offsetHeight]), fixed = [], food = [];
     const put = (i, x, y) => { i.button.style.left = x + 'px'; i.button.style.top = y + 'px' };
-    all.filter(i => i.list).forEach(i => {
-      const w = i.button.offsetWidth, h = i.button.offsetHeight;
-      put(i, 10, H - h - 10);
-      fixed.push([10, H - h - 10, 10 + w, H - 10]);
-    });
     items.forEach((i, n) => {
       if (i.slug) return food.push(n);
       const [x, y] = dots[n], [w, h] = sizes[n], X = Math.max(6, Math.min(W - w - 6, x - w / 2)), Y = Math.max(6, Math.min(H - h - 6, y - h / 2));
@@ -1049,7 +1092,8 @@ function atlas(out, cfg, cat, dishes) {
     const trayHeight = Math.min(room - small - 12, W < 600 ? 480 : 220) + 12;
     globe.lands.style.height = (trayHeight - 12) + 'px';
     globe.tray.style.marginBottom = $('#bar').offsetHeight + 12 - parseFloat(getComputedStyle(document.body).paddingBottom) + 'px';
-    const s = Math.min((W - pad * 2) / f[2], (H - pad * 2) / f[3]), to = [f[0] + f[2] / 2 - W / s / 2, f[1] + f[3] / 2 - H / s / 2, W / s, H / s];
+    const free = region ? H - 144 : H;   // 底下 144 px 留给卡片
+    const s = Math.min((W - pad * 2) / f[2], (free - pad * 2) / f[3]), to = [f[0] + f[2] / 2 - W / s / 2, f[1] + f[3] / 2 - free / s / 2, W / s, H / s];
     const from = globe.view, moved = globe.key !== key, run = ++globe.run;
     globe.key = key;
     globe.lines.setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -1068,16 +1112,18 @@ function atlas(out, cfg, cat, dishes) {
       globe.run++;
       set(to, H);
       globe.tray.inert = !!region;
-      globe.land.style.pointerEvents = '';
-      pins(W, H, to);
+      globe.box.classList.remove('moving');
+      pins(W, H, free, to);
+      if (region && cards.length) pick(cards[globe.last[key]] || cards[0], 'instant');
     };
     if (still || !moved || !from || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
     globe.pins.replaceChildren();
     globe.lines.innerHTML = '';
     // 从现在的大小按比例放大或缩小，路上中心点不乱晃
     globe.tray.inert = true;
-    globe.land.style.pointerEvents = 'none';
+    globe.box.classList.add('moving');
     const startHeight = W * from[3] / from[2];
+    set(from, startHeight);
     const time = Math.min(620, 340 + 160 * Math.abs(Math.log(to[2] / from[2])));
     const a = [from[0] + from[2] / 2, from[1] + from[3] / 2], b = [to[0] + to[2] / 2, to[1] + to[3] / 2];
     let start;
