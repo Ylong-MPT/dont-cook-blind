@@ -9,8 +9,6 @@ import os
 import re
 import sys
 
-from dotmap import maps
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'pages', 'index.html')
 
@@ -19,7 +17,7 @@ LANG = {
            'risk': '容易翻车', 'risks': '哪里容易翻车', 'at': {'备料': '备料', '做法': '做法'}, 'notes': '注意事项', 'sep': '、',
            'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '两个版本',
            'home': '目录', 'find': '搜索菜名', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '今天想吃什么口感？', 'count': '%s 道',
-           'cuisineHint': '今天想吃哪里的菜？', 'world': '世界',
+           'cuisineHint': '今天想吃哪里的菜？', 'world': '世界', 'everywhere': '各地都有',
            'foodHint': '今天想做什么？',
            'mains': '肉、菜和主食', 'pantry': '小料和调料', 'results': '能做的菜',
            'season': '调料：', 'seasonNeed': '调料还差：', 'seasonSkip': '可省：', 'seasonAll': '调料齐了',
@@ -41,7 +39,7 @@ LANG = {
            'risk': 'Easy to get wrong', 'risks': 'Where it goes wrong', 'at': {'Prep': 'prep', 'Method': 'method'}, 'notes': 'Kitchen notes', 'sep': ', ',
            'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Two versions',
            'home': 'Menu', 'find': 'Search dishes', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'What texture do you feel like today?', 'count': '%s',
-           'cuisineHint': 'Where should dinner come from today?', 'world': 'World',
+           'cuisineHint': 'Where should dinner come from today?', 'world': 'World', 'everywhere': 'All over',
            'foodHint': 'What do you want to cook today?',
            'mains': 'Meat, vegetables and staples', 'pantry': 'Aromatics and seasonings', 'results': 'What you can cook',
            'season': 'Seasonings: ', 'seasonNeed': 'Seasonings missing: ', 'seasonSkip': 'optional: ', 'seasonAll': 'You have all the seasonings',
@@ -382,6 +380,12 @@ def build():
     for name, d in catalog['dishes'].items():
         if d.get('prep') not in (5, 15, 30, 60) or not isinstance(d.get('spicy'), bool):
             raise SystemExit(f'recipes/catalog.json 里 {name} 的 prep（5、15、30、60）或 spicy（true、false）没写或不对 / missing or wrong prep or spicy')
+    shapes = json.loads(read(os.path.join(ROOT, 'scripts', 'map.json')))
+    areas = {*shapes['areas'], *(a for rows in shapes['deep'].values() for a, _ in rows)}
+    for name, d in catalog['dishes'].items():  # 来源地：查不到具体地方的写 null
+        place = d.get('place', '')
+        if place is not None and not (place and place.get('zh') and place.get('en') and len(place.get('at', [])) == 2 and place.get('area', '') in areas | {''}):
+            raise SystemExit(f'recipes/catalog.json 里 {name} 的 place（来源地）没写或不对 / missing or wrong place: {place}')
     items = {i['id']: {p['id'] for part in i.get('parts', []) for p in part['items']} for g in catalog['ingredients'] for i in g['items']}
     for name, d in catalog['dishes'].items():
         wrong = [i for i in d['ingredients'] if i not in items or (items[i] and not d.get('parts', {}).get(i))]
@@ -404,7 +408,7 @@ def build():
             lost += [] if f'\n## {plan["table"][lang]}\n' in md else [plan['table'][lang]]
             if lost:
                 raise SystemExit(f'recipes/amounts.json 里 {name} 的这些文字在菜谱里找不到 / not found in the recipe: {lost}')
-    data = json.dumps({'lang': LANG, 'amounts': amounts, 'dishes': dishes, 'md': texts, 'uses': uses, 'catalog': catalog, 'maps': maps(catalog)}, ensure_ascii=False).replace('</', '<\\/')
+    data = json.dumps({'lang': LANG, 'amounts': amounts, 'dishes': dishes, 'md': texts, 'uses': uses, 'catalog': catalog, 'map': shapes}, ensure_ascii=False).replace('</', '<\\/')
     page = (f'<!DOCTYPE html>\n<html lang="zh"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>Don\'t Cook Blind</title>'
             '<meta name="claude:search" content="A bilingual Chinese and English cookbook for beginners. Pick a dish by region or by the ingredients at hand, choose your hob and pan, then follow folded steps that explain the physics and chemistry behind each one. 中英双语菜谱：先懂原理，再动手做饭。">'
@@ -435,9 +439,13 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;border-radius:8px;padding:5px 10px}
 .extra{margin-top:28px;padding:18px 16px;border:0;border-radius:18px;background:#f6eee8}.extra b{color:#a33c12;font-size:17px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px;color:#999;font-size:15px}.crumbs button{padding:6px 8px 6px 0;border:0;background:none}.crumbs b{color:#222;padding:6px 0}
-.map{position:relative;margin:10px auto 6px}.map svg{display:block;width:100%;height:auto}.map path{fill:none;stroke-linecap:round;stroke:#e9e2db;stroke-width:.78}
-.map .hit{stroke:transparent;stroke-width:1.1;cursor:pointer}.map .soon{stroke:#d8cbc0}.map .has{stroke:#d08a68}.map .now{stroke:#a33c12}
-.pin{position:absolute;transform:translate(-50%,-50%);display:flex;gap:5px;padding:4px 9px;border:0;border-radius:14px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.4;white-space:nowrap;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-8px -4px}.pin small{color:#a33c12;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
+.map{position:relative;overflow:hidden;margin:10px 0 6px;border-radius:18px;background:#e9f0f2;transition:height .7s cubic-bezier(.6,0,.3,1)}.map svg{position:absolute;left:0;top:0;display:block;width:100%}
+.land path{fill:#ddd6cd;stroke:#fff;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .5s}.land .far path{fill:color-mix(in srgb,var(--c) 42%,#f1ece5);cursor:pointer}.land .far .has{fill:var(--c)}.land.in .far path{fill:#ddd6cd;cursor:default}
+.layer{opacity:0;pointer-events:none;transition:opacity .45s}.layer.on{opacity:1;pointer-events:auto}.layer .has{fill:var(--c);cursor:pointer}.layer .home{fill:#f3e6d6}.layer .area{fill:color-mix(in srgb,var(--c) 78%,#4a2410);cursor:pointer}.layer.back .has,.layer.back .area{fill:#ddd6cd;cursor:default}
+.lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
+.bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
+.bubble .row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee;color:#222;text-decoration:none}.bubble .row:last-child{border:0}@media(prefers-reduced-motion:reduce){.map,.land path,.layer{transition:none}.pins>*{animation:none}}
 .list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
 .tile{position:relative;overflow:hidden;aspect-ratio:1/.86;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14px;border:0;border-radius:18px;color:#fff}.tile b{position:relative;font-size:19px;line-height:1.3}.tile small{position:relative;margin-top:2px;font-size:14px}
@@ -752,7 +760,7 @@ function setup(main) {
 let lang = store.get('lang') || 'zh';
 let dish = '';  // 空的就是目录
 let tab = 'cuisine';
-let spot = [];   // 地图点到哪：[大洲, 国家, 菜系]
+let spot = [];   // 地图点到哪：[大洲, 国家]
 let feel = '';   // 点开的口感
 const picked = new Set();
 // 家里的小料和调料不常变，点过的存下来
@@ -878,49 +886,191 @@ const TILES = {
   loose: ['#866010', '<path d="M20 26l8-8M50 20l10 4M80 28l-6 10M26 52l10 4M56 46l-6 10M82 58l-10 4M18 82l8-8M46 78l10 4M78 84l-6-9"/>'],
 };
 
-// 点阵地图：世界 → 大洲 → 各地的菜（中餐再分菜系）。分的是菜，不是国界。名字是真按钮，点那块地也一样
+// 地图：世界 → 大洲 → 国家，一层层放大；菜浮在它的来源地上。分的是菜，不是国界
+// 轮廓在 DATA.map（scripts/map_shapes.py 生成），每道菜的来源地在 catalog.json 的 place；place 是 null 的归到“各地都有”
+const HUES = ['#e3935f', '#7fae7b', '#6fa3c7', '#dcb04a', '#bb88ab', '#5daaa1', '#d27b78', '#9191c8'];
+const SEA = {asia: [88, 0], europe: [-6, 66], africa: [22, -43], 'north-america': [-112, 20], 'south-america': [-106, -24], oceania: [140, -47]};  // 大洲名字放在旁边的海上
+const HUB = {cn: [106, 34.5], fr: [2.4, 46.8], us: [-98, 39]};
+const flat2 = ([lon, lat]) => [(lon + 169) / 360 * 1000, 500 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 500 / Math.PI];
+const globe = {key: '', view: null, run: 0};
+
 function atlas(out, cfg, cat, dishes) {
   const name = p => p[lang].split(/（| \(/)[0];
   const under = p => [p, ...(p.cuisines || []), ...(p.countries || []).flatMap(c => [c, ...(c.cuisines || [])])].map(x => x.id);
   const got = p => dishes.filter(([, d]) => under(p).includes(d.cuisine)).map(([s]) => s);
+  const full = r => r.countries.filter(c => got(c).length);
+  const deepOf = c => c && DATA.map.deep[c.id] && got(c).length > 1;
   const region = cat.regions.find(r => r.id === spot[0]);
-  const country = region?.countries.find(c => c.id === spot[1]);
-  const deep = country && DATA.maps[country.id] ? country : null;   // 国家自己有一张图
-  const cuisine = deep?.cuisines.find(c => c.id === spot[2]);
-  const here = deep || region, map = DATA.maps[here ? here.id : 'world'];
-  const kids = deep ? deep.cuisines : region ? region.countries : cat.regions;
-  const now = deep ? cuisine : country;
-  const open = p => {
-    if (!region) {
-      const full = p.countries.filter(c => got(c).length);
-      spot = [p.id, ...(full.length === 1 && !DATA.maps[full[0].id] ? [full[0].id] : [])];  // 只有一个国家有菜，直接列出来
-    } else spot = deep ? [region.id, deep.id, p.id] : [region.id, p.id];
-  };
-  if (region) out.push(crumbs([cfg.world, () => { spot = [] }], ...(deep ? [[name(region), () => { spot = [region.id] }]] : []), [name(here)]));
+  const country = region?.countries.find(c => c.id === spot[1] && deepOf(c));
+  const only = r => full(r).length === 1 && deepOf(full(r)[0]);   // 这个洲只有一个国家有菜，直接放大到它
+  if (region) out.push(crumbs([cfg.world, () => { spot = [] }], ...(country && !only(region) ? [[name(region), () => { spot = [region.id] }]] : []), [name(country || region)]));
   else out.push(el('p', 'hint', cfg.cuisineHint));
+  const zoom = r => { spot = only(r) ? [r.id, full(r)[0].id] : [r.id]; menu(); scrollTo(0, 0) };
+  const dive = c => { spot = [region.id, c.id]; menu(); scrollTo(0, 0) };
+  const cuisineOf = d => cat.regions.flatMap(r => r.countries).flatMap(c => [c, ...(c.cuisines || []).map(x => x.id === 'other' ? {...x, [lang]: c[lang]} : x)]).find(c => c.id === d.cuisine);
 
-  const box = el('div', 'map'), pins = [], chips = [];
-  const owner = id => region ? kids.find(k => k.id === id) : kids.find(r => r.countries.some(c => c.id === id));
-  const filled = id => got(region ? owner(id) : owner(id).countries.find(c => c.id === id)).length;
-  const line = dots => dots.map(([x, y]) => `M${x + .5} ${y + .5}h0`).join('');
-  box.innerHTML = `<svg viewBox="0 0 ${map.cols} ${map.rows}" aria-hidden="true">` + Object.entries(map.dots).map(([id, dots]) =>
-    `<path class="${!id ? '' : !filled(id) ? 'soon' : !now || now.id === id ? (now ? 'now' : 'has') : 'has'}" d="${line(dots)}"/>` + (id && filled(id) ? `<path class="hit" data-id="${id}" d="${line(dots)}"/>` : '')).join('') + '</svg>';
-  box.style.maxWidth = `calc(56vh * ${(map.cols / map.rows).toFixed(3)})`;
-  const pick = p => { open(p); menu(); scrollTo(0, 0) };
-  box.querySelectorAll('.hit').forEach(h => { h.onclick = () => pick(owner(h.dataset.id)) });
-  kids.filter(p => got(p).length).forEach(p => {
-    const at = map.labels[p.id];
-    const b = el('button', (at ? 'pin' : 'chip') + (now?.id === p.id ? ' on' : ''), name(p), el('small', '', String(got(p).length)));
-    b.setAttribute('aria-pressed', now?.id === p.id);
-    b.onclick = () => pick(p);
-    if (at) b.style.cssText = `left:${at[0] / map.cols * 100}%;top:${at[1] / map.rows * 100}%`;
-    (at ? pins : chips).push(b);
+  if (!globe.box) {
+    globe.box = el('div', 'map');
+    globe.box.innerHTML = '<svg class="land" aria-hidden="true"></svg><svg class="lines" aria-hidden="true"></svg><div class="pins"></div>';
+    [globe.land, globe.lines, globe.pins] = globe.box.children;
+    globe.land.innerHTML = cat.regions.map((r, i) => `<g class="far" data-r="${r.id}" style="--c:${HUES[i % 8]}">` + DATA.map.world.filter(([c]) => c === r.id).map(([, id, d]) =>
+      `<path class="${r.countries.some(c => c.id === id && got(c).length) ? 'has' : ''}" d="${d}"/>`).join('') + '</g>').join('');
+  }
+  const layer = (id, html) => globe.land.querySelector(`[data-layer="${id}"]`) || (globe.land.insertAdjacentHTML('beforeend', `<g class="layer" data-layer="${id}">${html()}</g>`), globe.land.lastChild);
+  const hue = {};
+  if (region) full(region).forEach((c, i) => { hue[c.id] = HUES[i % 8] });
+  const near = region && layer(region.id, () => DATA.map.near[region.id].map(([, id, d]) => `<path data-c="${id}" class="${hue[id] ? 'has' : ''}" style="--c:${hue[id] || ''}" d="${d}"/>`).join('')
+    + full(region).filter(c => !deepOf(c)).flatMap(got).map(s => [s, cat.dishes[s].place?.area]).filter(([, a]) => DATA.map.areas[a]).map(([s, a]) =>
+      `<path class="area" data-s="${s}" style="--c:${hue[full(region).find(c => got(c).includes(s)).id]}" d="${DATA.map.areas[a]}"/>`).join(''));
+  const tint = {};
+  if (country) DATA.map.deep[country.id].filter(([a]) => a && got(country).some(s => cat.dishes[s].place?.area === a)).forEach(([a], i) => { tint[a] = HUES[i % 8] });
+  const deep = country && layer(country.id, () => DATA.map.deep[country.id].map(([a, d]) => `<path data-a="${a}" class="${tint[a] ? 'has' : 'home'}" style="--c:${tint[a] || ''}" d="${d}"/>`).join(''));
+
+  // 这一层上浮着什么
+  const items = [], loose = [];
+  if (!region) cat.regions.filter(r => got(r).length).forEach(r => items.push({at: SEA[r.id], text: name(r), count: got(r).length, open: () => zoom(r)}));
+  else (country ? [country] : full(region)).forEach(c => {
+    if (!country && deepOf(c)) return items.push({at: HUB[c.id], text: name(c), count: got(c).length, open: () => dive(c)});
+    got(c).forEach(s => {
+      const {place} = cat.dishes[s];
+      place ? items.push({at: place.at, slug: s, color: tint[place.area] || hue[c.id], where: [name(cuisineOf(cat.dishes[s])), place[lang]].join(' · ')}) : loose.push(s);
+    });
   });
-  box.append(...pins);
-  out.push(box);
-  if (chips.length) out.push(el('div', 'chips', ...chips));
-  if (now) out.push(listOf(name(now), got(now)));
+  globe.land.onclick = e => {
+    const path = e.target.closest('path');
+    if (!path) return card();
+    if (!region) { const r = cat.regions.find(r => r.id === path.parentNode.dataset.r); return r && got(r).length && zoom(r) }
+    const c = full(region).find(c => c.id === path.dataset.c);
+    if (!country && deepOf(c)) return dive(c);
+    const hit = items.find(i => i.slug && (path.dataset.s ? i.slug === path.dataset.s : path.dataset.a ? cat.dishes[i.slug].place.area === path.dataset.a : c && got(c).includes(i.slug)));
+    hit ? card(hit) : card();
+  };
+
+  // 小卡片：上面一条色带以后放图片，现在放名字
+  let timer;
+  const title = s => DATA.dishes[lang].find(d => d[0] === s)[1].split(/（| \(|, /)[0];
+  function card(item) {
+    clearTimeout(timer);
+    globe.pins.querySelector('.bubble')?.remove();
+    globe.pins.querySelectorAll('.on').forEach(b => b.classList.remove('on'));
+    globe.open = item;
+    if (!item) return;
+    item.button.classList.add('on');
+    let box;
+    if (item.slug) {
+      const face = dishFace(item.slug);
+      box = el('a', 'bubble', el('span', 'photo', el('b', '', title(item.slug))), el('span', 'where', item.where, face.querySelector('.tags')), face.querySelector('.intro'));
+      box.href = `#${lang}-r-${item.slug}`;
+      box.style.setProperty('--c', item.color);
+    } else {
+      box = el('div', 'bubble', ...item.list.map(s => {
+        const a = el('a', 'row', el('b', '', title(s)), dishFace(s).querySelector('.tags'));
+        a.href = `#${lang}-r-${s}`;
+        return a;
+      }));
+    }
+    box.onpointerenter = () => clearTimeout(timer);
+    box.onpointerleave = e => { if (e.pointerType === 'mouse') timer = setTimeout(card, 250) };
+    globe.pins.append(box);
+    const W = globe.box.clientWidth, H = globe.H, b = item.button, w = box.offsetWidth, h = box.offsetHeight;
+    const low = b.offsetTop + b.offsetHeight + 8, high = b.offsetTop - h - 8;
+    box.style.left = Math.max(10, Math.min(W - w - 10, b.offsetLeft + b.offsetWidth / 2 - w / 2)) + 'px';
+    box.style.top = (low + h < H - 8 ? low : high > 8 ? high : b.offsetTop > H / 2 ? 8 : H - h - 8) + 'px';
+  }
+
+  // 名字围着自己的点找空位，不互相挡住；离得远就连一条线
+  function pins(W, H, view) {
+    const px = at => { const [x, y] = flat2(at); return [(x - view[0]) / view[2] * W, (y - view[1]) / view[3] * H] };
+    const all = [...items, ...(loose.length ? [{list: loose, text: cfg.everywhere, count: loose.length}] : [])];
+    globe.pins.replaceChildren(...all.map(i => {
+      const b = i.button = el('button', 'pin' + (i.slug ? ' food' : ''), i.text || title(i.slug), ...(i.count ? [el('small', '', String(i.count))] : []));
+      b.onclick = () => i.open ? i.open() : globe.open === i && globe.fresh !== i ? (i.slug ? location.hash = `#${lang}-r-${i.slug}` : card()) : card(i);
+      if (!i.open) {
+        b.onpointerenter = e => { if (e.pointerType === 'mouse') { card(i); globe.fresh = i.slug ? null : i } };
+        b.onpointerleave = e => { if (e.pointerType === 'mouse') timer = setTimeout(card, 250) };
+      }
+      return b;
+    }));
+    const dots = items.map(i => px(i.at)), sizes = items.map(i => [i.button.offsetWidth, i.button.offsetHeight]), fixed = [], food = [];
+    const put = (i, x, y) => { i.button.style.left = x + 'px'; i.button.style.top = y + 'px' };
+    all.filter(i => i.list).forEach(i => {
+      const w = i.button.offsetWidth, h = i.button.offsetHeight;
+      put(i, 10, H - h - 10);
+      fixed.push([10, H - h - 10, 10 + w, H - 10]);
+    });
+    items.forEach((i, n) => {
+      if (i.slug) return food.push(n);
+      const [x, y] = dots[n], [w, h] = sizes[n], X = Math.max(6, Math.min(W - w - 6, x - w / 2)), Y = Math.max(6, Math.min(H - h - 6, y - h / 2));
+      put(i, X, Y);
+      fixed.push([X, Y, X + w, Y + h]);
+    });
+    // 换几种先后顺序各排一遍，留下离点最近、都不打架的那种
+    const arrange = order => {
+      const taken = [...fixed], spots = [];
+      let far = 0;
+      for (const n of order) {
+        const [x, y] = dots[n], [w, h] = sizes[n];
+        let best;
+        for (let r = 10; r < 190 && !best; r += 12) for (let k = 0; k < 16 && !best; k++) {
+          const a = k * Math.PI / 8, X = x + Math.cos(a) * (r + w / 2) - w / 2, Y = y + Math.sin(a) * (r + h / 2) - h / 2;
+          if (X >= 4 && Y >= 4 && X + w <= W - 4 && Y + h <= H - 4 && !taken.some(t => X - 4 < t[2] && t[0] < X + w + 4 && Y - 4 < t[3] && t[1] < Y + h + 4)
+            && !food.some(m => { const [u, v] = dots[m]; return u > X - 6 && u < X + w + 6 && v > Y - 6 && v < Y + h + 6 })) { best = [X, Y]; far += r * r }
+        }
+        if (!best) { best = [Math.max(4, Math.min(W - w - 4, x + 8)), Math.max(4, Math.min(H - h - 4, y + 8))]; far += 1e6 }
+        taken.push([best[0], best[1], best[0] + w, best[1] + h]);
+        spots.push([n, ...best]);
+      }
+      return {far, spots};
+    };
+    let good = arrange(food), seed = 7;
+    for (let k = 0; k < 60; k++) {
+      const order = [...food];
+      for (let i = order.length - 1; i > 0; i--) { seed = seed * 16807 % 2147483647; const j = seed % (i + 1); [order[i], order[j]] = [order[j], order[i]] }
+      const next = arrange(order);
+      if (next.far < good.far) good = next;
+    }
+    let lines = '';
+    good.spots.forEach(([n, X, Y]) => {
+      const [x, y] = dots[n], [w, h] = sizes[n];
+      put(items[n], X, Y);
+      lines += `<path d="M${x} ${y}L${Math.max(X + 6, Math.min(X + w - 6, x))} ${Math.max(Y + 6, Math.min(Y + h - 6, y))}"/><circle cx="${x}" cy="${y}" r="4"/>`;
+    });
+    globe.lines.innerHTML = lines;
+  }
+
+  globe.show = still => {
+    const key = country?.id || region?.id || 'world', f = DATA.map.frames[key], W = globe.box.clientWidth;
+    if (!W) return;
+    const tall = Math.min(innerHeight - 250, 640), pad = region ? 14 : 0;
+    const H = globe.H = Math.round(region ? Math.max(320, Math.min(tall, W * Math.max(W < 600 ? 1.15 : .7, Math.min(1.4, f[3] / f[2])))) : Math.min(Math.max(320, tall), W * f[3] / f[2] + 26));
+    const s = Math.min((W - pad * 2) / f[2], (H - pad * 2) / f[3]), to = [f[0] + f[2] / 2 - W / s / 2, f[1] + f[3] / 2 - H / s / 2, W / s, H / s];
+    const from = globe.view, moved = globe.key !== key, run = ++globe.run;
+    globe.key = key;
+    globe.box.style.height = H + 'px';
+    globe.land.style.height = globe.lines.style.height = H + 'px';
+    globe.lines.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    globe.land.classList.toggle('in', !!region);
+    globe.land.querySelectorAll('.layer').forEach(g => { g.classList.toggle('on', g === near || g === deep); g.classList.toggle('back', !!deep && g === near) });
+    const set = v => { globe.view = v; globe.land.setAttribute('viewBox', v.join(' ')) };
+    const done = () => { globe.run++; set(to); pins(W, H, to); };
+    if (still || !moved || !from || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
+    globe.pins.replaceChildren();
+    globe.lines.innerHTML = '';
+    // 从现在的大小按比例放大或缩小，路上中心点不乱晃
+    const start = performance.now(), time = 750, a = [from[0] + from[2] / 2, from[1] + from[3] / 2], b = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    const frame = now => {
+      if (run !== globe.run) return;
+      const t = Math.min(1, Math.max(0, now - start) / time), k = t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
+      const w = from[2] * (to[2] / from[2]) ** k, part = Math.abs(to[2] - from[2]) < 1 ? k : (from[2] - w) / (from[2] - to[2]), h = w * H / W;
+      set([a[0] + (b[0] - a[0]) * part - w / 2, a[1] + (b[1] - a[1]) * part - h / 2, w, h]);
+      t < 1 ? requestAnimationFrame(frame) : done();
+    };
+    requestAnimationFrame(frame);
+    setTimeout(() => { if (run === globe.run) done() }, time + 200);  // 动画被浏览器停住时，直接到位
+  };
+  out.push(globe.box);
 }
+addEventListener('resize', () => { if (globe.box?.isConnected) globe.show(true) });
 
 function menu() {
   const cfg = DATA.lang[lang], cat = DATA.catalog, dishes = Object.entries(cat.dishes), out = [];
@@ -1010,6 +1160,7 @@ function menu() {
   extra.href = `#${lang}-course`;
   $('#menu').replaceChildren(el('h1', '', "Don't Cook Blind"), ...out, ...(tab === 'find' ? [extra] : []));
   if (tab === 'find') find();
+  if (tab === 'cuisine') globe.show();
 }
 
 // Course：自己挑四道或六道，连成一套。每一格有一个类型（只是位置的名字，放什么菜都行）和一道菜

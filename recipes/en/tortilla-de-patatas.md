@@ -1,6 +1,6 @@
 # Tortilla de Patatas (西班牙土豆蛋饼), with slow-cooked onions
 
-Originating in nineteenth-century Navarra as Spain's quintessential tapa, thinly sliced potatoes and onions are gently poached in oil until tender, folded into seasoned eggs, and pan-set on both sides. Golden outside yet **moist and creamy inside**, it offers comforting savory richness.
+First recorded in Extremadura in 1798 and now Spain's quintessential tapa, thinly sliced potatoes and onions are gently poached in oil until tender, folded into seasoned eggs, and pan-set on both sides. Golden outside yet **moist and creamy inside**, it offers comforting savory richness.
 
 > **Please note**: There are two sets of amounts: one makes two tortillas, and half of it fits one 24 cm pan. The onions take over an hour, and you can make them a day ahead. Go by the "You want" signals, not the clock.
 
