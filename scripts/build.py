@@ -448,9 +448,9 @@ select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #ea
 .lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
 .pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{z-index:1;color:#fff;background:#a33c12}.pin.on small{color:#fff}
 .bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
-.deck{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;gap:10px;overflow-x:auto;padding:10px max(8px,calc(50% - 132px)) 12px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;transition:opacity .25s}.deck::-webkit-scrollbar{display:none}.deck[hidden]{display:none}.map.moving .deck{opacity:0}@media(hover:hover){.deck{scroll-snap-type:none}}
-.dish{flex:none;display:block;width:264px;height:122px;padding:0;overflow:hidden;scroll-snap-align:center;border:0;border-radius:16px;background:#fff;color:#222;font-size:13px;line-height:1.45;text-align:left;text-decoration:none;box-shadow:0 2px 10px rgba(60,30,10,.25)}.dish>*{display:block;margin:0 12px}.dish .photo{margin:0;padding:8px 12px;background:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dish .photo b{font-size:17px}.dish .where{display:flex;justify-content:space-between;gap:8px;margin-top:6px;color:#a33c12;white-space:nowrap}.dish .where span{overflow:hidden;text-overflow:ellipsis}.dish .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px;font-size:13px;line-height:1.45}
-@media(prefers-reduced-motion:reduce){.map,.land path,.layer{transition:none}.pins>*{animation:none}}
+.deck{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:flex-end;gap:10px;overflow-x:auto;pointer-events:none;padding:10px max(8px,calc(50% - 132px)) 12px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;transition:opacity .25s}.deck::-webkit-scrollbar{display:none}.deck[hidden]{display:none}.map.moving .deck{opacity:0}@media(hover:hover){.deck{scroll-snap-type:none}}
+.dish{flex:none;display:block;pointer-events:auto;width:264px;height:122px;transition:height .28s cubic-bezier(.3,.8,.4,1);padding:0;overflow:hidden;scroll-snap-align:center;border:0;border-radius:16px;background:#fff;color:#222;font-size:13px;line-height:1.45;text-align:left;text-decoration:none;box-shadow:0 2px 10px rgba(60,30,10,.25)}.dish>*{display:block;margin:0 12px}.dish .photo{margin:0;padding:8px 12px;background:var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dish .photo b{font-size:17px}.dish .where{display:flex;justify-content:space-between;gap:8px;margin-top:6px;color:#a33c12;white-space:nowrap}.dish .where span{overflow:hidden;text-overflow:ellipsis}.dish .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px;font-size:13px;line-height:1.45}.dish.tall .photo{padding:20px 14px 12px;white-space:normal}.dish.tall .photo b{font-size:20px;line-height:1.25}.dish.tall .intro{font-size:14px;line-height:1.55}.map svg{overflow:visible}.map:not(.moving) .land,.lines,.pins{transition:transform .28s cubic-bezier(.3,.8,.4,1),opacity .45s}
+@media(prefers-reduced-motion:reduce){.dish,.lines,.pins,.map:not(.moving) .land,.map,.land path,.layer{transition:none}.pins>*{animation:none}}
 .list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
 .tile{position:relative;overflow:hidden;aspect-ratio:1/.86;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14px;border:0;border-radius:18px;color:#fff}.tile b{position:relative;font-size:19px;line-height:1.3}.tile small{position:relative;margin-top:2px;font-size:14px}
@@ -988,13 +988,15 @@ function atlas(out, cfg, cat, dishes) {
   const cards = [...items.sort((a, b) => !!a.slug - !!b.slug || a.at[0] - b.at[0]), ...loose];
   globe.land.onclick = e => {
     const path = e.target.closest('path');
-    if (!path) return card();
+    if (!path) { fold(); return card() }
     if (!region) return;
     const c = full(region).find(c => c.id === path.dataset.c);
     if (!country && deepOf(c)) return dive(c);
     const hit = items.find(i => i.slug && (path.dataset.s ? i.slug === path.dataset.s : path.dataset.a ? cat.dishes[i.slug].place.area === path.dataset.a : c && got(c).includes(i.slug)));
     card();
-    if (hit) pick(hit);
+    if (!hit) return fold();
+    pick(hit);
+    if (!globe.mouse) grow(hit);
   };
 
   // 鼠标停在菜名上弹出的小卡片：上面一条色带以后放图片，现在放名字
@@ -1028,6 +1030,39 @@ function atlas(out, cfg, cat, dishes) {
     mark(item);
     globe.deck.scrollTo({left: middle(item), behavior});
   }
+  // 手机上没有悬停：滑到正中的卡片自己往上长高，露出完整介绍，地图上对应的菜同时变色；点地图空白处收起，点卡片进菜谱。
+  // 菜名会被挡住时，地图往上让一让
+  const lift = d => [globe.land, globe.lines, globe.pins].forEach(x => { x.style.transform = d ? `translateY(${-d}px)` : '' });
+  function shrink() {
+    clearTimeout(globe.rest);
+    const c = globe.deck.querySelector('.tall');
+    if (c) { c.classList.remove('tall'); c.style.height = c.querySelector('.intro').style.webkitLineClamp = '' }
+    lift(0);
+  }
+  const fold = () => { shrink(); globe.shut = globe.active };   // 自己收起的，换一张之前不再弹开
+  function grow(item) {
+    globe.shut = null;
+    if (item.card.classList.contains('tall')) return;
+    shrink();
+    const c = item.card, b = item.button;
+    c.classList.add('tall');
+    c.style.height = 'auto';
+    // 最多占地图的三分之二，菜名一定还看得见；介绍再长就在末尾省略
+    const text = c.querySelector('.intro'), room = Math.min(globe.H * .66, globe.H - 130) - (text.offsetTop - c.offsetTop) - 14;
+    text.style.webkitLineClamp = Math.max(2, Math.floor(room / parseFloat(getComputedStyle(text).lineHeight)));
+    const h = c.offsetHeight + 12;
+    c.style.height = '122px';
+    c.offsetHeight;
+    c.style.height = h + 'px';
+    if (b) lift(Math.max(0, Math.round(b.offsetTop + b.offsetHeight + 14 - (globe.H - h - 12))));
+  }
+  // 停稳了再长高，滑动途中不跳
+  const settle = wait => {
+    clearTimeout(globe.rest);
+    globe.rest = setTimeout(() => { const i = globe.active; if (!globe.mouse && i?.card?.isConnected) grow(i) }, wait);
+  };
+  globe.mouse ??= matchMedia('(hover: hover)').matches;
+  globe.box.onpointerdown = e => { globe.mouse = e.pointerType === 'mouse' };
   globe.deck.replaceChildren(...(region ? cards : []).map(i => {
     const face = i.slug && dishFace(i.slug);
     const c = i.card = el('a', 'dish', el('span', 'photo', el('b', '', i.text || title(i.slug))),
@@ -1043,7 +1078,8 @@ function atlas(out, cfg, cat, dishes) {
     const near = cards.reduce((a, b) => Math.abs(middle(b) - globe.deck.scrollLeft) < Math.abs(middle(a) - globe.deck.scrollLeft) ? b : a);
     if (globe.aim && near !== globe.aim) return;   // 正滑向点中的那张，路过的不算
     globe.aim = null;
-    if (near !== globe.active) mark(near);
+    if (near !== globe.active) { shrink(); mark(near); globe.shut = null }
+    if (near !== globe.shut) settle(140);
   };
   globe.deck.onpointerdown = () => { globe.aim = null };
   globe.deck.onwheel = e => { globe.aim = null; if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); globe.deck.scrollLeft += e.deltaY } };
@@ -1053,11 +1089,9 @@ function atlas(out, cfg, cat, dishes) {
     const px = at => { const [x, y] = flat2(at); return [(x - view[0]) / view[2] * W, (y - view[1]) / view[3] * full] };
     globe.pins.replaceChildren(...items.map(i => {
       const b = i.button = el('button', 'pin' + (i.slug ? ' food' : ''), i.text || title(i.slug), ...(i.count ? [el('small', '', String(i.count))] : []));
-      let mouse;
-      b.onpointerdown = e => { mouse = e.pointerType === 'mouse' };
-      b.onclick = () => {
+      b.onclick = e => {
         if (i.open) return i.open();
-        if (!mouse && globe.active !== i) return pick(i);
+        if (!globe.mouse || !e.detail) { pick(i); return grow(i) }
         card();
         location.hash = `#${lang}-r-${i.slug}`;
       };
@@ -1113,6 +1147,7 @@ function atlas(out, cfg, cat, dishes) {
     const key = country?.id || region?.id || 'world', f = DATA.map.frames[key], W = globe.box.clientWidth;
     if (!W) return;
     // 从地图上边到底部栏之间全用上，每一层都一样高
+    shrink();
     const room = Math.max(320, innerHeight - globe.box.getBoundingClientRect().top - scrollY - $('#bar').offsetHeight - 14), pad = 14;
     const H = globe.H = Math.round(Math.min(room, W * 1.8)), run = ++globe.run, moved = globe.key !== key, was = globe.region, from = globe.view;
     globe.box.style.height = H + 'px';
@@ -1158,7 +1193,7 @@ function atlas(out, cfg, cat, dishes) {
         }));
       }
       pins(W, H, free, to);
-      if (cards.length) pick(cards[globe.last[key]] || cards[0], 'instant');
+      if (cards.length) { pick(cards[globe.last[key]] || cards[0], 'instant'); settle(250) }
     };
     if (still || !moved || !from || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
     globe.pins.replaceChildren();
@@ -1452,10 +1487,12 @@ function go(hash, keepScroll) {
   const m = hash.match(/^#(zh|en)-([rp])-(.+)$/), e = m && document.getElementById(hash.slice(1));
   if (!e) return show();
   lang = m[1];
+  // 从目录进菜谱留一条记录，手机上滑一下就能退回目录；其他跳转不留，免得要退很多次
+  const step = !dish && location.hash !== hash ? 'pushState' : 'replaceState';
   if (m[2] === 'r') dish = m[3];
   else if (!dish) dish = DATA.dishes.zh[0][0];
   store.set('lang', lang);
-  try { history.replaceState(null, '', hash) } catch (err) {}
+  try { history[step](null, '', hash) } catch (err) {}
   const y = scrollY;
   document.getElementById(`${lang}-r-${dish}`).sync();
   show();
