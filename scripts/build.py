@@ -9,6 +9,8 @@ import os
 import re
 import sys
 
+from dotmap import maps
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'pages', 'index.html')
 
@@ -16,8 +18,8 @@ LANG = {
     'zh': {'dir': '', 'name': '中文', 'cards': '原理卡', 'used': '适用于', 'why': '原理', 'here': '在这道菜里', 'others': '别的菜里', 'method': '做法', 'ref': '备查',
            'risk': '容易翻车', 'risks': '哪里容易翻车', 'at': {'备料': '备料', '做法': '做法'}, 'notes': '注意事项', 'sep': '、',
            'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '两个版本',
-           'home': '目录', 'find': '搜菜名，中文、英文、拼音都行', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'legend': '🕒 越多，备菜越久（估的）。🌶️ 会辣。', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '想吃哪种口感，就点开哪一类。一道菜可以同时在几类里。', 'empty': '还没有菜：', 'count': '%s 道',
-           'cuisineHint': '还没买菜？先选想吃的，再看要买什么。',
+           'home': '目录', 'find': '搜菜名，中文、英文、拼音都行', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'legend': '🕒 越多，备菜越久（估的）。🌶️ 会辣。', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '今天想吃什么口感？', 'empty': '还没有菜：', 'count': '%s 道',
+           'cuisineHint': '点地图，看那里的菜。', 'world': '世界',
            'foodHint': '冰箱里有什么就点什么，可以点多个。点了肉，下面还能选部位，小字是适合的做法。灰色的还没有对应的菜。',
            'mains': '肉、菜和主食', 'pantry': '小料和调料', 'pantryHint': '家里有的都点上，点过的会记住。每道菜下面会写还差哪些。', 'results': '能做的菜',
            'season': '调料：', 'seasonNeed': '调料还差：', 'seasonSkip': '可省：', 'seasonAll': '调料齐了', 'pickMain': '调料记下了。再点一样肉、菜或主食，看看能做什么。',
@@ -38,8 +40,8 @@ LANG = {
     'en': {'dir': 'en/', 'name': 'English', 'cards': 'Principle cards', 'used': 'Used in', 'why': 'The principle', 'here': 'In this dish', 'others': 'In other dishes', 'method': 'Method', 'ref': 'Reference',
            'risk': 'Easy to get wrong', 'risks': 'Where it goes wrong', 'at': {'Prep': 'prep', 'Method': 'method'}, 'notes': 'Kitchen notes', 'sep': ', ',
            'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Two versions',
-           'home': 'Menu', 'find': 'Search dishes by name', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'legend': 'More 🕒 = longer prep (estimated). 🌶️ = spicy.', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'Open the texture you feel like. A dish can sit in more than one.', 'empty': 'No dishes yet: ', 'count': '%s',
-           'cuisineHint': "Haven't shopped yet? Pick a dish first, then see what to buy.",
+           'home': 'Menu', 'find': 'Search dishes by name', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'legend': 'More 🕒 = longer prep (estimated). 🌶️ = spicy.', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'What do you feel like eating?', 'empty': 'No dishes yet: ', 'count': '%s',
+           'cuisineHint': 'Tap the map to see dishes from there.', 'world': 'World',
            'foodHint': 'Tap what is in your fridge. You can pick several. After picking a meat, you can choose the cut; the small print says what it suits. Gray ones have no dishes yet.',
            'mains': 'Meat, vegetables and staples', 'pantry': 'Aromatics and seasonings', 'pantryHint': 'Tap everything you have at home. Your picks are remembered. Each dish then lists what is missing.', 'results': 'What you can cook',
            'season': 'Seasonings: ', 'seasonNeed': 'Seasonings missing: ', 'seasonSkip': 'optional: ', 'seasonAll': 'You have all the seasonings', 'pickMain': 'Seasonings saved. Now tap a meat, vegetable or staple to see what you can cook.',
@@ -402,7 +404,7 @@ def build():
             lost += [] if f'\n## {plan["table"][lang]}\n' in md else [plan['table'][lang]]
             if lost:
                 raise SystemExit(f'recipes/amounts.json 里 {name} 的这些文字在菜谱里找不到 / not found in the recipe: {lost}')
-    data = json.dumps({'lang': LANG, 'amounts': amounts, 'dishes': dishes, 'md': texts, 'uses': uses, 'catalog': catalog}, ensure_ascii=False).replace('</', '<\\/')
+    data = json.dumps({'lang': LANG, 'amounts': amounts, 'dishes': dishes, 'md': texts, 'uses': uses, 'catalog': catalog, 'maps': maps(catalog)}, ensure_ascii=False).replace('</', '<\\/')
     page = (f'<!DOCTYPE html>\n<html lang="zh"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>Don\'t Cook Blind</title>'
             '<meta name="claude:search" content="A bilingual Chinese and English cookbook for beginners. Pick a dish by region or by the ingredients at hand, choose your hob and pan, then follow folded steps that explain the physics and chemistry behind each one. 中英双语菜谱：先懂原理，再动手做饭。">'
@@ -431,7 +433,15 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 .chip small{display:block;color:#777;font-size:13px;line-height:1.4}.chip.on small{color:#fff}.parts .place{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px}.parts{margin:10px 0 0;padding:10px 12px;border-left:3px solid #a33c12;background:#faf6f1;border-radius:4px}.parts p{margin:0 0 8px}.chip:disabled,.chip.none:not(.on){color:#999;background:#f5f5f5;border-color:#eee}
 .place>summary small{margin-left:10px;color:#666}.place[open]:has(>.chips)>summary small{display:none}.place .dish{background:none;border:0;border-top:1px solid #eadfd5;border-radius:0;margin:0;padding:12px 0}.place .place{padding:0 10px}.place h3{margin:12px 0 4px!important}
 select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;border-radius:8px;padding:5px 10px}
-.extra{margin-top:36px;border-style:dashed}.extra b{color:#a33c12}
+.extra{margin-top:28px;padding:18px 16px;border:0;border-radius:18px;background:#f6eee8}.extra b{color:#a33c12;font-size:17px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px;color:#999;font-size:15px}.crumbs button{padding:6px 8px 6px 0;border:0;background:none}.crumbs b{color:#222;padding:6px 0}
+.map{position:relative;margin:10px auto 6px}.map svg{display:block;width:100%;height:auto}.map path{fill:none;stroke-linecap:round;stroke:#e9e2db;stroke-width:.78}
+.map .hit{stroke:transparent;stroke-width:1.1;cursor:pointer}.map .soon{stroke:#d8cbc0}.map .has{stroke:#d08a68}.map .now{stroke:#a33c12}
+.pin{position:absolute;transform:translate(-50%,-50%);display:flex;gap:5px;padding:4px 9px;border:0;border-radius:14px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.4;white-space:nowrap;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-8px -4px}.pin small{color:#a33c12;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
+.list h2{margin:22px 0 2px}.list h2 small{margin-left:8px;color:#777;font-weight:400;font-size:15px}.list .dish{border:0;border-top:1px solid #eee;border-radius:0;margin:0;padding:14px 0}.list .legend{margin:0 0 10px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
+.tile{position:relative;overflow:hidden;aspect-ratio:1/.86;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:14px;border:0;border-radius:18px;color:#fff}.tile b{position:relative;font-size:19px;line-height:1.3}.tile small{position:relative;margin-top:2px;font-size:14px}
+.tile svg{position:absolute;right:-6px;bottom:-6px;width:72%;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.3}
 .chain{list-style:none;padding:0;margin:14px 0}.chain>li{position:relative;margin:0;padding:0 0 14px 40px;scroll-margin-top:70px}
 .chain>li::before{content:"";position:absolute;left:14px;top:30px;bottom:-2px;width:2px;background:#eadfd5}.chain>li:last-child::before{display:none}
 .num{position:absolute;left:0;top:0;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;box-sizing:border-box;line-height:28px}.full>.num{color:#fff;background:#a33c12}
@@ -742,6 +752,8 @@ function setup(main) {
 let lang = store.get('lang') || 'zh';
 let dish = '';  // 空的就是目录
 let tab = 'cuisine';
+let spot = [];   // 地图点到哪：[大洲, 国家, 菜系]
+let feel = '';   // 点开的口感
 const picked = new Set();
 // 家里的小料和调料不常变，点过的存下来
 const spiceIds = new Set(DATA.catalog.seasonings.flatMap(g => g.items.map(i => i.id)));
@@ -819,7 +831,8 @@ function bar() {
     b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`;
     b.append(el('span', '', DATA.lang[lang][key]));
     b.setAttribute('aria-pressed', tab === id);
-    b.onclick = () => { tab = id; menu(); scrollTo(0, 0); if (id === 'find') finder.input.focus() };
+    // 再点一次正开着的那一格，就回到它的第一层
+    b.onclick = () => { if (tab === id) { spot = []; feel = '' } tab = id; menu(); scrollTo(0, 0) };
     return b;
   }));
 }
@@ -832,7 +845,92 @@ function find() {
   const flat = t => t.toLowerCase().replace(/[\s\-'’]/g, ''), q = flat(finder.input.value);
   const names = slug => ['zh', 'en'].map(l => DATA.dishes[l].find(d => d[0] === slug)[1]).concat(slug);
   const hits = q ? DATA.dishes[lang].map(d => d[0]).filter(slug => names(slug).some(n => flat(n).includes(q))) : [];
-  finder.list.replaceChildren(...(hits.length ? hits.map(s => dishLink(s)) : q ? [el('p', 'hint', DATA.lang[lang].noHit)] : []));
+  $('#menu .extra')?.toggleAttribute('hidden', !!q);
+  finder.list.replaceChildren(...(hits.length ? [listOf('', hits)] : q ? [el('p', 'hint', DATA.lang[lang].noHit)] : []));
+}
+
+// 一组菜：标题、图例、菜名。地图、口感和搜索共用
+function listOf(title, slugs) {
+  const cfg = DATA.lang[lang];
+  return el('div', 'list', ...(title ? [el('h2', '', title, el('small', '', cfg.count.replace('%s', slugs.length)))] : []),
+    el('p', 'hint legend', cfg.legend), ...slugs.map(s => dishLink(s)));
+}
+function step(cls, click, ...kids) {
+  const b = el('button', cls, ...kids);
+  b.onclick = () => { click(); menu(); scrollTo(0, 0) };
+  return b;
+}
+// 最后一项是现在的位置，前面的都能点回去
+function crumbs(...steps) {
+  const last = steps.pop();
+  return el('div', 'crumbs', ...steps.flatMap(([name, click]) => [step('', click, name), '›']), el('b', '', last[0]));
+}
+
+// 地图上写地名，不写“某某菜”；没列的用目录里的名字
+const SHORT = {
+  cn: {zh: '中餐', en: 'China'}, jp: {zh: '日本', en: 'Japan'}, kr: {zh: '韩国', en: 'Korea'}, th: {zh: '泰国', en: 'Thailand'}, vn: {zh: '越南', en: 'Vietnam'},
+  sea: {zh: '东南亚其他地方', en: 'the rest of Southeast Asia'}, in: {zh: '印度', en: 'India'}, me: {zh: '土耳其和中东', en: 'Turkey and the Middle East'},
+  it: {zh: '意大利', en: 'Italy'}, fr: {zh: '法国', en: 'France'}, es: {zh: '西班牙', en: 'Spain'}, gr: {zh: '希腊', en: 'Greece'}, de: {zh: '德国', en: 'Germany'}, uk: {zh: '英国', en: 'UK'}, ee: {zh: '东欧', en: 'Eastern Europe'},
+  us: {zh: '美国', en: 'USA'}, mx: {zh: '墨西哥', en: 'Mexico'}, caribbean: {zh: '加勒比', en: 'the Caribbean'}, pe: {zh: '秘鲁', en: 'Peru'}, br: {zh: '巴西', en: 'Brazil'}, ar: {zh: '阿根廷', en: 'Argentina'},
+  ma: {zh: '北非', en: 'North Africa'}, et: {zh: '埃塞俄比亚', en: 'Ethiopia'}, wa: {zh: '西非', en: 'West Africa'}, au: {zh: '澳大利亚和新西兰', en: 'Australia and NZ'},
+};
+
+// 口感的方块：底色和一笔画的图案
+const TILES = {
+  crisp: ['#a8551b', '<path d="M8 70l14-22 12 14 14-30 13 24 12-16 19 30M14 92l12-14 14 12 16-16 14 14 20-10"/>'],
+  tender: ['#b0544a', '<path d="M50 12c16 22 26 34 26 50a26 26 0 0 1-52 0c0-16 10-28 26-50zM38 64c0 8 5 13 12 14"/>'],
+  melting: ['#6b3226', '<path d="M18 10c12 20-10 34 2 54s-4 22 2 30M40 10c12 20-10 34 2 54s-4 22 2 30M62 10c12 20-10 34 2 54s-4 22 2 30M84 10c12 20-10 34 2 54s-4 22 2 30"/>'],
+  saucy: ['#96291c', '<path d="M4 26h92M16 26v34a8 8 0 0 0 16 0V44a8 8 0 0 1 16 0v36a8 8 0 0 0 16 0V50a8 8 0 0 1 16 0v10a6 6 0 0 0 12 0V26"/>'],
+  creamy: ['#86683a', '<path d="M52 52c4-6 14-2 12 7s-18 13-26 2 0-32 18-32 34 14 30 34-26 32-44 26S12 64 14 46 34 12 54 12"/>'],
+  crunchy: ['#4a7530', '<path d="M50 94V34M50 80C24 80 12 58 14 26c24 2 36 18 36 40M50 72c0-26 12-44 36-48 4 32-10 52-36 54M50 52L32 40M50 60l20-16"/>'],
+  chewy: ['#7d5a3a', '<path d="M4 34c18-24 34 24 52 0s26-8 40 0M4 54c18-24 34 24 52 0s26-8 40 0M4 74c18-24 34 24 52 0s26-8 40 0"/>'],
+  loose: ['#866010', '<path d="M20 26l8-8M50 20l10 4M80 28l-6 10M26 52l10 4M56 46l-6 10M82 58l-10 4M18 82l8-8M46 78l10 4M78 84l-6-9"/>'],
+};
+
+// 点阵地图：世界 → 大洲 → 国家（有菜系的再进一层）。地名是真按钮，点那块地也一样
+function atlas(out, cfg, cat, dishes) {
+  const name = p => (SHORT[p.id] || p)[lang].split(/（| \(/)[0];
+  const under = p => [p, ...(p.cuisines || []), ...(p.countries || []).flatMap(c => [c, ...(c.cuisines || [])])].map(x => x.id);
+  const got = p => dishes.filter(([, d]) => under(p).includes(d.cuisine)).map(([s]) => s);
+  const region = cat.regions.find(r => r.id === spot[0]);
+  const country = region?.countries.find(c => c.id === spot[1]);
+  const deep = country && DATA.maps[country.id] ? country : null;   // 国家自己有一张图
+  const cuisine = deep?.cuisines.find(c => c.id === spot[2]);
+  const here = deep || region, map = DATA.maps[here ? here.id : 'world'];
+  const kids = deep ? deep.cuisines : region ? region.countries : cat.regions;
+  const now = deep ? cuisine : country;
+  const open = p => {
+    if (!region) {
+      const full = p.countries.filter(c => got(c).length);
+      spot = [p.id, ...(full.length === 1 && !DATA.maps[full[0].id] ? [full[0].id] : [])];  // 只有一个国家有菜，直接列出来
+    } else spot = deep ? [region.id, deep.id, p.id] : [region.id, p.id];
+  };
+  if (region) out.push(crumbs([cfg.world, () => { spot = [] }], ...(deep ? [[name(region), () => { spot = [region.id] }]] : []), [name(here)]));
+  else out.push(el('p', 'hint', cfg.cuisineHint));
+
+  const box = el('div', 'map'), pins = [], chips = [];
+  const owner = id => region ? kids.find(k => k.id === id) : kids.find(r => r.countries.some(c => c.id === id));
+  const filled = id => got(region ? owner(id) : owner(id).countries.find(c => c.id === id)).length;
+  const line = dots => dots.map(([x, y]) => `M${x + .5} ${y + .5}h0`).join('');
+  box.innerHTML = `<svg viewBox="0 0 ${map.cols} ${map.rows}" aria-hidden="true">` + Object.entries(map.dots).map(([id, dots]) =>
+    `<path class="${!id ? '' : !filled(id) ? 'soon' : !now || now.id === id ? (now ? 'now' : 'has') : 'has'}" d="${line(dots)}"/>` + (id && filled(id) ? `<path class="hit" data-id="${id}" d="${line(dots)}"/>` : '')).join('') + '</svg>';
+  box.style.maxWidth = `calc(56vh * ${(map.cols / map.rows).toFixed(3)})`;
+  const pick = p => { open(p); menu(); scrollTo(0, 0) };
+  box.querySelectorAll('.hit').forEach(h => { h.onclick = () => pick(owner(h.dataset.id)) });
+  kids.filter(p => got(p).length).forEach(p => {
+    const at = map.labels[p.id];
+    const b = el('button', (at ? 'pin' : 'chip') + (now?.id === p.id ? ' on' : ''), name(p), el('small', '', String(got(p).length)));
+    b.setAttribute('aria-pressed', now?.id === p.id);
+    b.onclick = () => pick(p);
+    if (at) b.style.cssText = `left:${at[0] / map.cols * 100}%;top:${at[1] / map.rows * 100}%`;
+    (at ? pins : chips).push(b);
+  });
+  box.append(...pins);
+  out.push(box);
+  if (chips.length) out.push(el('div', 'chips', ...chips));
+  const none = kids.filter(p => !got(p).length).map(name);
+  if (now) out.push(listOf(name(now), got(now)));
+  else if (none.length) out.push(el('p', 'hint', cfg.empty + none.join(cfg.sep)));
 }
 
 function menu() {
@@ -840,33 +938,22 @@ function menu() {
   finder.input.placeholder = cfg.find;
   finder.input.setAttribute('aria-label', cfg.find);
   bar();
+  $('#fold').hidden = tab !== 'food';  // 只有“材料”这一格有能收起的块
   if (tab === 'find') {
     out.push(finder.input, finder.list);
-    find();
   } else if (tab === 'texture') {
-    out.push(el('p', 'hint', cfg.textureHint));
-    cat.textures.forEach(t => {
-      const got = dishes.filter(([, d]) => d.texture.includes(t.id));
-      out.push(group('texture-' + t.id, t[lang], cfg.count.replace('%s', got.length), ...got.map(([s]) => dishLink(s))));
-    });
+    const got = id => dishes.filter(([, d]) => d.texture.includes(id)).map(([s]) => s);
+    const t = cat.textures.find(t => t.id === feel);
+    if (t) out.push(crumbs([cfg.byTexture, () => { feel = '' }], [t[lang]]), listOf(t[lang], got(t.id)));
+    else out.push(el('p', 'hint', cfg.textureHint), el('div', 'tiles', ...cat.textures.map(t => {
+      const [color, art] = TILES[t.id] || ['#7a5a45', ''];
+      const b = step('tile', () => { feel = t.id }, el('b', '', t[lang]), el('small', '', cfg.count.replace('%s', got(t.id).length)));
+      b.style.background = color;
+      b.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 100 100" aria-hidden="true">${art}</svg>`);
+      return b;
+    })));
   } else if (tab === 'cuisine') {
-    out.push(el('p', 'hint', cfg.cuisineHint));
-    // 大洲 → 国家 → 菜系。空的只列名字
-    const within = p => dishes.filter(([, d]) => [p, ...(p.cuisines || []), ...(p.countries || []).flatMap(c => [c, ...(c.cuisines || [])])].some(x => x.id === d.cuisine));
-    const split = list => {
-      const empty = list.filter(p => !within(p).length).map(p => p[lang]);
-      return [list.filter(p => within(p).length), empty.length ? [el('p', 'hint', cfg.empty + empty.join(cfg.sep))] : []];
-    };
-    const fold = (p, kids) => group(p.id, p[lang], within(p).length ? cfg.count.replace('%s', within(p).length) : '', ...kids);
-    const country = c => {
-      const [full, rest] = split(c.cuisines || []);
-      const direct = dishes.filter(([, d]) => d.cuisine === c.id).map(([s]) => dishLink(s));
-      return fold(c, [...direct, ...full.flatMap(x => [el('h3', '', x[lang]), ...within(x).map(([s]) => dishLink(s))]), ...rest]);
-    };
-    cat.regions.forEach(g => {
-      const [full, rest] = split(g.countries);
-      out.push(fold(g, [...full.map(country), ...rest]));
-    });
+    atlas(out, cfg, cat, dishes);
   } else {
     out.push(el('p', 'hint', cfg.foodHint), el('h3', '', cfg.mains));
     const uses = (d, id) => d.ingredients.includes(id) || d.seasonings.some(x => x.replace('?', '') === id);
@@ -921,7 +1008,7 @@ function menu() {
     const hits = dishes.map(([s, d]) => [s, d, d.ingredients.filter(i => has(d, i)), d.ingredients.filter(i => !has(d, i))])
       .filter(h => h[2].length).sort((a, b) => a[3].length - b[3].length || (anySpice ? must(a[1]).length - must(b[1]).length : 0));
     out.push(el('h3', '', cfg.results));
-    if (hits.length) out.push(...hits.map(([s, d, have, need]) => {
+    if (hits.length) out.push(el('p', 'hint legend', cfg.legend), ...hits.map(([s, d, have, need]) => {
       const link = dishLink(s, need.length ? cfg.have + have.map(i => haveName(d, i)).join(cfg.sep) + ' · ' + cfg.need + need.map(i => needName(d, i)).join(cfg.sep) : cfg.all);
       link.append(el('small', 'note', spiceNote(d)));
       tips(d).forEach(t => link.append(el('small', 'tip', t)));
@@ -929,10 +1016,10 @@ function menu() {
     }));
     else out.push(el('p', 'hint', [...picked].some(i => !spiceIds.has(i)) ? cfg.noDish : anySpice ? cfg.pickMain : cfg.none));
   }
-  out.splice(1, 0, el('p', 'hint legend', cfg.legend));
   const extra = el('a', 'dish extra', el('b', '', cfg.course), el('small', '', cfg.courseNote));
   extra.href = `#${lang}-course`;
-  $('#menu').replaceChildren(el('h1', '', "Don't Cook Blind"), ...out, ...(tab === 'find' ? [] : [extra]));
+  $('#menu').replaceChildren(el('h1', '', "Don't Cook Blind"), ...out, ...(tab === 'find' ? [extra] : []));
+  if (tab === 'find') find();
 }
 
 // Course：自己挑四道或六道，连成一套。每一格有一个类型（只是位置的名字，放什么菜都行）和一道菜
@@ -1087,6 +1174,7 @@ function show() {
   // 从 course 点进来的菜，返回时回到 course
   $('#home').textContent = '‹ ' + (dish && page === 'course' ? 'Course' : DATA.lang[lang].home);
   $('#fold').textContent = DATA.lang[lang].fold;
+  $('#fold').hidden = false;
   $('#md').textContent = DATA.lang[lang].forAI;
   $('#lang').textContent = DATA.lang[lang === 'zh' ? 'en' : 'zh'].name;
   if (!dish) page === 'course' ? coursePage() : menu();
