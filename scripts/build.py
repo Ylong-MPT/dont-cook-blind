@@ -439,11 +439,12 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;border-radius:8px;padding:5px 10px}
 .extra{margin-top:28px;padding:18px 16px;border:0;border-radius:18px;background:#f6eee8}.extra b{color:#a33c12;font-size:17px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px;color:#999;font-size:15px}.crumbs button{padding:6px 8px 6px 0;border:0;background:none}.crumbs b{color:#222;padding:6px 0}
-.map-hint{margin:4px 0 6px;padding:6px 0}.map{position:relative;overflow:hidden;margin:10px 0 0;border-radius:18px;background:#e9f0f2}.map svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%}
-.land-tray{overflow:hidden}.map.moving .land,.map.moving .layer{pointer-events:none}
-.land path{fill:#ddd6cd;stroke:#fff;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .5s}.land .far path{fill:color-mix(in srgb,var(--c) 42%,#f1ece5);cursor:pointer}.land .far .has{fill:var(--c)}.land.in .far path{fill:#ddd6cd;cursor:default}
+.map-hint{margin:4px 0 6px;padding:6px 0}.map{position:relative;overflow:hidden;margin:10px 0 0;border-radius:22px;background:#dfe9e3}.map svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%}
+.map.moving .land,.map.moving .layer{pointer-events:none}
+.land path{fill:#ddd6cd;stroke:#fff;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .5s}
 .layer{opacity:0;pointer-events:none;transition:opacity .45s}.layer.on{opacity:1;pointer-events:auto}.layer .has{fill:var(--c);cursor:pointer}.layer .home{fill:#f3e6d6}.layer .area{fill:color-mix(in srgb,var(--c) 78%,#4a2410);cursor:pointer}.layer.back .has,.layer.back .area{fill:#ddd6cd;cursor:default}
-.lands{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px;margin-top:12px}.lands button{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8px 16px;border:0;border-radius:18px;color:#2a1a10;text-align:left}.lands b{font-size:19px;line-height:1.25}.lands small{font-size:14px;color:inherit}@media(min-width:600px){.lands{grid-template-columns:1fr 1fr 1fr}}
+.isles{opacity:0;pointer-events:none;transition:opacity .45s}.map.sea .isles{opacity:1;pointer-events:auto}.map.sea .land{opacity:0;pointer-events:none}.isles path{stroke-linejoin:round;vector-effect:non-scaling-stroke}.rings{fill:none;transition:opacity .2s}.map.moving .rings{opacity:0}.isle{fill:var(--c);stroke:var(--c);stroke-width:1;cursor:pointer;transition:filter .2s}.isle:hover{filter:brightness(1.08)}
+.port{position:absolute;display:flex;flex-direction:column;align-items:center;padding:4px;border:0;background:none;color:#fffaf0;font-weight:700;line-height:1.12;text-align:center;text-shadow:1.5px 0 var(--c),-1.5px 0 var(--c),0 1.5px var(--c),0 -1.5px var(--c),1px 1px var(--c),-1px -1px var(--c),1px -1px var(--c),-1px 1px var(--c);transform:translate(-50%,-50%)}.pins>.port{animation:none}.port svg{position:static;width:2.2em;height:2.2em;margin-bottom:.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
 .pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{z-index:1;color:#fff;background:#a33c12}.pin.on small{color:#fff}
 .bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
@@ -912,6 +913,15 @@ const TILES = {
 // 轮廓在 DATA.map（scripts/map_shapes.py 生成），每道菜的来源地在 catalog.json 的 place；place 是 null 的归到“各地都有”
 const HUES = ['#e3935f', '#7fae7b', '#6fa3c7', '#dcb04a', '#bb88ab', '#5daaa1', '#d27b78', '#9191c8'];
 const HUB = {cn: [106, 34.5], fr: [2.4, 46.8], us: [-98, 39]};
+// 主界面的六座岛。keep：只留这个范围里的陆地；at：图案和名字的位置（都是地图坐标）；phone、wide：在竖屏、宽屏里占的格子（占宽高的几分之几）
+const ISLES = {
+  'north-america': {c: '#2f6680', keep: [0, 185, 320, 482], at: [182, 330], phone: [.03, .03, .49, .27], wide: [.03, .06, .32, .4], art: '<path d="M17 26c-3-8 0-19 8-21 8-1 13 6 10 13-2 6-9 10-16 10l-5 4c1 4-3 6-5 3-4 1-5-3-2-5-2-3 2-6 5-3zM28 10c2 1 3 3 3 5"/>'},
+  europe: {c: '#66743a', keep: [430, 205, 657, 397], at: [590, 296], phone: [.54, .03, .43, .23], wide: [.38, .06, .27, .3], art: '<path d="M8 18h24v11a5 5 0 0 1-5 5H13a5 5 0 0 1-5-5zM8 22H4v4h4M32 22h4v4h-4M6 18c2-7 26-7 28 0M18 12a2 2 0 1 1 4 0"/>'},
+  asia: {c: '#b4492a', keep: [540, 140, 999, 530], at: [748, 326], phone: [.37, .27, .6, .32], wide: [.62, .08, .36, .48], art: '<path d="M5 20h30c0 8-5 12-10 14v2H15v-2C10 32 5 28 5 20zM21 20L33 6M26 20L38 9M10 15c-2-3 2-4 0-8M16 15c-2-3 2-4 0-8"/>'},
+  'south-america': {c: '#a8690f', keep: [244, 460, 374, 690], at: [317, 524], phone: [.04, .33, .35, .33], wide: [.13, .5, .2, .45], art: '<path d="M28 12c5 10-4 22-21 23 8-5 11-11 12-17 1-7 6-9 9-6zM27 11c0-3 2-5 6-5"/>'},
+  africa: {c: '#7c4362', keep: [418, 386, 622, 606], at: [533, 456], phone: [.1, .69, .42, .28], wide: [.39, .43, .24, .43], art: '<path d="M4 29h32c-1 4-4 6-8 6H12c-4 0-7-2-8-6zM8 29c6-3 9-9 10-17h4c1 8 4 14 10 17M17 12a3 3 0 1 1 6 0M13 23c4 2 10 2 14 0"/>'},
+  oceania: {c: '#2b7a6c', keep: [780, 505, 970, 650], at: [842, 567], phone: [.52, .7, .45, .24], wide: [.68, .63, .28, .31], art: '<path d="M5 20h30l-4 13H9zM5 20c1-9 29-9 30 0M13 17l3-4M20 16v-4M27 17l-3-4"/>'},
+};
 const flat2 = ([lon, lat]) => [(lon + 169) / 360 * 1000, 500 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 500 / Math.PI];
 const globe = {key: '', view: null, run: 0, last: {}};
 
@@ -932,14 +942,32 @@ function atlas(out, cfg, cat, dishes) {
 
   if (!globe.box) {
     globe.box = el('div', 'map');
-    globe.box.innerHTML = '<svg class="land" aria-hidden="true"></svg><svg class="lines" aria-hidden="true"></svg><div class="pins"></div><div class="deck"></div>';
-    [globe.land, globe.lines, globe.pins, globe.deck] = globe.box.children;
-    globe.land.innerHTML = cat.regions.map((r, i) => `<g class="far" data-r="${r.id}" style="--c:${HUES[i % 8]}">` + DATA.map.world.filter(([c]) => c === r.id).map(([, id, d]) =>
-      `<path class="${r.countries.some(c => c.id === id && got(c).length) ? 'has' : ''}" d="${d}"/>`).join('') + '</g>').join('');
+    globe.box.innerHTML = '<svg class="land" aria-hidden="true"></svg><svg class="isles" aria-hidden="true"></svg><svg class="lines" aria-hidden="true"></svg><div class="pins"></div><div class="deck"></div>';
+    [globe.land, globe.isles, globe.lines, globe.pins, globe.deck] = globe.box.children;
+    globe.land.innerHTML = '<g>' + DATA.map.world.map(([, , d]) => `<path d="${d}"/>`).join('') + '</g>';
+    // 每座岛：挑出范围里的陆地，量出边界
+    const ids = cat.regions.map(r => r.id).filter(id => ISLES[id]);
+    ids.forEach(id => {
+      const isle = ISLES[id], [x0, y0, x1, y1] = isle.keep, box = isle.box = [1e9, 1e9, -1e9, -1e9];
+      isle.d = DATA.map.world.filter(([r]) => r === id).flatMap(([, , d]) => d.match(/M[^M]+/g)).filter(part => {
+        const n = part.match(/-?[\d.]+/g).map(Number), x = n.filter((_, i) => !(i % 2)), y = n.filter((_, i) => i % 2);
+        const b = [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)];
+        if (b[0] < x0 || b[1] < y0 || b[2] > x1 || b[3] > y1 || (b[2] - b[0]) * (b[3] - b[1]) < 25) return false;   // 太碎的小岛不画
+        box.forEach((v, i) => { box[i] = i < 2 ? Math.min(v, b[i]) : Math.max(v, b[i]) });
+        return true;
+      }).join('');
+    });
+    const each = (cls, extra) => ids.map(id => `<path class="${cls}" data-r="${id}" ${extra(id)} d="${ISLES[id].d}"/>`).join('');
+    // 水纹：同一条海岸线，由宽到窄叠几层
+    globe.isles.innerHTML = '<g class="rings">' + [['#d3e1da', 30], ['#dfe9e3', 27], ['#cbdcd4', 18], ['#dfe9e3', 15], ['#fffaf0', 6]].map(([c, w]) => each('', () => `stroke="${c}" stroke-width="${w}"`)).join('') + '</g>' + each('isle', id => `style="--c:${ISLES[id].c}"`);
   }
   const layer = (id, html) => globe.land.querySelector(`[data-layer="${id}"]`) || (globe.land.insertAdjacentHTML('beforeend', `<g class="layer" data-layer="${id}">${html()}</g>`), globe.land.lastChild);
   const hue = {};
   if (region) full(region).forEach((c, i) => { hue[c.id] = HUES[i % 8] });
+  globe.isles.onclick = e => {
+    const r = cat.regions.find(r => r.id === e.target.dataset.r);
+    if (r && !region && got(r).length) zoom(r);
+  };
   const near = region && layer(region.id, () => DATA.map.near[region.id].map(([, id, d]) => `<path data-c="${id}" class="${hue[id] ? 'has' : ''}" style="--c:${hue[id] || ''}" d="${d}"/>`).join('')
     + full(region).filter(c => !deepOf(c)).flatMap(got).map(s => [s, cat.dishes[s].place?.area]).filter(([, a]) => DATA.map.areas[a]).map(([s, a]) =>
       `<path class="area" data-s="${s}" style="--c:${hue[full(region).find(c => got(c).includes(s)).id]}" d="${DATA.map.areas[a]}"/>`).join(''));
@@ -961,7 +989,7 @@ function atlas(out, cfg, cat, dishes) {
   globe.land.onclick = e => {
     const path = e.target.closest('path');
     if (!path) return card();
-    if (!region) { const r = cat.regions.find(r => r.id === path.parentNode.dataset.r); return r && got(r).length && zoom(r) }
+    if (!region) return;
     const c = full(region).find(c => c.id === path.dataset.c);
     if (!country && deepOf(c)) return dive(c);
     const hit = items.find(i => i.slug && (path.dataset.s ? i.slug === path.dataset.s : path.dataset.a ? cat.dishes[i.slug].place.area === path.dataset.a : c && got(c).includes(i.slug)));
@@ -1084,69 +1112,77 @@ function atlas(out, cfg, cat, dishes) {
   globe.show = still => {
     const key = country?.id || region?.id || 'world', f = DATA.map.frames[key], W = globe.box.clientWidth;
     if (!W) return;
-    // 从地图上边到底部栏之间全用上：放大时地图占满，世界那一层留一半给大洲的色块
-    const room = Math.max(320, innerHeight - globe.box.getBoundingClientRect().top - scrollY - $('#bar').offsetHeight - 14), pad = region ? 14 : 0;
-    const world = DATA.map.frames.world;
-    const small = Math.round(Math.min(W * world[3] / world[2], room - 190)), large = Math.round(Math.min(room, W * 1.7));
-    const H = globe.H = region ? large : small;
-    const trayHeight = Math.min(room - small - 12, W < 600 ? 480 : 220) + 12;
-    globe.lands.style.height = (trayHeight - 12) + 'px';
-    globe.tray.style.marginBottom = $('#bar').offsetHeight + 12 - parseFloat(getComputedStyle(document.body).paddingBottom) + 'px';
-    const free = region ? H - 144 : H;   // 底下 144 px 留给卡片
+    // 从地图上边到底部栏之间全用上，每一层都一样高
+    const room = Math.max(320, innerHeight - globe.box.getBoundingClientRect().top - scrollY - $('#bar').offsetHeight - 14), pad = 14;
+    const H = globe.H = Math.round(Math.min(room, W * 1.8)), run = ++globe.run, moved = globe.key !== key, was = globe.region, from = globe.view;
+    globe.box.style.height = H + 'px';
+    globe.box.style.marginBottom = $('#bar').offsetHeight + 12 - parseFloat(getComputedStyle(document.body).paddingBottom) + 'px';
+    // 六座岛各就各位；home 把真地图上的一块画面，换算成它在岛上的位置
+    const spots = {};
+    Object.entries(ISLES).forEach(([id, {box, phone, wide}]) => {
+      if (!box) return;
+      const [x, y, w, h] = W < 600 ? phone : wide, k = Math.min(w * W / (box[2] - box[0]), h * H / (box[3] - box[1]));
+      const dx = (x + w / 2) * W - (box[0] + box[2]) / 2 * k, dy = (y + h / 2) * H - (box[1] + box[3]) / 2 * k;
+      spots[id] = [k, dx, dy];
+      globe.isles.querySelectorAll(`[data-r="${id}"]`).forEach(p => p.setAttribute('transform', `translate(${dx} ${dy}) scale(${k})`));
+    });
+    const home = (id, v) => { const [k, dx, dy] = spots[id]; return [dx + v[0] * k, dy + v[1] * k, v[2] * k, v[3] * k] };
+    // 岛图和真地图永远对准同一块地方，换图时只见淡入淡出，不见跳动
+    const view = (svg, v) => svg.setAttribute('viewBox', v.join(' '));
+    const sail = (v, id) => { view(globe.isles, v); if (id) { const [k, dx, dy] = spots[id]; view(globe.land, [(v[0] - dx) / k, (v[1] - dy) / k, v[2] / k, v[3] / k]) } };
+    const look = v => { view(globe.land, v); view(globe.isles, home(region.id, v)) };
+    const port = id => { const [k, dx, dy] = spots[id], {at} = ISLES[id]; return [dx + at[0] * k, dy + at[1] * k] };
+    const free = H - 144, sea = [0, 0, W, H];   // 底下 144 px 留给卡片
     const s = Math.min((W - pad * 2) / f[2], (free - pad * 2) / f[3]), to = [f[0] + f[2] / 2 - W / s / 2, f[1] + f[3] / 2 - free / s / 2, W / s, H / s];
-    const from = globe.view, moved = globe.key !== key, run = ++globe.run;
     globe.key = key;
+    globe.region = region?.id;
+    globe.view = to;
     globe.lines.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    globe.land.classList.toggle('in', !!region);
     globe.land.querySelectorAll('.layer').forEach(g => { g.classList.toggle('on', g === near || g === deep); g.classList.toggle('back', !!deep && g === near) });
-    // 外框、SVG 和下方大洲按钮共用同一帧进度，切换方向时从当前画面继续。
-    const set = (v, height) => {
-      globe.view = v;
-      globe.box.style.height = height + 'px';
-      globe.land.setAttribute('viewBox', v.join(' '));
-      const visible = Math.max(0, Math.min(1, (large - height) / (large - small)));
-      globe.tray.style.height = trayHeight * visible + 'px';
-      globe.tray.style.opacity = visible;
-    };
     const done = () => {
       globe.run++;
-      set(to, H);
-      globe.tray.inert = !!region;
       globe.box.classList.remove('moving');
+      globe.box.classList.toggle('sea', !region);
+      region ? look(to) : sail(sea, was);
+      if (!region) {
+        globe.lines.innerHTML = '';
+        return globe.pins.replaceChildren(...cat.regions.filter(r => spots[r.id] && got(r).length).map(r => {
+          const b = el('button', 'port'), [x, y] = port(r.id);
+          b.innerHTML = `<svg viewBox="0 0 40 40" aria-hidden="true">${ISLES[r.id].art}</svg>`;
+          b.append(...name(r).split(' ').map(word => el('span', '', word)));
+          b.setAttribute('aria-label', name(r) + cfg.sep + cfg.count.replace('%s', got(r).length));
+          const {box, c} = ISLES[r.id];
+          b.style.cssText = `left:${x}px;top:${y}px;--c:${c};font-size:${Math.max(13, Math.min(24, Math.sqrt((box[2] - box[0]) * (box[3] - box[1])) * spots[r.id][0] * .112))}px`;   // 岛大字就大
+          b.onclick = () => zoom(r);
+          return b;
+        }));
+      }
       pins(W, H, free, to);
-      if (region && cards.length) pick(cards[globe.last[key]] || cards[0], 'instant');
+      if (cards.length) pick(cards[globe.last[key]] || cards[0], 'instant');
     };
     if (still || !moved || !from || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
     globe.pins.replaceChildren();
     globe.lines.innerHTML = '';
-    // 从现在的大小按比例放大或缩小，路上中心点不乱晃
-    globe.tray.inert = true;
+    // 进出大洲时动的是岛那张图，到位后换成真地图，两张正好重合；大洲和国家之间动的是真地图
+    const inland = region && was, move = inland ? look : v => sail(v, region?.id || was);
+    const a = !was ? sea : region ? from : home(was, from), b = region && !was ? home(region.id, to) : region ? to : sea;
     globe.box.classList.add('moving');
-    const startHeight = W * from[3] / from[2];
-    set(from, startHeight);
-    const time = Math.min(620, 340 + 160 * Math.abs(Math.log(to[2] / from[2])));
-    const a = [from[0] + from[2] / 2, from[1] + from[3] / 2], b = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    globe.box.classList.toggle('sea', !inland);
+    const time = Math.min(720, 360 + 180 * Math.abs(Math.log(b[2] / a[2])));
     let start;
     const frame = now => {
       if (run !== globe.run) return;
       start ??= now;
       const t = Math.min(1, (now - start) / time), k = t * t * (3 - 2 * t);
-      const height = startHeight + (H - startHeight) * k;
-      const w = from[2] * (to[2] / from[2]) ** k, part = Math.abs(to[2] - from[2]) < 1 ? k : (from[2] - w) / (from[2] - to[2]), h = w * height / W;
-      set([a[0] + (b[0] - a[0]) * part - w / 2, a[1] + (b[1] - a[1]) * part - h / 2, w, h], height);
+      const w = a[2] * (b[2] / a[2]) ** k, part = Math.abs(b[2] - a[2]) < 1 ? k : (a[2] - w) / (a[2] - b[2]), h = w * H / W;
+      const mid = i => a[i] + a[i + 2] / 2 + (b[i] + b[i + 2] / 2 - a[i] - a[i + 2] / 2) * part;
+      move([mid(0) - w / 2, mid(1) - h / 2, w, h]);
       t < 1 ? requestAnimationFrame(frame) : done();
     };
-    requestAnimationFrame(frame);
+    frame(performance.now());
     setTimeout(() => { if (run === globe.run) done() }, time + 200);  // 动画被浏览器停住时，直接到位
   };
   out.push(globe.box);
-  globe.lands = el('div', 'lands', ...cat.regions.filter(r => got(r).length).map(r => {
-    const b = el('button', '', el('b', '', name(r)), el('small', '', cfg.count.replace('%s', got(r).length)));
-    b.style.background = HUES[cat.regions.indexOf(r) % 8];
-    b.onclick = () => zoom(r);
-    return b;
-  }));
-  out.push(globe.tray = el('div', 'land-tray', globe.lands));
 }
 addEventListener('resize', () => { if (globe.box?.isConnected) globe.show(true) });
 
