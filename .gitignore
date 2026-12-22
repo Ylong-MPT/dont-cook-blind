@@ -1,2 +1,7 @@
 # 私人厨房信息，不公开
 kitchen.md
+# 脚本生成的，不进仓库；网页由 GitHub 自动生成
+pages/
+__pycache__/
+# 未覆盖菜品的草稿，先只留在本地
+uncovered/
