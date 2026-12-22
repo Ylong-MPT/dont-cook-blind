@@ -439,9 +439,11 @@ blockquote{margin:12px 0;padding:2px 14px;background:#faf6f2;border-left:3px sol
 select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #eadfd5;border-radius:8px;padding:5px 10px}
 .extra{margin-top:28px;padding:18px 16px;border:0;border-radius:18px;background:#f6eee8}.extra b{color:#a33c12;font-size:17px}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px;color:#999;font-size:15px}.crumbs button{padding:6px 8px 6px 0;border:0;background:none}.crumbs b{color:#222;padding:6px 0}
-.map{position:relative;overflow:hidden;margin:10px 0 6px;border-radius:18px;background:#e9f0f2;transition:height .7s cubic-bezier(.6,0,.3,1)}.map svg{position:absolute;left:0;top:0;display:block;width:100%}
+.map-hint{margin:4px 0 6px;padding:6px 0}.map{position:relative;overflow:hidden;margin:10px 0 0;border-radius:18px;background:#e9f0f2}.map svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%}
+.land-tray{overflow:hidden}
 .land path{fill:#ddd6cd;stroke:#fff;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .5s}.land .far path{fill:color-mix(in srgb,var(--c) 42%,#f1ece5);cursor:pointer}.land .far .has{fill:var(--c)}.land.in .far path{fill:#ddd6cd;cursor:default}
 .layer{opacity:0;pointer-events:none;transition:opacity .45s}.layer.on{opacity:1;pointer-events:auto}.layer .has{fill:var(--c);cursor:pointer}.layer .home{fill:#f3e6d6}.layer .area{fill:color-mix(in srgb,var(--c) 78%,#4a2410);cursor:pointer}.layer.back .has,.layer.back .area{fill:#ddd6cd;cursor:default}
+.lands{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px;margin-top:12px}.lands button{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8px 16px;border:0;border-radius:18px;color:#2a1a10;text-align:left}.lands b{font-size:19px;line-height:1.25}.lands small{font-size:14px;color:inherit}@media(min-width:600px){.lands{grid-template-columns:1fr 1fr 1fr}}
 .lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
 .pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{color:#fff;background:#a33c12}.pin.on small{color:#fff}
 .bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
@@ -889,7 +891,6 @@ const TILES = {
 // 地图：世界 → 大洲 → 国家，一层层放大；菜浮在它的来源地上。分的是菜，不是国界
 // 轮廓在 DATA.map（scripts/map_shapes.py 生成），每道菜的来源地在 catalog.json 的 place；place 是 null 的归到“各地都有”
 const HUES = ['#e3935f', '#7fae7b', '#6fa3c7', '#dcb04a', '#bb88ab', '#5daaa1', '#d27b78', '#9191c8'];
-const SEA = {asia: [88, 0], europe: [-6, 66], africa: [22, -43], 'north-america': [-112, 20], 'south-america': [-106, -24], oceania: [140, -47]};  // 大洲名字放在旁边的海上
 const HUB = {cn: [106, 34.5], fr: [2.4, 46.8], us: [-98, 39]};
 const flat2 = ([lon, lat]) => [(lon + 169) / 360 * 1000, 500 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 500 / Math.PI];
 const globe = {key: '', view: null, run: 0};
@@ -904,7 +905,7 @@ function atlas(out, cfg, cat, dishes) {
   const country = region?.countries.find(c => c.id === spot[1] && deepOf(c));
   const only = r => full(r).length === 1 && deepOf(full(r)[0]);   // 这个洲只有一个国家有菜，直接放大到它
   if (region) out.push(crumbs([cfg.world, () => { spot = [] }], ...(country && !only(region) ? [[name(region), () => { spot = [region.id] }]] : []), [name(country || region)]));
-  else out.push(el('p', 'hint', cfg.cuisineHint));
+  else out.push(el('p', 'hint map-hint', cfg.cuisineHint));
   const zoom = r => { spot = only(r) ? [r.id, full(r)[0].id] : [r.id]; menu(); scrollTo(0, 0) };
   const dive = c => { spot = [region.id, c.id]; menu(); scrollTo(0, 0) };
   const cuisineOf = d => cat.regions.flatMap(r => r.countries).flatMap(c => [c, ...(c.cuisines || []).map(x => x.id === 'other' ? {...x, [lang]: c[lang]} : x)]).find(c => c.id === d.cuisine);
@@ -928,8 +929,7 @@ function atlas(out, cfg, cat, dishes) {
 
   // 这一层上浮着什么
   const items = [], loose = [];
-  if (!region) cat.regions.filter(r => got(r).length).forEach(r => items.push({at: SEA[r.id], text: name(r), count: got(r).length, open: () => zoom(r)}));
-  else (country ? [country] : full(region)).forEach(c => {
+  if (region) (country ? [country] : full(region)).forEach(c => {
     if (!country && deepOf(c)) return items.push({at: HUB[c.id], text: name(c), count: got(c).length, open: () => dive(c)});
     got(c).forEach(s => {
       const {place} = cat.dishes[s];
@@ -1041,34 +1041,66 @@ function atlas(out, cfg, cat, dishes) {
   globe.show = still => {
     const key = country?.id || region?.id || 'world', f = DATA.map.frames[key], W = globe.box.clientWidth;
     if (!W) return;
-    const tall = Math.min(innerHeight - 250, 640), pad = region ? 14 : 0;
-    const H = globe.H = Math.round(region ? Math.max(320, Math.min(tall, W * Math.max(W < 600 ? 1.15 : .7, Math.min(1.4, f[3] / f[2])))) : Math.min(Math.max(320, tall), W * f[3] / f[2] + 26));
+    // 从地图上边到底部栏之间全用上：放大时地图占满，世界那一层留一半给大洲的色块
+    const room = Math.max(320, innerHeight - globe.box.getBoundingClientRect().top - scrollY - $('#bar').offsetHeight - 14), pad = region ? 14 : 0;
+    const world = DATA.map.frames.world;
+    const small = Math.round(Math.min(W * world[3] / world[2], room - 190)), large = Math.round(Math.min(room, W * 1.7));
+    const H = globe.H = region ? large : small;
+    const trayHeight = Math.min(room - small - 12, W < 600 ? 480 : 220) + 12;
+    globe.lands.style.height = (trayHeight - 12) + 'px';
+    globe.tray.style.marginBottom = $('#bar').offsetHeight + 12 - parseFloat(getComputedStyle(document.body).paddingBottom) + 'px';
     const s = Math.min((W - pad * 2) / f[2], (H - pad * 2) / f[3]), to = [f[0] + f[2] / 2 - W / s / 2, f[1] + f[3] / 2 - H / s / 2, W / s, H / s];
     const from = globe.view, moved = globe.key !== key, run = ++globe.run;
     globe.key = key;
-    globe.box.style.height = H + 'px';
-    globe.land.style.height = globe.lines.style.height = H + 'px';
     globe.lines.setAttribute('viewBox', `0 0 ${W} ${H}`);
     globe.land.classList.toggle('in', !!region);
     globe.land.querySelectorAll('.layer').forEach(g => { g.classList.toggle('on', g === near || g === deep); g.classList.toggle('back', !!deep && g === near) });
-    const set = v => { globe.view = v; globe.land.setAttribute('viewBox', v.join(' ')) };
-    const done = () => { globe.run++; set(to); pins(W, H, to); };
+    // 外框、SVG 和下方大洲按钮共用同一帧进度，切换方向时从当前画面继续。
+    const set = (v, height) => {
+      globe.view = v;
+      globe.box.style.height = height + 'px';
+      globe.land.setAttribute('viewBox', v.join(' '));
+      const visible = Math.max(0, Math.min(1, (large - height) / (large - small)));
+      globe.tray.style.height = trayHeight * visible + 'px';
+      globe.tray.style.opacity = visible;
+    };
+    const done = () => {
+      globe.run++;
+      set(to, H);
+      globe.tray.inert = !!region;
+      globe.land.style.pointerEvents = '';
+      pins(W, H, to);
+    };
     if (still || !moved || !from || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
     globe.pins.replaceChildren();
     globe.lines.innerHTML = '';
     // 从现在的大小按比例放大或缩小，路上中心点不乱晃
-    const start = performance.now(), time = 750, a = [from[0] + from[2] / 2, from[1] + from[3] / 2], b = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    globe.tray.inert = true;
+    globe.land.style.pointerEvents = 'none';
+    const startHeight = W * from[3] / from[2];
+    const time = Math.min(620, 340 + 160 * Math.abs(Math.log(to[2] / from[2])));
+    const a = [from[0] + from[2] / 2, from[1] + from[3] / 2], b = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+    let start;
     const frame = now => {
       if (run !== globe.run) return;
-      const t = Math.min(1, Math.max(0, now - start) / time), k = t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
-      const w = from[2] * (to[2] / from[2]) ** k, part = Math.abs(to[2] - from[2]) < 1 ? k : (from[2] - w) / (from[2] - to[2]), h = w * H / W;
-      set([a[0] + (b[0] - a[0]) * part - w / 2, a[1] + (b[1] - a[1]) * part - h / 2, w, h]);
+      start ??= now;
+      const t = Math.min(1, (now - start) / time), k = t * t * (3 - 2 * t);
+      const height = startHeight + (H - startHeight) * k;
+      const w = from[2] * (to[2] / from[2]) ** k, part = Math.abs(to[2] - from[2]) < 1 ? k : (from[2] - w) / (from[2] - to[2]), h = w * height / W;
+      set([a[0] + (b[0] - a[0]) * part - w / 2, a[1] + (b[1] - a[1]) * part - h / 2, w, h], height);
       t < 1 ? requestAnimationFrame(frame) : done();
     };
     requestAnimationFrame(frame);
     setTimeout(() => { if (run === globe.run) done() }, time + 200);  // 动画被浏览器停住时，直接到位
   };
   out.push(globe.box);
+  globe.lands = el('div', 'lands', ...cat.regions.filter(r => got(r).length).map(r => {
+    const b = el('button', '', el('b', '', name(r)), el('small', '', cfg.count.replace('%s', got(r).length)));
+    b.style.background = HUES[cat.regions.indexOf(r) % 8];
+    b.onclick = () => zoom(r);
+    return b;
+  }));
+  out.push(globe.tray = el('div', 'land-tray', globe.lands));
 }
 addEventListener('resize', () => { if (globe.box?.isConnected) globe.show(true) });
 
