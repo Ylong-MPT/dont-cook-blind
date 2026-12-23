@@ -150,6 +150,8 @@ Get out **6 containers** for the aspic version or **7** for soybean paste, count
 
 **The principle**: Flour naturally carries wild yeast and lactic acid bacteria. They eat the sugar in the dough; the yeast gives off carbon dioxide and a little alcohol, and the bacteria make acid. So it rises, smells of wine and also turns sour. There are few at first, so it takes days.
 
+[Principle: Fermentation](../../principles/en/ferment.md)
+
 </details>
 </details>
 
@@ -340,6 +342,8 @@ Steam them, let them cool and freeze them. Don't thaw: steam over boiling water 
 
 **The principle**: After a night the dough has built up a lot of acid, which makes it sour and weak. Alkali and acid cancel each other out and release a little carbon dioxide. With the right amount, the dough is white and smells of wheat; with too little it is sour and flat; with too much, pigments in the flour turn yellow and it tastes of alkali.
 
+[Principle: Fermentation](../../principles/en/ferment.md)
+
 **The principle**: Kneading presses the net that rising has stretched back together and splits big bubbles into many small ones. Folding and twisting pulls it in every direction, so the wrapper is strong and doesn't leak.
 
 [Principle: Gluten network](../../principles/en/gluten.md)
@@ -366,6 +370,8 @@ Steam them, let them cool and freeze them. Don't thaw: steam over boiling water 
 **From experience**: Old hands go by smell and by slapping. For a beginner, a steamed test piece is the most reliable.
 
 **The principle**: The yeast and bacteria are still active and keep making acid, faster when it is warm. So with too much alkali, waiting helps, because new acid uses it up; dough that was just right turns sour again if it waits too long.
+
+[Principle: Fermentation](../../principles/en/ferment.md)
 
 </details>
 </details>

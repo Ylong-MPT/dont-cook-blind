@@ -43,10 +43,10 @@
 - [`kitchen.example.md`](kitchen.example.md)：厨房模板。复制成 `kitchen.md`，填自己的设备和火力，可以写多个厨房；这个文件不会进 git。
 
 ### 原理一览
-原理卡是固定的一套，现在 16 张，按底层过程分成四组。每道菜只引用，写一段“在这道菜里”；卡在网页上是大白话，复制给 AI 的 .md 里是准确版。
+原理卡是固定的一套，现在 17 张，按底层过程分成四组。每道菜只引用，写一段“在这道菜里”；卡在网页上是大白话，复制给 AI 的 .md 里是准确版。
 - **热**：[热的传导](principles/heat-conduction.md)、[余热续熟](principles/carryover.md)、[锅的热量](principles/pan-heat.md)
 - **水**：[水分蒸发](principles/evaporation.md)、[水分迁移](principles/moisture-move.md)、[水汽膨胀](principles/steam-puff.md)
-- **食材里的分子**：[蛋白凝固](principles/protein-set.md)、[胶原软化](principles/collagen.md)、[淀粉吸水](principles/starch.md)、[细胞破裂](principles/plant-cells.md)、[脂肪渗出](principles/render-fat.md)、[面筋成网](principles/gluten.md)
+- **食材里的分子**：[蛋白凝固](principles/protein-set.md)、[胶原软化](principles/collagen.md)、[淀粉吸水](principles/starch.md)、[细胞破裂](principles/plant-cells.md)、[脂肪渗出](principles/render-fat.md)、[面筋成网](principles/gluten.md)、[发酵产气](principles/ferment.md)
 - **味道和颜色**：[表面褐变](principles/browning.md)、[香气挥发](principles/aroma.md)、[盐的渗透](principles/salt.md)、[油水乳化](principles/emulsion.md)
 
 ### 怎么用
@@ -91,10 +91,10 @@ Full card: [Pan heat](principles/en/pan-heat.md)
 - [`kitchen.example.md`](kitchen.example.md): a kitchen template. Copy it to `kitchen.md` and fill in your own equipment and heat settings; it can hold several kitchens. Git ignores that file.
 
 ### The principles so far
-The principle cards are a fixed set, now 16, in four groups by the underlying process. Each dish only links to them and adds a short "In this dish" note; on the web page the cards are in plain language, and in the `.md` copied to an AI they are the precise version.
+The principle cards are a fixed set, now 17, in four groups by the underlying process. Each dish only links to them and adds a short "In this dish" note; on the web page the cards are in plain language, and in the `.md` copied to an AI they are the precise version.
 - **Heat**: [heat conduction](principles/en/heat-conduction.md), [carryover cooking](principles/en/carryover.md), [pan heat](principles/en/pan-heat.md)
 - **Water**: [evaporation](principles/en/evaporation.md), [moisture migration](principles/en/moisture-move.md), [steam expansion](principles/en/steam-puff.md)
-- **Molecules in food**: [protein setting](principles/en/protein-set.md), [collagen softening](principles/en/collagen.md), [starch hydration](principles/en/starch.md), [cell rupture](principles/en/plant-cells.md), [fat rendering](principles/en/render-fat.md), [gluten network](principles/en/gluten.md)
+- **Molecules in food**: [protein setting](principles/en/protein-set.md), [collagen softening](principles/en/collagen.md), [starch hydration](principles/en/starch.md), [cell rupture](principles/en/plant-cells.md), [fat rendering](principles/en/render-fat.md), [gluten network](principles/en/gluten.md), [fermentation](principles/en/ferment.md)
 - **Taste and color**: [surface browning](principles/en/browning.md), [aroma release](principles/en/aroma.md), [salt diffusion](principles/en/salt.md), [emulsification](principles/en/emulsion.md)
 
 ### How to use it
