@@ -447,7 +447,7 @@ select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #ea
 .layer{opacity:0;pointer-events:none;transition:opacity .45s}.layer.on{opacity:1;pointer-events:auto}.layer .has{fill:var(--c);cursor:pointer}.layer .home{fill:#f3e6d6}.layer .area{fill:color-mix(in srgb,var(--c) 78%,#4a2410);cursor:pointer}.layer.back .has,.layer.back .area{fill:#ddd6cd;cursor:default}
 .isles{opacity:0;pointer-events:none;transition:opacity .45s}.map.sea .isles{opacity:1;pointer-events:auto}.map.sea .land{opacity:0;pointer-events:none}.isles path{stroke-linejoin:round;vector-effect:non-scaling-stroke}.rings{fill:none;transition:opacity .2s}.map.moving .rings{opacity:0}.isle{fill:var(--c);stroke:var(--c);stroke-width:1;cursor:pointer;transition:filter .2s}.isle:hover{filter:brightness(1.08)}
 .port{position:absolute;display:flex;flex-direction:column;align-items:center;padding:4px;border:0;background:none;color:#fffaf0;font-weight:700;line-height:1.12;text-align:center;text-shadow:1.5px 0 var(--c),-1.5px 0 var(--c),0 1.5px var(--c),0 -1.5px var(--c),1px 1px var(--c),-1px -1px var(--c),1px -1px var(--c),-1px 1px var(--c);transform:translate(-50%,-50%)}.pins>.port{animation:none}.port svg{position:static;width:2.2em;height:2.2em;margin-bottom:.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;fill:none}.lines circle{fill:#4a2a1a;stroke:#fff;stroke-width:1.5}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins.tight .food{max-width:8.4em;padding:2px 6px;font-size:10.5px}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
 .pin{position:absolute;display:flex;gap:5px;max-width:9.5em;padding:4px 9px;border:0;border-radius:13px;background:#fff;color:#222;font-size:13px;font-weight:600;line-height:1.3;text-align:left;box-shadow:0 1px 5px rgba(80,40,20,.28)}.pin::after{content:"";position:absolute;inset:-7px -3px}.pin small{color:#a33c12;font-size:13px;font-weight:600}.pin.on{z-index:1;color:#fff;background:#a33c12}.pin.on small{color:#fff}
 .bubble{position:absolute;z-index:3;width:min(300px,calc(100% - 20px));overflow:hidden;border-radius:16px;background:#fff;color:#222;text-decoration:none;box-shadow:0 6px 24px rgba(60,30,10,.32)}.bubble>*{display:block;margin:0 14px}.bubble .photo{margin:0;padding:20px 14px 12px;background:var(--c)}.photo b{font-size:20px;line-height:1.25}.bubble .where{display:flex;justify-content:space-between;gap:8px;margin-top:10px;color:#a33c12;font-size:14px}.bubble .intro{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden;margin:4px 14px 14px;font-size:14px;line-height:1.55}
 .deck{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:flex-end;gap:10px;overflow:auto hidden;touch-action:pan-x;padding:10px max(8px,calc(50% - 132px)) 12px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;transition:opacity .25s}.deck::-webkit-scrollbar{display:none}.deck[hidden]{display:none}.map.moving .deck{opacity:0}@media(hover:hover){.deck{scroll-snap-type:none}}
@@ -1107,6 +1107,7 @@ function atlas(out, cfg, cat, dishes) {
   // 名字围着自己的点找空位，不互相挡住；离得远就连一条线
   function pins(W, full, H, view) {
     const px = at => { const [x, y] = flat2(at); return [(x - view[0]) / view[2] * W, (y - view[1]) / view[3] * full] };
+    globe.pins.classList.remove('tight');
     globe.pins.replaceChildren(...items.map(i => {
       const b = i.button = el('button', 'pin' + (i.slug ? ' food' : ''), i.text || title(i.slug), ...(i.count ? [el('small', '', String(i.count))] : []));
       b.onclick = e => {
@@ -1147,12 +1148,22 @@ function atlas(out, cfg, cat, dishes) {
       }
       return {far, spots};
     };
-    let good = arrange(food), seed = 7;
-    for (let k = 0; k < 60; k++) {
-      const order = [...food];
-      for (let i = order.length - 1; i > 0; i--) { seed = seed * 16807 % 2147483647; const j = seed % (i + 1); [order[i], order[j]] = [order[j], order[i]] }
-      const next = arrange(order);
-      if (next.far < good.far) good = next;
+    const best = () => {
+      let good = arrange(food), seed = 7;
+      for (let k = 0; k < 60; k++) {
+        const order = [...food];
+        for (let i = order.length - 1; i > 0; i--) { seed = seed * 16807 % 2147483647; const j = seed % (i + 1); [order[i], order[j]] = [order[j], order[i]] }
+        const next = arrange(order);
+        if (next.far < good.far) good = next;
+      }
+      return good;
+    };
+    // 小屏幕排不下，就把名字缩小一点再排
+    let good = best();
+    if (good.far >= 1e6) {
+      globe.pins.classList.add('tight');
+      items.forEach((i, n) => { sizes[n] = [i.button.offsetWidth, i.button.offsetHeight] });
+      good = best();
     }
     let lines = '';
     good.spots.forEach(([n, X, Y]) => {

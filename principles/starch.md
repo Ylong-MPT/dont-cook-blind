@@ -45,7 +45,7 @@
 
 </details>
 
-- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[黄金蛋炒饭](../recipes/huang-jin-chao-fan.md)、[油泼扯面](../recipes/you-po-che-mian.md)、[葱油拌面](../recipes/cong-you-ban-mian.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[法式黑胡椒牛排](../recipes/steak-au-poivre.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[花雕醉鸡煲](../recipes/hua-diao-zui-ji-bao.md)；勾芡、上浆、粉条、米饭、土豆。
+- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[黄金蛋炒饭](../recipes/huang-jin-chao-fan.md)、[油泼扯面](../recipes/you-po-che-mian.md)、[葱油拌面](../recipes/cong-you-ban-mian.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[法式黑胡椒牛排](../recipes/steak-au-poivre.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[花雕醉鸡煲](../recipes/hua-diao-zui-ji-bao.md)；勾芡、上浆、粉条、米饭、土豆。
 
 ## 给 AI
 

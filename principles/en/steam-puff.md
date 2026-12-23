@@ -35,7 +35,7 @@
 
 </details>
 
-- **Used in**: [Tomato and Eggs](../../recipes/en/xi-hong-shi-chao-dan.md), [Tortilla de Patatas](../../recipes/en/tortilla-de-patatas.md), [Schweinshaxe](../../recipes/en/schweinshaxe.md), [Aussie Meat Pies, 12 small ones](../../recipes/en/aussie-meat-pie.md); egg fried rice, other scrambled egg dishes and crispy pork belly.
+- **Used in**: [Tomato and Eggs](../../recipes/en/xi-hong-shi-chao-dan.md), [Tortilla de Patatas](../../recipes/en/tortilla-de-patatas.md), [Schweinshaxe](../../recipes/en/schweinshaxe.md), [Mini Baozi](../../recipes/en/lao-mian-xiao-bao-zi.md), [Aussie Meat Pies, 12 small ones](../../recipes/en/aussie-meat-pie.md); egg fried rice, other scrambled egg dishes and crispy pork belly.
 
 ## For AI
 

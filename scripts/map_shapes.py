@@ -38,7 +38,7 @@ CONTINENTS = {'Asia': 'asia', 'Europe': 'europe', 'North America': 'north-americ
 # 能单独亮起来的地方：国家代码 + 省名（或大区名）。只写国家代码就是整个国家
 AREAS = {
     'sichuan': 'CHN:Sichuan|Chongqing', 'hunan': 'CHN:Hunan', 'guangdong': 'CHN:Guangdong', 'jiangsu': 'CHN:Jiangsu', 'shanghai': 'CHN:Shanghai',
-    'shandong': 'CHN:Shandong', 'beijing': 'CHN:Beijing', 'shaanxi': 'CHN:Shaanxi',
+    'shandong': 'CHN:Shandong', 'beijing': 'CHN:Beijing', 'shaanxi': 'CHN:Shaanxi', 'zhejiang': 'CHN:Zhejiang',
     'burgundy': 'FRA:Côte-d’Or|Nièvre|Saône-et-Loire|Yonne', 'gascony': 'FRA:Gers|Landes|Hautes-Pyrénées', 'bordeaux': 'FRA:Gironde', 'paris': 'FRA:Île-de-France', 'riviera': 'FRA:Var|Alpes-Maritimes',
     'louisiana': 'USA:Louisiana',
     'emilia-romagna': 'ITA:Emilia-Romagna', 'puglia': 'ITA:Apulia', 'extremadura': 'ESP:Extremadura', 'bavaria': 'DEU:Bavaria', 'isan': 'THA:Northeastern', 'lima': 'PER:Lima|Callao',

@@ -1,4 +1,4 @@
-# Oil-Braised Tiger-Skin Bell Peppers (油焖虎皮彩椒), salty, numbing and hot
+# Tiger-Skin Peppers (油焖虎皮彩椒), salty, numbing and hot
 
 A home dish from Hunan that is glossy, soft, salty, numbing and hot. Red and yellow peppers fry slowly, skin down, in twice the usual oil until **the skin wrinkles and the flesh collapses**, then finish under a lid with a splash of salty liquid. No sugar, no vinegar: the Sichuan pepper and chili stay in the oil at the bottom of the plate, which is made for rice.
 

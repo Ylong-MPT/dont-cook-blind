@@ -35,7 +35,7 @@
 
 </details>
 
-- **适用于**：[油泼扯面](../recipes/you-po-che-mian.md)；饺子皮、手擀面、拉面、葱油饼。
+- **适用于**：[油泼扯面](../recipes/you-po-che-mian.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)；饺子皮、手擀面、拉面、葱油饼。
 
 ## 给 AI
 

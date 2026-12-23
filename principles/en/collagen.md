@@ -36,7 +36,7 @@
 
 </details>
 
-- **Used in**: [Red-Braised Pork Belly](../../recipes/en/hong-shao-rou.md), [Beef and Potato Stew](../../recipes/en/tu-dou-dun-niu-rou.md), [Ragù alla Bolognese](../../recipes/en/ragu-bolognese.md), [Beef Bourguignon](../../recipes/en/beef-bourguignon.md), [Lu Rou Fan](../../recipes/en/lu-rou-fan.md), [Duck Confit](../../recipes/en/duck-confit.md), [Schweinshaxe](../../recipes/en/schweinshaxe.md), [Hungarian Goulash](../../recipes/en/hungarian-goulash.md), [Matcha Panna Cotta](../../recipes/en/matcha-panna-cotta.md), [Mediterranean Sea Bass with crisp skin](../../recipes/en/sea-bass.md), [Moroccan Chicken Tagine with preserved lemon and olives](../../recipes/en/chicken-tagine.md); beef brisket, trotters, ribs.
+- **Used in**: [Red-Braised Pork Belly](../../recipes/en/hong-shao-rou.md), [Beef and Potato Stew](../../recipes/en/tu-dou-dun-niu-rou.md), [Ragù alla Bolognese](../../recipes/en/ragu-bolognese.md), [Beef Bourguignon](../../recipes/en/beef-bourguignon.md), [Lu Rou Fan](../../recipes/en/lu-rou-fan.md), [Duck Confit](../../recipes/en/duck-confit.md), [Schweinshaxe](../../recipes/en/schweinshaxe.md), [Hungarian Goulash](../../recipes/en/hungarian-goulash.md), [Mini Baozi](../../recipes/en/lao-mian-xiao-bao-zi.md), [Jersey Milk Pudding](../../recipes/en/jersey-milk-pudding.md), [Matcha Panna Cotta](../../recipes/en/matcha-panna-cotta.md), [Mediterranean Sea Bass with crisp skin](../../recipes/en/sea-bass.md), [Moroccan Chicken Tagine with preserved lemon and olives](../../recipes/en/chicken-tagine.md); beef brisket, trotters, ribs.
 
 ## For AI
 

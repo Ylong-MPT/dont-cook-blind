@@ -35,7 +35,7 @@
 
 </details>
 
-- **适用于**：[西红柿炒蛋](../recipes/xi-hong-shi-chao-dan.md)、[西班牙土豆蛋饼](../recipes/tortilla-de-patatas.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)；蛋炒饭、炒蛋类、脆皮烧肉。
+- **适用于**：[西红柿炒蛋](../recipes/xi-hong-shi-chao-dan.md)、[西班牙土豆蛋饼](../recipes/tortilla-de-patatas.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)；蛋炒饭、炒蛋类、脆皮烧肉。
 
 ## 给 AI
 

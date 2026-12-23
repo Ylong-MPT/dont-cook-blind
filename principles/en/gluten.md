@@ -35,7 +35,7 @@
 
 </details>
 
-- **Used in**: [Hot-Oil Noodles](../../recipes/en/you-po-che-mian.md); dumpling wrappers, hand-rolled and pulled noodles, scallion pancakes.
+- **Used in**: [Hot-Oil Noodles](../../recipes/en/you-po-che-mian.md), [Mini Baozi](../../recipes/en/lao-mian-xiao-bao-zi.md); dumpling wrappers, hand-rolled and pulled noodles, scallion pancakes.
 
 ## For AI
 
