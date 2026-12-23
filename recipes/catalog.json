@@ -746,6 +746,21 @@
         }
       }
     },
+    "you-men-hu-pi-cai-jiao": {
+      "cuisine": "xiang",
+      "place": {"at": [112.0, 27.7], "area": "hunan", "zh": "湖南", "en": "Hunan"},
+      "course": ["side"], "texture": ["melting"], "prep": 15, "spicy": true,
+      "ingredients": ["green-pepper"],
+      "seasonings": ["garlic", "sichuan-pepper", "chili-flakes", "doubanjiang?", "oil", "light-soy", "salt"],
+      "parts": {
+        "green-pepper": {
+          "color": {},
+          "bell": {"zh": "绿的大青椒做法一样，没那么甜，会带一点苦", "en": "Green bell peppers work the same way, but are less sweet and slightly bitter"},
+          "pointed": {"zh": "尖椒皮薄，软得快，单独一批煎", "en": "Long peppers are thin and soften faster, so fry them as their own batch"},
+          "screw": {"zh": "螺丝椒皮薄、更辣，单独一批煎", "en": "Screw peppers are thin and hotter, so fry them as their own batch"}
+        }
+      }
+    },
     "hong-shao-rou": {
       "cuisine": "other",
       "place": null,

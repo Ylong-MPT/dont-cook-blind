@@ -42,7 +42,7 @@
 
 </details>
 
-- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[黄金蛋炒饭](../recipes/huang-jin-chao-fan.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[西红柿炒蛋](../recipes/xi-hong-shi-chao-dan.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[西班牙土豆蛋饼](../recipes/tortilla-de-patatas.md)、[红酒骨髓菲力牛排](../recipes/fillet-bordelaise.md)、[北非蛋](../recipes/shakshuka.md)、[希腊茄盒](../recipes/moussaka.md)、[牧羊人派](../recipes/shepherds-pie.md)、[匈牙利炖牛肉](../recipes/hungarian-goulash.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[青木瓜沙拉](../recipes/som-tum.md)、[烤小番茄配布拉塔奶酪](../recipes/tomato-burrata.md)、[秘鲁炒牛柳](../recipes/lomo-saltado.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)；炒青菜、番茄出汁、土豆和根茎类、荤素同炖的菜。
+- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[油焖虎皮彩椒](../recipes/you-men-hu-pi-cai-jiao.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[黄金蛋炒饭](../recipes/huang-jin-chao-fan.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[西红柿炒蛋](../recipes/xi-hong-shi-chao-dan.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[西班牙土豆蛋饼](../recipes/tortilla-de-patatas.md)、[红酒骨髓菲力牛排](../recipes/fillet-bordelaise.md)、[北非蛋](../recipes/shakshuka.md)、[希腊茄盒](../recipes/moussaka.md)、[牧羊人派](../recipes/shepherds-pie.md)、[匈牙利炖牛肉](../recipes/hungarian-goulash.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[青木瓜沙拉](../recipes/som-tum.md)、[烤小番茄配布拉塔奶酪](../recipes/tomato-burrata.md)、[秘鲁炒牛柳](../recipes/lomo-saltado.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)；炒青菜、番茄出汁、土豆和根茎类、荤素同炖的菜。
 
 ## 给 AI
 
