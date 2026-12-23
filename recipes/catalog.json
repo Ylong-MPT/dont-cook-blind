@@ -761,6 +761,24 @@
         }
       }
     },
+    "suan-tai-chao-rou": {
+      "cuisine": "other",
+      "place": null,
+      "course": ["main"],
+      "texture": ["crunchy", "tender"],
+      "prep": 30,
+      "spicy": true,
+      "ingredients": ["pork", "garlic-sprout"],
+      "seasonings": ["garlic", "scallion", "ginger", "dried-chili", "light-soy", "dark-soy", "doubanjiang?", "shaoxing", "white-pepper", "starch", "msg?", "oil", "salt"],
+      "parts": {
+        "pork": {
+          "loin": {"zh": "里脊做肉丝版", "en": "With tenderloin, make the Pork strips version"},
+          "hind": {"zh": "后腿肉做肉丝版", "en": "With leg, make the Pork strips version"},
+          "belly": {"zh": "五花肉做回锅肉版", "en": "With belly, make the Twice-cooked version"},
+          "cured": {"zh": "腊肉做腊肉版", "en": "With cured pork, make the Cured pork version"}
+        }
+      }
+    },
     "hong-shao-rou": {
       "cuisine": "other",
       "place": null,

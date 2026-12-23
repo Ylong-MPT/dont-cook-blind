@@ -4,7 +4,7 @@ A cornerstone of classical Chinese braising rooted in centuries of slow-simmerin
 
 > **Please note**: Pans, heat and meat vary, and so will your timing. Go by the "You want" signals, not the clock.
 
-## Two versions
+## Versions
 
 | Version | What is different |
 |---|---|

@@ -15,7 +15,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'pages', 'index.h
 LANG = {
     'zh': {'dir': '', 'name': '中文', 'cards': '原理卡', 'used': '适用于', 'why': '原理', 'here': '在这道菜里', 'others': '别的菜里', 'method': '做法', 'ref': '备查',
            'risk': '容易翻车', 'risks': '哪里容易翻车', 'at': {'备料': '备料', '做法': '做法'}, 'notes': '注意事项', 'sep': '、',
-           'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '两个版本',
+           'mark': '（%s）', 'colon': '：', 'version': '版本', 'versions': '版本',
            'home': '目录', 'find': '搜索菜名', 'noHit': '没有这道菜。', 'byCuisine': '地区', 'byFood': '材料', 'byTexture': '口感', 'bySearch': '搜索', 'prepIs': '备菜时间 %s 格，最多 4 格', 'spicyIs': '辣', 'textureHint': '今天想吃什么口感？', 'count': '%s 道',
            'cuisineHint': '今天想吃哪里的菜？', 'world': '世界', 'everywhere': '各地都有',
            'foodHint': '今天想做什么？',
@@ -37,7 +37,7 @@ LANG = {
            'heatHalf': '炒菜只做一半，大火改开 %s 档。', 'heatWeak': '这个灶圈开到最大也不够大火，换大圈，或者分两次炒。'},
     'en': {'dir': 'en/', 'name': 'English', 'cards': 'Principle cards', 'used': 'Used in', 'why': 'The principle', 'here': 'In this dish', 'others': 'In other dishes', 'method': 'Method', 'ref': 'Reference',
            'risk': 'Easy to get wrong', 'risks': 'Where it goes wrong', 'at': {'Prep': 'prep', 'Method': 'method'}, 'notes': 'Kitchen notes', 'sep': ', ',
-           'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Two versions',
+           'mark': ' (%s)', 'colon': ': ', 'version': 'Version', 'versions': 'Versions',
            'home': 'Menu', 'find': 'Search dishes', 'noHit': 'No dish matches.', 'byCuisine': 'Region', 'byFood': 'Ingredients', 'byTexture': 'Texture', 'bySearch': 'Search', 'prepIs': 'Prep time %s of 4', 'spicyIs': 'spicy', 'textureHint': 'What texture do you feel like today?', 'count': '%s',
            'cuisineHint': 'Where should dinner come from today?', 'world': 'World', 'everywhere': 'All over',
            'foodHint': 'What do you want to cook today?',
@@ -132,6 +132,8 @@ def with_risks(md, lang):
     """步骤里写了“容易翻车”的，标题上挂一个标记；再在“做法”前面汇总成一张清单，开火前过一遍。"""
     cfg, out, risks, part, at = LANG[lang], [], [], '', 0
     head = f'**{cfg["risk"]}**{cfg["colon"]}'
+    table = re.search(rf'^## {cfg["versions"]}\n+((?:\|.*\n)+)', md, re.M)
+    versions = re.findall(r'^\| (.+?) \|', table[1], re.M)[1:] if table else []
     for line in md.split('\n'):
         if line.startswith('## '):
             part = line[3:]
@@ -140,8 +142,8 @@ def with_risks(md, lang):
             at, name = len(out), step
         elif line.startswith(head):
             what, why = re.split(r'(?<=。)|(?<=\.) ', line[len(head):], maxsplit=1)
-            mark = re.search(r'（[^（）]*版）$| \([^()]*version\)$', name[2])
-            risks += ['<details>', f'<summary><b>{what.rstrip("。.")}{mark[0] if mark else ""}</b>'
+            mark = next((cfg['mark'] % v for v in versions if name[2].endswith(cfg['mark'] % v)), '')
+            risks += ['<details>', f'<summary><b>{what.rstrip("。.")}{mark}</b>'
                       + cfg['mark'] % f'{cfg["at"][part]} {name[1]}' + '</summary>', '', why, '', '</details>', '']
             if '<i>' not in out[at]:  # 一步可以写两处，标记只挂一个
                 out[at] = out[at].replace('</summary>', f' <i>{cfg["risk"]}</i></summary>')
@@ -185,7 +187,7 @@ PROMPT = {
 下面是一份完整的菜谱：《{title}》，来自 Don't Cook Blind（先懂原理，再动手做饭）。我是做饭的初学者，正要做这道菜，请你当我的做饭助手。
 
 **怎么读这份菜谱**
-- “注意事项”里的“用的是”，是我选的设备（有两个版本时，也写着我选的版本），请按它回答。
+- “注意事项”里的“用的是”，是我选的设备（有几个版本时，也写着我选的版本），请按它回答。
 - 每一步都有动作和“做到这样”（做对了的样子）；容易失败的步骤有“容易翻车”；“为什么”里有经验和原理。
 - 后面的原理卡是写给你的：“在这道菜里”是这道菜怎么用到它，下面是准确的原理、数值和常见问题。回答时先按菜谱和“在这道菜里”，再用原理卡补充原因，换成我听得懂的话，不要照搬术语。
 - 来源和没有查证的说法在“备查”里。
@@ -697,7 +699,7 @@ function setup(main) {
     draw();
   };
 
-  // 菜有多个版本时，“两个版本”标题下面就是版本表
+  // 菜有多个版本时，“版本”标题下面就是版本表
   const vhead = heads.find(h => h.textContent === cfg.versions), first = vhead && vhead.nextElementSibling;
   let version = null, tagged = [];
   if (first) {

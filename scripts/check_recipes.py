@@ -22,12 +22,12 @@ from build import AI_HEAD, LANG, uses_of
 ROOT = Path(__file__).resolve().parent.parent
 sys.stdout.reconfigure(encoding='utf-8')
 LANGS = {
-    'zh': dict(dir='recipes', notes='## 注意事项', sep='、', colon='：', versions='两个版本', oven='没有烤箱', back='## 备查',
+    'zh': dict(dir='recipes', notes='## 注意事项', sep='、', colon='：', versions='版本', oven='没有烤箱', back='## 备查',
                source=r'视频|来源|参考(?!，)|作者|[两一二]期|师傅|画面|查证|依据|实验|论文|常识|https?://',
                level=r'\d\s*档', we='我们',
                card=['**一句话**', '- **做法**', '- **机制**', '<summary>例子</summary>', '- **前提条件**', '- **失效条件**', '- **证据状态**', '- **适用于**'],
                fixed={'炉子': ['电陶炉', '电磁炉', '燃气灶'], '油烟': ['无油烟机', '有油烟机'], '烤箱': ['普通上下火', '带热风', '空气炸锅']}),
-    'en': dict(dir='recipes/en', notes='## Kitchen notes', sep=', ', colon=': ', versions='Two versions', oven='I have no oven', back='## Reference',
+    'en': dict(dir='recipes/en', notes='## Kitchen notes', sep=', ', colon=': ', versions='Versions', oven='I have no oven', back='## Reference',
                source=r'(?i)\bvideos?\b|\bsources?\b|\bauthor|compiled|another recipe|verified|evidence|experiment|common sense|https?://',
                level=r'(?i)\b(?:setting|level) \d', we=r'\b(?:[Ww]e|[Oo]ur|us)\b',
                card=['**In short**', '- **What to do**', '- **Why it works**', '<summary>Examples</summary>', '- **Works when**', '- **Fails when**', '- **Evidence**', '- **Used in**'],

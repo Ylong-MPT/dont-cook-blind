@@ -4,7 +4,7 @@ The ultimate benchmark of wok control in Hunan cuisine, this staple stir-fry pai
 
 > **Please note**: The black beans, soy sauce and oyster sauce are all salty, so start with less. Pans, heat and ingredients vary, and so will your timing. Go by the "You want" signals, not the clock.
 
-## Two versions
+## Versions
 
 | Version | What is different |
 |---|---|

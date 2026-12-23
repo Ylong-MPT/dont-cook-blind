@@ -4,7 +4,7 @@ A modern temperature-controlled breakthrough in steakhouse cooking, thick ribeye
 
 > **Please note**: A small difference in thickness changes the time a lot, so go by temperature and the "You want" signals, not the clock.
 
-## Two versions
+## Versions
 
 | Version | What is different |
 |---|---|

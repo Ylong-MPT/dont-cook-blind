@@ -4,7 +4,7 @@ First recorded in Extremadura in 1798 and now Spain's quintessential tapa, thinl
 
 > **Please note**: There are two sets of amounts: one makes two tortillas, and half of it fits one 24 cm pan. The onions take over an hour, and you can make them a day ahead. Go by the "You want" signals, not the clock.
 
-## Two versions
+## Versions
 
 | Version | What is different |
 |---|---|
