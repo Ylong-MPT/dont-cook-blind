@@ -444,7 +444,7 @@ select,button{font:inherit;color:#a33c12;background:#faf6f2;border:1px solid #ea
 .map-hint{margin:4px 0 6px;padding:6px 0}.map{position:relative;overflow:hidden;margin:10px 0 0;border-radius:22px;background:#dfe9e3}.map svg{position:absolute;left:0;top:0;display:block;width:100%;height:100%}
 .map{isolation:isolate}.land{position:absolute;inset:0;touch-action:none;cursor:grab}.map.drag .land{cursor:grabbing}.map.sea .land,.map.moving .land{pointer-events:none}
 .sheet,.isles{transform-origin:0 0;backface-visibility:hidden}.sheet{position:absolute;left:0;top:0;pointer-events:none;will-change:transform,opacity}
-.haze{position:absolute;inset:0 0 auto;height:34%;pointer-events:none;background:linear-gradient(#dfe9e3,rgba(223,233,227,0));transition:opacity .5s .35s}.map.sea .haze{opacity:0;transition:opacity .3s}
+.haze{position:absolute;inset:0 0 auto;height:34%;pointer-events:none;background:linear-gradient(#dfe9e3,rgba(223,233,227,0));transition:opacity .5s .35s}.haze,.lines,.pins{will-change:transform}.map.near .haze{opacity:.35;transition:opacity .5s}.map.sea .haze{opacity:0;transition:opacity .3s}
 .isles{position:absolute;inset:0;visibility:hidden}.map.sea .isles,.map.moving .isles{visibility:visible}.map.moving .isles{pointer-events:none;will-change:transform,opacity}.isles canvas{position:absolute;pointer-events:none}.isles canvas.hot{filter:brightness(1.1)}
 .port{position:absolute;display:flex;flex-direction:column;align-items:center;padding:4px;border:0;background:none;color:#fffaf0;font-weight:700;line-height:1.12;text-align:center;text-shadow:1.5px 0 var(--c),-1.5px 0 var(--c),0 1.5px var(--c),0 -1.5px var(--c),1px 1px var(--c),-1px -1px var(--c),1px -1px var(--c),-1px 1px var(--c);transform:translate(-50%,-50%)}.pins>.port{animation:none}.port svg{position:static;width:2.2em;height:2.2em;margin-bottom:.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .lines{pointer-events:none}.lines path{stroke:#4a2a1a;stroke-width:1.2;stroke-linecap:round;fill:none}.lines .rim{stroke:#fff;stroke-width:11}.lines .dot{stroke-width:8}.pins{position:absolute;inset:0;pointer-events:none}@media(max-width:600px){.pins .food{max-width:8.6em;padding:3px 8px;font-size:12px}}.pins.tight .food{max-width:8.4em;padding:2px 6px;font-size:10.5px}.pins>*{pointer-events:auto;animation:rise .3s both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
@@ -925,7 +925,7 @@ const ISLES = {
   oceania: {c: '#2b7a6c', keep: [780, 505, 970, 650], at: [842, 567], phone: [.52, .7, .45, .24], wide: [.68, .63, .28, .31], art: '<path d="M5 20h30l-4 13H9zM5 20c1-9 29-9 30 0M13 17l3-4M20 16v-4M27 17l-3-4"/>'},
 };
 const flat2 = ([lon, lat]) => [(lon + 169) / 360 * 1000, 500 - Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)) * 500 / Math.PI];
-const globe = {key: '', run: 0, step: 0, last: {}, sheets: new Map()};
+const globe = {key: '', run: 0, step: 0, last: {}, sheets: new Map(), close: []};
 
 // 镜头：看着地图上的 (x, y)，每个地图单位 s 像素，往后斜 tilt。屏幕上的正中是 (ax, ay)，far 是眼睛的距离。
 // 地面上的点换算到屏幕（k 是远小近大的倍数），和反过来
@@ -939,6 +939,15 @@ const still3d = () => document.hidden || matchMedia('(prefers-reduced-motion: re
 const dark = (c, t = .42) => '#' + [1, 3, 5].map((i, n) => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - t) + [74, 36, 16][n] * t).toString(16).padStart(2, '0')).join('');
 const paths = new Map(), shapeOf = d => paths.get(d) || paths.set(d, new Path2D(d)).get(d);
 const pen = document.createElement('canvas').getContext('2d');
+// 一个轮廓占的范围，算一次记住
+const spans = new Map(), spanOf = d => {
+  if (!spans.has(d)) {
+    const b = [Infinity, Infinity, -Infinity, -Infinity];
+    (d.match(/-?[\d.]+/g) || []).forEach((v, i) => { const n = i % 2; v = +v; if (v < b[n]) b[n] = v; if (v > b[n + 2]) b[n + 2] = v });
+    spans.set(d, b);
+  }
+  return spans.get(d);
+};
 
 // 主界面的一座岛：陆地加一圈圈水纹，也只画一次
 function drawIsle(id, [k, dx, dy]) {
@@ -958,7 +967,7 @@ function drawIsle(id, [k, dx, dy]) {
 
 // 把一层地图画成一张图，只画一次；之后镜头怎么动，都只是变换这张图，不再重画。plates：[轮廓, 颜色, 点了是谁]；fine 是清晰度上限。
 // 分成几小步（每个 yield 歇一帧），镜头正在动的时候画也不会卡
-function* drawSheet([x0, y0, x1, y1], s, plates, fine) {
+function* drawSheet([x0, y0, x1, y1], s, plates, fine, sea) {
   const w = Math.ceil((x1 - x0) * s), h = Math.ceil((y1 - y0) * s), r = Math.min(devicePixelRatio || 1, fine, Math.sqrt(4e6 / (w * h))), q = r / 2;
   const paper = r => { const c = document.createElement('canvas'); c.width = w * r; c.height = h * r; const g = c.getContext('2d'); g.setTransform(r * s, 0, 0, r * s, -x0 * s * r, -y0 * s * r); return [c, g] };
   const [side, a] = paper(q);   // 侧面和影子本来就虚，用一半的清晰度
@@ -983,8 +992,9 @@ function* drawSheet([x0, y0, x1, y1], s, plates, fine) {
   b.strokeStyle = '#fff';
   plates.forEach(([d, c]) => { b.fillStyle = c; b.fill(shapeOf(d)); b.stroke(shapeOf(d)) });
   yield;
-  // 四边淡出，看不到纸边
+  // 四边淡出，看不到纸边。sea：连海一起涂上，盖住底下的图
   b.setTransform(r, 0, 0, r, 0, 0);
+  if (sea) { b.globalCompositeOperation = 'destination-over'; b.fillStyle = sea; b.fillRect(0, 0, w, h) }
   b.globalCompositeOperation = 'destination-out';
   [[0, 0, 50, 0, 0, 0, 50, h], [w, 0, w - 50, 0, w - 50, 0, 50, h], [0, 0, 0, 50, 0, 0, w, 50], [0, h, 0, h - 50, 0, h - 50, w, 50]].forEach(([u0, v0, u1, v1, ...strip]) => {
     const g = b.createLinearGradient(u0, v0, u1, v1);
@@ -1079,6 +1089,7 @@ function atlas(out, cfg, cat, dishes) {
     const hit = items.find(i => i.slug && (path.s ? i.slug === path.s : path.a ? cat.dishes[i.slug].place.area === path.a : c && got(c).includes(i.slug)));
     card();
     if (!hit) return fold();
+    globe.near = true;
     pick(hit);
     if (!globe.mouse) grow(hit);
   };
@@ -1120,9 +1131,13 @@ function atlas(out, cfg, cat, dishes) {
     globe.cam = cam;
     const {el: sheet, under, k, dx, dy} = globe.sheet;
     sheet.style.transform = under.style.transform = lens(cam, k, dx, dy);
+    globe.close.forEach(c => { c.el.style.transform = lens(cam, c.k, c.dx, c.dy) });
     let ways = '', dots = '';
     items.forEach(i => {
       if (!i.off) return;
+      const behind = (i.flat[1] - cam.y) * cam.s * Math.sin(cam.tilt) > eye.far * .6;   // 飞近以后，落在镜头背后的不画
+      i.button.style.visibility = behind ? 'hidden' : '';
+      if (behind) { i.spot = null; return }
       const [x, y, k] = seen(cam, i.flat), [w, h] = i.size, z = k / i.k, X = x + i.off[0] * z - w * z / 2, Y = y + i.off[1] * z - h * z / 2;
       i.spot = [X, Y, w * z, h * z];
       i.button.style.translate = `${X + (z - 1) * w / 2}px ${Y + (z - 1) * h / 2}px`;
@@ -1133,24 +1148,60 @@ function atlas(out, cfg, cat, dishes) {
     });
     globe.lines.innerHTML = `<path d="${ways}"/><path class="rim" d="${dots}"/><path class="dot" d="${dots}"/>`;
   }
-  // 镜头滑到 to，越来越慢地停下
+  // 飞近以后停稳了，把眼前这一块重画一张清楚的，淡入盖在上面（原来那张放大了会糊，侧面也会变厚）
+  const clear = c => { globe.close = globe.close.filter(x => x !== c); c.el.remove(); c.el.width = 0 };
+  const drop = c => { if (!c.gone) { c.gone = true; c.el.animate({opacity: 0}, {duration: 200, fill: 'forwards'}).onfinish = () => clear(c) } };
+  function sharpen() {
+    const cam = globe.cam, step = globe.step, run = globe.run, {clientWidth: W} = globe.box;
+    if (!region || cam.s < globe.home.s * 1.02) return;
+    const [left, top] = ground(cam.tilt, 0, 0), [, low] = ground(cam.tilt, 0, globe.H), see = m => [cam.x + (left - m) / cam.s, cam.y + (top - m) / cam.s, cam.x + (ground(cam.tilt, W, 0)[0] + m) / cam.s, cam.y + (low + m) / cam.s];
+    const now = see(0), last = globe.close.findLast(c => !c.gone);
+    if (last && now.every((v, i) => i < 2 ? v >= last.area[i] : v <= last.area[i])) return;
+    const area = see(110), work = (function* () {
+      const list = [];
+      let t = performance.now();
+      for (const p of plates().flat()) {
+        const [x0, y0, x1, y1] = spanOf(p[0]);
+        if (x0 < area[2] && x1 > area[0] && y0 < area[3] && y1 > area[1]) list.push(p);
+        if (performance.now() - t > 5) { yield; t = performance.now() }
+      }
+      return yield* drawSheet(area, cam.s, list, 2, '#dfe9e3');
+    })();
+    const go = () => requestAnimationFrame(() => {
+      if (step !== globe.step || run !== globe.run) return;
+      const {done, value} = work.next();
+      if (!done) return go();
+      const old = globe.close, m = 55 / cam.s;
+      value.area = [area[0] + m, area[1] + m, area[2] - m, area[3] - m];
+      globe.close = [...old, value];
+      globe.land.append(value.el);
+      place(globe.cam);
+      value.el.animate({opacity: [0, 1]}, 260).onfinish = () => old.forEach(clear);
+    });
+    go();
+  }
+  // 镜头滑到 to。只是平着挪就越来越慢地停下；要飞近、飞远就慢慢起步，去远处时中途抬高一点
   function glide(to, time = 340) {
-    const step = ++globe.step, from = globe.cam;
-    if (still3d() || Math.hypot(to.x - from.x, to.y - from.y) * to.s < 1) return place(to);
+    const step = ++globe.step, from = globe.cam, far = Math.hypot(to.x - from.x, to.y - from.y) * to.s, turn = Math.log(to.s / from.s), fly = Math.abs(turn) > .02 || to.s > globe.home.s * 1.02 && far > 60;
+    globe.box.classList.toggle('near', to.s > globe.home.s * 1.02);
+    if (Math.abs(turn) > .02) globe.close.forEach(drop);
+    if (still3d() || far < 1 && !fly) { place(to); return sharpen() }
+    const lift = fly && Math.abs(turn) < .3 ? Math.min(.45, far / 1400) : 0;
+    if (fly) time = Math.min(1000, 620 + far * .35);
     let start;
     const frame = now => {
       if (step !== globe.step) return;
       start ??= now;
-      const t = Math.min(1, (now - start) / time), k = 1 - (1 - t) ** 3;
-      place({...to, x: from.x + (to.x - from.x) * k, y: from.y + (to.y - from.y) * k});
-      if (t < 1) requestAnimationFrame(frame);
+      const t = Math.min(1, (now - start) / time), k = !fly ? 1 - (1 - t) ** 3 : t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
+      const s = from.s * Math.exp(turn * k), part = Math.abs(turn) < .02 ? k : (1 / from.s - 1 / s) / (1 / from.s - 1 / to.s);
+      place(t < 1 ? {...to, x: from.x + (to.x - from.x) * part, y: from.y + (to.y - from.y) * part, s: s * Math.exp(-lift * Math.sin(Math.PI * k))} : to);
+      t < 1 ? requestAnimationFrame(frame) : sharpen();
     };
     requestAnimationFrame(frame);
   }
   // 菜名和它的点被挡住、或者在画面外时，镜头挪到刚好看得见的地方；low 是能看见的下边
-  function reveal(i, low) {
-    if (!i.off) return globe.base;
-    let cam = globe.base;
+  function reveal(i, low, cam = globe.base) {
+    if (!i.off) return cam;
     for (let n = 0; n < 3; n++) {
       const [x, y, k] = seen(cam, i.flat), z = k / i.k, [w, h] = i.size, X = x + i.off[0] * z, Y = y + i.off[1] * z;
       const l = Math.min(x - 6, X - w * z / 2), r = Math.max(x + 6, X + w * z / 2), t = Math.min(y - 6, Y - h * z / 2), b = Math.max(y + 6, Y + h * z / 2);
@@ -1159,17 +1210,21 @@ function atlas(out, cfg, cat, dishes) {
     }
     return cam;
   }
-  function shrink() {
+  // 选中一道菜：飞近到它的地方，放在卡片上面那块的正中。刚进这张图、还没动手选时只看全貌；各地都有的菜没有点，也看全貌
+  const focus = (i, low) => !globe.near ? reveal(i, low) : !i.off ? globe.home : reveal(i, low, aimAt({...globe.home, s: globe.home.s * 2.2}, i.flat, eye.ax, low * .55));
+  function shrink(back = true) {
     clearTimeout(globe.rest);
     const c = globe.deck.querySelector('.tall');
     if (c) { c.classList.remove('tall'); c.style.height = c.querySelector('.intro').style.webkitLineClamp = '' }
-    if (region) glide(globe.base);
+    if (!region || !back) return;
+    if (globe.cam.s > globe.home.s * 1.02) globe.base = globe.home;   // 飞近了的，退回全貌
+    glide(globe.base);
   }
-  const fold = () => { shrink(); globe.shut = globe.active };   // 自己收起的，换一张之前不再弹开
+  const fold = back => { shrink(back); globe.shut = globe.active };   // 自己收起的，换一张之前不再弹开
   function grow(item) {
     globe.shut = null;
-    if (item.card.classList.contains('tall')) return;
-    shrink();
+    if (item.card.classList.contains('tall')) return globe.near && glide(focus(item, globe.H - item.card.offsetHeight - 26));
+    shrink(false);
     const c = item.card;
     c.classList.add('tall');
     c.style.height = 'auto';
@@ -1180,7 +1235,7 @@ function atlas(out, cfg, cat, dishes) {
     c.style.height = '122px';
     c.offsetHeight;
     c.style.height = h + 'px';
-    glide(reveal(item, globe.H - h - 26));
+    glide(focus(item, globe.H - h - 26));
   }
   // 手指离开、停稳了才换高矮：滑动途中一改高度，iPhone 会把卡片拉回原位
   const settle = wait => {
@@ -1190,7 +1245,7 @@ function atlas(out, cfg, cat, dishes) {
     globe.rest = setTimeout(() => {
       const i = globe.active, at = globe.deck.scrollLeft;
       if (!i?.card?.isConnected) return;
-      if (globe.mouse) return glide(reveal(i, globe.H - 150));
+      if (globe.mouse) return glide(focus(i, globe.H - 150));
       if (i === globe.shut) return;
       if (Math.abs(at - middle(i)) < 3) return grow(i);
       if (at === from) globe.deck.scrollTo({left: middle(i), behavior: 'smooth'});   // 停在半路，先对齐
@@ -1215,7 +1270,7 @@ function atlas(out, cfg, cat, dishes) {
       globe.step++;
       globe.base = globe.cam;
       card();
-      fold();
+      fold(false);
       [p.left, p.top] = [B.left, B.top];
       const [X, Y] = ground(tilt, e.clientX - B.left, e.clientY - B.top);
       p.at = [x + X / s, y + Y / s];
@@ -1264,7 +1319,7 @@ function atlas(out, cfg, cat, dishes) {
     if (near !== globe.active) { mark(near); globe.shut = null }
     settle(140);
   };
-  globe.deck.onpointerdown = () => { globe.aim = null };
+  globe.deck.onpointerdown = () => { globe.aim = null; globe.near = true };
   globe.touch = false;
   globe.deck.ontouchstart = () => { globe.touch = true; clearTimeout(globe.rest) };
   globe.deck.ontouchend = globe.deck.ontouchcancel = e => { globe.touch = e.touches.length > 0; settle(140) };
@@ -1274,7 +1329,7 @@ function atlas(out, cfg, cat, dishes) {
     const under = document.elementsFromPoint(e.clientX, e.clientY).find(x => globe.box.contains(x) && !globe.deck.contains(x));
     under?.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true, detail: 1, clientX: e.clientX, clientY: e.clientY}));
   };
-  globe.deck.onwheel = e => { globe.aim = null; if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); globe.deck.scrollLeft += e.deltaY } };
+  globe.deck.onwheel = e => { globe.aim = null; globe.near = true; if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); globe.deck.scrollLeft += e.deltaY } };
 
   // 名字围着自己的点找空位，不互相挡住；离得远就连一条线
   function pins(W, H, cam) {
@@ -1283,7 +1338,7 @@ function atlas(out, cfg, cat, dishes) {
       const b = i.button = el('button', 'pin' + (i.slug ? ' food' : ''), i.text || title(i.slug), ...(i.count ? [el('small', '', String(i.count))] : []));
       b.onclick = e => {
         if (i.open) return i.open();
-        if (!globe.mouse || !e.detail) { pick(i); return grow(i) }
+        if (!globe.mouse || !e.detail) { globe.near = true; pick(i); return grow(i) }
         card();
         location.hash = `#${lang}-r-${i.slug}`;
       };
@@ -1413,7 +1468,10 @@ function atlas(out, cfg, cat, dishes) {
       if (globe.lent) globe.isles.append(globe.lent);   // 借去单独动的那座岛，还回来
       globe.lent = null;
       globe.land.replaceChildren(...all);
-      globe.cam = globe.base = to;
+      globe.close = [];
+      globe.box.classList.remove('near');
+      globe.cam = globe.base = globe.home = to;
+      if (moved) globe.near = false;
       if (!region) {
         globe.lines.innerHTML = '';
         return globe.pins.replaceChildren(...cat.regions.filter(r => spots[r.id] && got(r).length).map(r => {
