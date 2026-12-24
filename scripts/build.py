@@ -1210,7 +1210,7 @@ function atlas(out, cfg, cat, dishes) {
     const p = globe.pull;
     if (!p || p.id !== e.pointerId) return;
     if (!p.at) {
-      if (Math.hypot(e.clientX - p.x, e.clientY - p.y) < 7) return;
+      if (Math.hypot(e.clientX - p.x, e.clientY - p.y) < (globe.mouse ? 5 : 12)) return;   // 手指点一下也会滑几像素，那不算拖
       const B = globe.box.getBoundingClientRect(), {x, y, s, tilt} = globe.cam;
       globe.step++;
       globe.base = globe.cam;
@@ -1242,7 +1242,7 @@ function atlas(out, cfg, cat, dishes) {
   };
   if (!globe.guard) {
     globe.box.addEventListener('click', globe.guard = e => { if (globe.dragged) { e.stopPropagation(); e.preventDefault() } }, true);
-    globe.box.addEventListener('touchmove', e => { if (globe.pull && e.cancelable) e.preventDefault() }, {passive: false});   // 拖地图时浏览器别插手，不然甩一下之后的第一次点击会被吃掉
+    globe.box.addEventListener('touchmove', e => { if (globe.pull?.at && e.cancelable) e.preventDefault() }, {passive: false});   // 拖地图时浏览器别插手，不然甩一下之后的第一次点击会被吃掉
   }
   globe.deck.replaceChildren();
   const deal = () => globe.deck.replaceChildren(...(region ? cards : []).map(i => {
@@ -1438,14 +1438,14 @@ function atlas(out, cfg, cat, dishes) {
     let buttons = [], work;
     globe.pins.replaceChildren();
     globe.lines.innerHTML = '';
-    const a = !was && region ? above(region.id) : now, zoom = Math.log(to.s / a.s), time = Math.min(1050, 620 + 260 * Math.abs(zoom));
+    const a = !was && region ? above(region.id) : now, ratio = Math.log(to.s / a.s), time = Math.min(1050, 620 + 260 * Math.abs(ratio));
     const ease = t => t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2, clip = t => Math.max(0, Math.min(1, t));
     const at = t => {
-      const e = ease(t), s = a.s * Math.exp(zoom * e), part = Math.abs(zoom) < .02 ? e : (1 / a.s - 1 / s) / (1 / a.s - 1 / to.s);
+      const e = ease(t), s = a.s * Math.exp(ratio * e), part = Math.abs(ratio) < .02 ? e : (1 / a.s - 1 / s) / (1 / a.s - 1 / to.s);
       const lean = to.tilt > a.tilt ? ease(clip((t - .2) / .8)) : ease(clip(t / .8));
       return {x: a.x + (to.x - a.x) * part, y: a.y + (to.y - a.y) * part, s, tilt: a.tilt + (to.tilt - a.tilt) * lean};
     };
-    const deeper = zoom > 0, fade = (lo, hi) => t => clip(((deeper ? t : 1 - t) - lo) / (hi - lo)), solid = () => 1;
+    const deeper = ratio > 0, fade = (lo, hi) => t => clip(((deeper ? t : 1 - t) - lo) / (hi - lo)), solid = () => 1;
     if (globe.lent) globe.isles.append(globe.lent);
     globe.lent = null;
     globe.land.replaceChildren();
