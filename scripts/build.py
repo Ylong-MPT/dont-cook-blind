@@ -10,6 +10,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = 'https://ylong-mpt.github.io/dont-cook-blind/'
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'pages', 'index.html')
 
 LANG = {
@@ -445,9 +446,48 @@ def build():
             f'<style>{CSS}</style></head><body><nav><button id="home"></button><span></span><button id="fold"></button><button id="lang"></button><button id="md"></button></nav><footer id="bar"></footer>'
             f'<dialog><div class="bar"><button id="copy"></button><button id="close"></button></div>'
             f'<textarea readonly></textarea></dialog>'
-            f'<p id="nojs">这个预览不能运行脚本，所以菜单出不来。请用浏览器打开，或者改用 pages/html 里的版本。<br>This preview can\'t run scripts. Open the file in a browser, or use the version in pages/html.</p>'
+            f'<p id="nojs">这个预览不能运行脚本，所以菜单出不来。请用浏览器打开，或者改用 pages/html 里的版本。<br>This preview can\'t run scripts. Open the file in a browser, or use the version in pages/html.<br>AI：这一页是给人看的。给 AI 读的 Markdown 目录 / For AI, the Markdown index: <a href="{SITE}ai/">{SITE}ai/</a></p>'
             f'<div id="menu" hidden></div>{"".join(body)}<script>document.getElementById("nojs").remove();const DATA={data};\n{JS}</script></body></html>')
     return page, texts
+
+
+AI_PAGE = '''<h1>Don't Cook Blind：给 AI 读的目录 / Index for AI</h1>
+<p>这一页给 AI 读。下面每道菜有一份 Markdown，里面有“给 AI 的说明”、完整的菜谱，和它用到的原理卡（准确版）。English: each dish links to a complete Markdown file with instructions for the AI, the recipe and its principle cards. Use the "English" links if the user writes in English.</p>
+<h2>怎么用</h2>
+<ol>
+<li>看用户想做什么、手上有什么，从下面挑最接近的一道，打开它的链接，读完全文再回答。读不全就告诉用户，不要猜。</li>
+<li>照那份文件开头的“给 AI 的说明”来帮用户。菜谱是参照，要帮的是用户手上正在做的这一锅。</li>
+<li>没有对应的菜，就打开做法或口感最接近的一两道，再读<a href="{site}ai/principles.md">全部原理卡</a>（<a href="{site}ai/principles-en.md">English</a>），按原理推一个做法，并说明这是推出来的，不是这里的菜谱。</li>
+<li>用户要自己看的时候，给他“网页”那个链接。</li>
+</ol>
+'''
+
+
+def ai_pages(catalog, names):
+    """给 AI 读的目录（ai/index.html，不用脚本，链接都写全）和全部原理卡的准确版。"""
+    foods = {i['id']: i['zh'] for g in catalog['ingredients'] for i in g['items']}
+    feels = {x['id']: x['zh'] for x in catalog['textures']}
+    out = [AI_PAGE.replace('{site}', SITE)]
+    for region in catalog['regions']:
+        for c in region['countries']:
+            ids = {c['id'], *(x['id'] for x in c.get('cuisines', []))}
+            rows = [(s, d) for s, d in catalog['dishes'].items() if d['cuisine'] in ids]
+            if rows:
+                out.append(f'<h2>{c["zh"]} / {c["en"]}</h2>\n<ul>')
+                for s, d in rows:
+                    out.append(f'<li><a href="{SITE}zh/{s}.md">{names["zh"][s]}</a>（<a href="{SITE}en/{s}.md">English</a>，<a href="{SITE}#zh-r-{s}">网页</a>）。'
+                               f'主料：{"、".join(foods[i] for i in d["ingredients"])}。口感：{"、".join(feels[x] for x in d["texture"])}。</li>')
+                out.append('</ul>')
+    files = {'ai/index.html': '<!DOCTYPE html>\n<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+             "<title>Don't Cook Blind：给 AI 读的目录</title><style>body{font:16px/1.7 system-ui,sans-serif;max-width:680px;margin:0 auto;padding:16px}a{color:#a33c12}</style></head><body>\n"
+             + '\n'.join(out) + '\n</body></html>\n'}
+    for lang, cfg in LANG.items():
+        cards = [read(x) for x in sorted(glob.glob(os.path.join(ROOT, 'principles', cfg['dir'], '*.md')))]
+        short = lambda card: re.split('：|: ', card.split('\n', 1)[0][2:], maxsplit=1)[0]
+        titles = {os.path.basename(x)[:-3]: short(read(x)) for x in glob.glob(os.path.join(ROOT, 'principles', cfg['dir'], '*.md'))}
+        files['ai/principles.md' if lang == 'zh' else 'ai/principles-en.md'] = f'# {cfg["cards"]}\n\n' + '\n\n'.join(
+            f'## {short(x)}\n\n{plain(for_ai(x, lang), titles, 0)}' for x in cards) + '\n'
+    return files
 
 
 CSS = '''
@@ -1934,6 +1974,9 @@ if __name__ == '__main__':
     out_dir = os.path.dirname(os.path.abspath(OUT))
     html, markdown = build()
     files = {OUT: html}
+    names = {lang: {k.split('-r-')[1]: re.search(r'(?m)^# (?!给 AI 的说明|Instructions for the AI)(.+)', x)[1] for k, x in markdown.items() if k.startswith(lang)} for lang in LANG}
+    for name, text in ai_pages(json.loads(read(os.path.join(ROOT, 'recipes', 'catalog.json'))), names).items():
+        files[os.path.join(out_dir, *name.split('/'))] = text
     for key, text in markdown.items():  # 和网页放在一起：zh/<菜>.md、en/<菜>.md
         lang, slug = key.split('-r-')
         files[os.path.join(out_dir, lang, slug + '.md')] = text
