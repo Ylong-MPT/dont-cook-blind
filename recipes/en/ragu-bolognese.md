@@ -61,7 +61,7 @@ Makes sauce for about 4–6 people.
 | Carrot | 1 small | about 60 g | Peeled, very finely chopped |
 | Celery | 1 stalk | about 60 g | Strings pulled off, very finely chopped |
 | Tomatoes | 300 g | 200 g | Canned peeled tomatoes, crushed, or passata |
-| Tagliatelle | about 100 g per person | not given | Flat ribbons, fresh if possible |
+| Tagliatelle | about 100 g per person | not given | Flat ribbons, fresh if possible. Large tubes such as tortiglioni or rigatoni also work well |
 | Parmigiano-Reggiano | 1 small piece | not given | A whole piece, grated at the table |
 
 **Sauce and seasonings**: 1 tablespoon is about 15 ml.
@@ -180,14 +180,14 @@ The official recipe leaves out garlic, rosemary and parsley. That is tradition, 
 <details>
 <summary><b>I only have spaghetti</b></summary>
 
-It works. Flat ribbons suit it better because they are wide and rough enough to hold the meat. Tubes are good too.
+It works, but much of the meat stays on the plate. Flat ribbons suit it better because they are wide and rough enough to hold the meat. Ridged tubes (tortiglioni, rigatoni, penne) are good too, because the meat gets into the tubes and ridges.
 
 </details>
 
 <details>
 <summary><b>Can I make a big batch and freeze it?</b></summary>
 
-Yes, it freezes well. Brown the meat in two batches.
+Yes, it keeps in the freezer for at least 3 months. Cool it, freeze it in single portions, thaw it in the fridge and heat it through on low. For a double batch, brown the meat in two rounds and double the wine, stock and milk as well.
 
 </details>
 
@@ -209,7 +209,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 **From experience**: Be patient. If you rush this, you lose the sweetness.
 
-**The principle**: Vegetables are mostly water. Cooked slowly, the water leaves first, the sugar gets concentrated, and only then do they brown. On high heat the outside burns while the inside still tastes raw. With some olive oil in the pan, the milk solids in butter burn less easily.
+**The principle**: Vegetables are mostly water. Cooked slowly, the water leaves first, the sugar gets concentrated, and only then do they brown. On high heat the outside burns while the inside still tastes raw. The milk solids in butter burn too, and olive oil can't prevent that, so keep the heat down.
 
 [Principle: Evaporation](../../principles/en/evaporation.md)
 
@@ -284,7 +284,7 @@ Yes, it freezes well. Brown the meat in two batches.
 
 - Return the vegetables and pancetta, add the tomato paste and fry for 1 minute.
 - Add the tomatoes and stock, stir, bring to a boil and turn to the lowest heat.
-- Cover it halfway. Stir every 20 minutes and add a ladle of hot stock if it looks dry.
+- Cover it halfway, or leave it open, which dries it faster. Stir every 20 minutes and add a ladle of hot stock if it looks dry.
 
 **You want**: One bubble every few seconds, with the liquid as high as the meat.
 
@@ -370,7 +370,7 @@ These groupings come from cooking experience and have not been verified.
 - No butter, about 2 hours with the lid on, and optional milk.
 - Not allowed: veal, smoked pancetta, pork only, garlic, rosemary, parsley and flour.
 
-**Notes**: The video description says beef stock and the video shows chicken; both work. Three tablespoons of tomato paste is far more than the official amount; use 1 for less tomato flavor. How milk grains form and soften the acid is a reasonable inference, with no direct experiment on ragù. The amount of pasta per person comes from cooking experience.
+**Notes**: The video description says beef stock and the video shows chicken; both work. Three tablespoons of tomato paste is far more than the official amount; use 1 for less tomato flavor. How milk grains form and soften the acid is a reasonable inference, with no direct experiment on ragù. The amount of pasta per person comes from cooking experience. "Olive oil keeps butter from burning" was not used: what burns is the milk solids, and they still burn when mixed with another oil; this is a reasonable inference. Three months in the freezer is what the video says.
 
 </details>
 

@@ -35,7 +35,7 @@
 
 </details>
 
-- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；回锅肉、盐煎肉、煸五花肉。
+- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[圆白菜炒粉条](../recipes/yuan-bai-cai-chao-fen-tiao.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[希腊茄盒](../recipes/moussaka.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[牧羊人派](../recipes/shepherds-pie.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[味噌拉面](../recipes/miso-ramen.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；回锅肉、盐煎肉、煸五花肉。
 
 ## 给 AI
 

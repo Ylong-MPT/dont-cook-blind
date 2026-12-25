@@ -101,6 +101,7 @@
       "en": "Soy sauce, vinegar and pastes",
       "items": [
         {"id": "light-soy", "zh": "生抽、酱油", "en": "Light soy sauce"},
+        {"id": "mentsuyu", "zh": "日式面汁", "en": "Mentsuyu"},
         {"id": "dark-soy", "zh": "老抽", "en": "Dark soy sauce"},
         {"id": "oyster", "zh": "蚝油", "en": "Oyster sauce"},
         {"id": "fish-soy", "zh": "蒸鱼豉油", "en": "Soy sauce for steamed fish"},
@@ -111,7 +112,9 @@
         {"id": "black-bean", "zh": "豆豉", "en": "Fermented black beans"},
         {"id": "pickled-chili", "zh": "泡椒", "en": "Pickled chilies"},
         {"id": "soybean-paste", "zh": "黄酱、黄豆酱", "en": "Yellow soybean paste"},
+        {"id": "miso", "zh": "味噌", "en": "Miso"},
         {"id": "sesame-paste", "zh": "芝麻酱", "en": "Sesame paste"},
+        {"id": "peanut-butter", "zh": "花生酱", "en": "Peanut butter"},
         {"id": "fish-sauce", "zh": "鱼露", "en": "Fish sauce"},
         {"id": "tamarind", "zh": "罗望子汁", "en": "Tamarind"},
         {"id": "chili-sauce", "zh": "辣椒酱、辣鲜露", "en": "Chili sauce"},
@@ -173,6 +176,7 @@
       "en": "Wine and stock",
       "items": [
         {"id": "shaoxing", "zh": "黄酒、料酒", "en": "Shaoxing wine"},
+        {"id": "sake", "zh": "清酒、味淋", "en": "Sake and mirin"},
         {"id": "white-wine", "zh": "干白葡萄酒", "en": "Dry white wine"},
         {"id": "red-wine", "zh": "红葡萄酒", "en": "Red wine"},
         {"id": "brandy", "zh": "白兰地、威士忌", "en": "Brandy or whiskey"},
@@ -867,6 +871,8 @@
     "chicken-tagine": {"cuisine": "ma", "place": {"at": [-7, 31.6], "area": "morocco", "zh": "摩洛哥", "en": "Morocco"}, "course": ["main"], "texture": ["tender"], "prep": 15, "spicy": false, "ingredients": ["chicken", "onion", "lemon", "olive"], "seasonings": ["garlic", "stock", "olive-oil", "cilantro", "sugar", "salt", "black-pepper", "saffron?", "paprika", "turmeric", "cumin", "cinnamon", "ginger-powder", "bay"], "parts": {"chicken": {"thigh": {}, "leg": {"zh": "带骨的炖 35–45 分钟，到骨头边上没有粉色", "en": "Bone-in: simmer 35–45 minutes, until no pink is left at the bone"}, "drumstick": {"zh": "带骨的炖 35–45 分钟，到骨头边上没有粉色", "en": "Bone-in: simmer 35–45 minutes, until no pink is left at the bone"}}}},
     "jambalaya": {"cuisine": "us", "place": {"at": [-91.2, 30.4], "area": "louisiana", "zh": "路易斯安那", "en": "Louisiana"}, "course": ["staple", "main"], "texture": ["loose"], "prep": 30, "spicy": true, "ingredients": ["chicken", "pork", "sausage", "raw-rice", "onion", "celery", "green-pepper"], "seasonings": ["fresh-chili?", "garlic", "thyme", "cajun", "bay", "salt", "black-pepper", "stock", "oil", "scallion", "chili-sauce"], "parts": {"chicken": {"thigh": {}, "leg": {"zh": "先去骨", "en": "Bone it first"}}, "pork": {"mince": {}}, "green-pepper": {"bell": {}, "color": {}}}},
     "hua-diao-zui-ji-bao": {"cuisine": "yue", "place": {"at": [113.4, 23.3], "area": "guangdong", "zh": "广东", "en": "Guangdong"}, "course": ["main", "soup"], "texture": ["tender"], "prep": 15, "spicy": false, "ingredients": ["chicken"], "seasonings": ["ginger", "scallion?", "shaoxing", "stock", "salt", "light-soy", "sugar", "white-pepper", "starch", "oil"], "parts": {"chicken": {"whole": {}, "leg": {"zh": "斩成 3–4 cm 的带骨块", "en": "Chop into 3–4 cm pieces on the bone"}, "drumstick": {"zh": "斩成两段；整只的要多焖几分钟", "en": "Chop in two; whole ones need a few more minutes"}, "drumette": {"zh": "不用斩，直接用", "en": "Use them whole"}, "thigh": {"zh": "去骨的切 3–4 cm 的块，关火焖 10–12 分钟就看一下", "en": "Boneless: cut 3–4 cm pieces and check after 10–12 minutes of resting"}}}},
+    "miso-ramen": {"cuisine": "jp", "place": {"at": [141.35, 43.06], "zh": "札幌", "en": "Sapporo"}, "course": ["staple", "soup", "main"], "texture": ["saucy", "chewy"], "prep": 30, "spicy": true, "ingredients": ["noodles", "pork", "chicken", "egg", "cashew", "peanut", "milk", "sprout", "bamboo", "wood-ear", "onion"], "seasonings": ["miso", "mentsuyu", "peanut-butter", "sesame", "sesame-oil", "lard", "scallion", "garlic", "ginger", "doubanjiang", "chili-flakes?", "light-soy", "sake", "sugar", "msg?", "white-pepper", "flour", "cinnamon", "bay"], "parts": {"pork": {"mince": {"zh": "猪肉末做重口流", "en": "With minced pork, make the Spicy pork version"}, "belly": {"zh": "五花肉做全套流的叉烧", "en": "With belly, make the chashu in the Full traditional version"}, "skin": {"zh": "全套流熬汤用", "en": "For the broth in the Full traditional version"}}, "chicken": {"feet": {"zh": "全套流熬汤用", "en": "For the broth in the Full traditional version"}}, "egg": {"fresh": {}}}},
+    "chicken-alfredo-bake": {"cuisine": "us", "place": null, "course": ["staple", "main"], "texture": ["creamy", "melting"], "prep": 30, "spicy": false, "ingredients": ["pasta", "chicken", "milk", "burrata", "hard-cheese"], "seasonings": ["garlic", "butter", "flour", "mustard", "oregano", "nutmeg?", "white-pepper", "black-pepper", "olive-oil", "salt"], "parts": {"chicken": {"breast": {}, "thigh": {"zh": "去骨切丁，多煎 1–2 分钟", "en": "Boned and diced; give it 1–2 minutes more"}}}},
     "spatchcock-chicken": {"cuisine": "us", "place": null, "course": ["main"], "texture": ["crisp", "tender"], "prep": 15, "spicy": false, "ingredients": ["chicken", "onion", "carrot", "celery", "lemon"], "seasonings": ["olive-oil", "salt", "baking-powder?", "black-pepper", "thyme", "rosemary", "oregano", "bay", "sherry", "light-soy", "butter"], "parts": {"chicken": {"whole": {}}}}
   }
 }

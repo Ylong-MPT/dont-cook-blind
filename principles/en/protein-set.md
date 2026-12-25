@@ -41,7 +41,7 @@
 
 </details>
 
-- **Used in**: [Hunan Pork with Peppers](../../recipes/en/la-jiao-chao-rou.md), [Garlic Scapes with Pork](../../recipes/en/suan-tai-chao-rou.md), [Red-Braised Pork Belly](../../recipes/en/hong-shao-rou.md), [Stone-Pot Tofu](../../recipes/en/shi-guo-dou-fu.md), [Mapo Tofu](../../recipes/en/ma-po-dou-fu.md), [Beef and Potato Stew](../../recipes/en/tu-dou-dun-niu-rou.md), [Mini Baozi](../../recipes/en/lao-mian-xiao-bao-zi.md), [Spatchcock Roast Chicken](../../recipes/en/spatchcock-chicken.md); stir-fried and seared meat, roast poultry, tofu, eggs, blanching and stock.
+- **Used in**: [Hunan Pork with Peppers](../../recipes/en/la-jiao-chao-rou.md), [Garlic Scapes with Pork](../../recipes/en/suan-tai-chao-rou.md), [Red-Braised Pork Belly](../../recipes/en/hong-shao-rou.md), [Stone-Pot Tofu](../../recipes/en/shi-guo-dou-fu.md), [Mapo Tofu](../../recipes/en/ma-po-dou-fu.md), [Beef and Potato Stew](../../recipes/en/tu-dou-dun-niu-rou.md), [Mini Baozi](../../recipes/en/lao-mian-xiao-bao-zi.md), [Miso Ramen](../../recipes/en/miso-ramen.md), [Chicken Alfredo Pasta Bake](../../recipes/en/chicken-alfredo-bake.md), [Spatchcock Roast Chicken](../../recipes/en/spatchcock-chicken.md); stir-fried and seared meat, roast poultry, tofu, eggs, blanching and stock.
 
 ## For AI
 

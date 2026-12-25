@@ -36,7 +36,7 @@
 
 </details>
 
-- **适用于**：[葱油拌面](../recipes/cong-you-ban-mian.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[法式烤南瓜浓汤](../recipes/pumpkin-veloute.md)、[老姜鸡汤](../recipes/lao-jiang-ji-tang.md)、[泽西牛乳布丁](../recipes/jersey-milk-pudding.md)、[柠檬蛋白霜蛋糕](../recipes/lemon-pavlova.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；沙拉汁、蛋黄酱、奶油汤。
+- **适用于**：[葱油拌面](../recipes/cong-you-ban-mian.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[法式烤南瓜浓汤](../recipes/pumpkin-veloute.md)、[老姜鸡汤](../recipes/lao-jiang-ji-tang.md)、[泽西牛乳布丁](../recipes/jersey-milk-pudding.md)、[柠檬蛋白霜蛋糕](../recipes/lemon-pavlova.md)、[味噌拉面](../recipes/miso-ramen.md)、[奶油鸡肉芝士焗面](../recipes/chicken-alfredo-bake.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；沙拉汁、蛋黄酱、奶油汤。
 
 ## 给 AI
 

@@ -36,7 +36,7 @@
 
 </details>
 
-- **适用于**：[红烧肉](../recipes/hong-shao-rou.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[匈牙利炖牛肉](../recipes/hungarian-goulash.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[泽西牛乳布丁](../recipes/jersey-milk-pudding.md)、[抹茶奶冻配黑蜜](../recipes/matcha-panna-cotta.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)；牛腩、猪蹄、排骨。
+- **适用于**：[红烧肉](../recipes/hong-shao-rou.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[博洛尼亚肉酱面](../recipes/ragu-bolognese.md)、[勃艮第红酒炖牛肉](../recipes/beef-bourguignon.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[匈牙利炖牛肉](../recipes/hungarian-goulash.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[泽西牛乳布丁](../recipes/jersey-milk-pudding.md)、[抹茶奶冻配黑蜜](../recipes/matcha-panna-cotta.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)、[味噌拉面](../recipes/miso-ramen.md)；牛腩、猪蹄、排骨。
 
 ## 给 AI
 

@@ -39,7 +39,7 @@
 
 </details>
 
-- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[油焖虎皮彩椒](../recipes/you-men-hu-pi-cai-jiao.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[石锅豆腐](../recipes/shi-guo-dou-fu.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[青木瓜沙拉](../recipes/som-tum.md)、[老姜鸡汤](../recipes/lao-jiang-ji-tang.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[花雕醉鸡煲](../recipes/hua-diao-zui-ji-bao.md)；腌肉、提前放盐、切法和挂汁。
+- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[油焖虎皮彩椒](../recipes/you-men-hu-pi-cai-jiao.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[石锅豆腐](../recipes/shi-guo-dou-fu.md)、[醋溜白菜](../recipes/cu-liu-bai-cai.md)、[炒土豆丝](../recipes/chao-tu-dou-si.md)、[卤肉饭](../recipes/lu-rou-fan.md)、[油封鸭腿](../recipes/duck-confit.md)、[香草黄油牛排](../recipes/steak.md)、[德式脆皮猪肘](../recipes/schweinshaxe.md)、[乾隆白菜](../recipes/qian-long-bai-cai.md)、[青木瓜沙拉](../recipes/som-tum.md)、[老姜鸡汤](../recipes/lao-jiang-ji-tang.md)、[摩洛哥柠檬橄榄炖鸡](../recipes/chicken-tagine.md)、[卡真鸡肉香肠焖饭](../recipes/jambalaya.md)、[花雕醉鸡煲](../recipes/hua-diao-zui-ji-bao.md)、[味噌拉面](../recipes/miso-ramen.md)；腌肉、提前放盐、切法和挂汁。
 
 ## 给 AI
 

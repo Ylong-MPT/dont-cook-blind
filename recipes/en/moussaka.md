@@ -132,16 +132,16 @@ Get out **5 containers**: 2 large bowls, 1 medium bowl, 1 small bowl and 1 large
 <summary><b>2. Measure the spices, warm the milk</b>: spices in one bowl, milk warm</summary>
 
 - **What it is for**: neither sauce can wait once started.
-- Put the five spices in the small bowl. Warm the milk until it is hot to the touch but not bubbling.
+- Put the five spices in the small bowl. Heat the milk until it feels warm but not hot.
 
-**You want**: A little steam over the milk.
+**You want**: Milk that is warm, not hot to the touch.
 
 <details>
 <summary>Why</summary>
 
-**From experience**: Cold milk in a hot flour paste tends to form lumps.
+**From experience**: Warm milk thickens sooner, so there is less waiting. Don't use boiling milk, which makes more lumps.
 
-**The principle**: Flour starch starts to swell at about 60 °C. With warm milk the temperature changes less and the sauce thickens evenly.
+**The principle**: Flour starch starts to swell at about 60 °C. In warm milk the flour has time to spread out before it thickens. In very hot milk the outside of the flour turns to glue at once and forms lumps.
 
 [Principle: Starch hydration](../../principles/en/starch.md)
 
@@ -395,6 +395,8 @@ These groupings come from cooking experience and have not been verified.
 
 **Evidence**:
 - Salting early made no difference to bitterness, and salted eggplant still soaks up a fair amount of oil: [Saveur](https://www.saveur.com/article/Techniques/Bitter-Truths/), a kitchen test, not a paper.
+
+- Boiling milk made the most lumps in white sauce; cold and room-temperature milk were smooth: [America’s Test Kitchen](https://www.americastestkitchen.com/how_tos/8689-does-milk-temperature-matter-when-making-a-white-sauce-or-bechamel), a kitchen test, not a paper.
 
 **A claim without support**: that salting removes bitterness and stops eggplant from absorbing oil. What is certain is that it loses water and softens.
 

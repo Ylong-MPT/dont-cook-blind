@@ -41,7 +41,7 @@
 
 </details>
 
-- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[红烧肉](../recipes/hong-shao-rou.md)、[石锅豆腐](../recipes/shi-guo-dou-fu.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；炒肉、煎肉、烤禽、豆腐、蛋、焯水和熬汤。
+- **适用于**：[辣椒炒肉](../recipes/la-jiao-chao-rou.md)、[蒜苔炒肉](../recipes/suan-tai-chao-rou.md)、[红烧肉](../recipes/hong-shao-rou.md)、[石锅豆腐](../recipes/shi-guo-dou-fu.md)、[麻婆豆腐](../recipes/ma-po-dou-fu.md)、[土豆炖牛肉](../recipes/tu-dou-dun-niu-rou.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[味噌拉面](../recipes/miso-ramen.md)、[奶油鸡肉芝士焗面](../recipes/chicken-alfredo-bake.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；炒肉、煎肉、烤禽、豆腐、蛋、焯水和熬汤。
 
 ## 给 AI
 

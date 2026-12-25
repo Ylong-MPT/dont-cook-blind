@@ -35,7 +35,7 @@
 
 </details>
 
-- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[葱油拌面](../recipes/cong-you-ban-mian.md)、[青木瓜沙拉](../recipes/som-tum.md)、[烤小番茄配布拉塔奶酪](../recipes/tomato-burrata.md)、[法式洋葱汤](../recipes/french-onion-soup.md)、[法式烤南瓜浓汤](../recipes/pumpkin-veloute.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[焦糖布丁](../recipes/creme-brulee.md)、[秘鲁炒牛柳](../recipes/lomo-saltado.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)、[柠檬蛋白霜蛋糕](../recipes/lemon-pavlova.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；腰果鸡丁、锅巴类、撒脆料的菜。
+- **适用于**：[宫保鸡丁](../recipes/gong-bao-ji-ding.md)、[葱油拌面](../recipes/cong-you-ban-mian.md)、[青木瓜沙拉](../recipes/som-tum.md)、[烤小番茄配布拉塔奶酪](../recipes/tomato-burrata.md)、[法式洋葱汤](../recipes/french-onion-soup.md)、[法式烤南瓜浓汤](../recipes/pumpkin-veloute.md)、[老面小包子](../recipes/lao-mian-xiao-bao-zi.md)、[焦糖布丁](../recipes/creme-brulee.md)、[秘鲁炒牛柳](../recipes/lomo-saltado.md)、[澳式牛肉派](../recipes/aussie-meat-pie.md)、[柠檬蛋白霜蛋糕](../recipes/lemon-pavlova.md)、[地中海脆皮海鲈鱼](../recipes/sea-bass.md)、[味噌拉面](../recipes/miso-ramen.md)、[奶油鸡肉芝士焗面](../recipes/chicken-alfredo-bake.md)、[蝴蝶烤整鸡](../recipes/spatchcock-chicken.md)；腰果鸡丁、锅巴类、撒脆料的菜。
 
 ## 给 AI
 
